@@ -1,0 +1,1448 @@
+{
+  "nodes": [
+    {
+      "id": "3212a0ff2bc53a4b",
+      "type": "text",
+      "x": 1296,
+      "y": -1389,
+      "width": 404,
+      "height": 274,
+      "text": "",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "shape": "pill",
+        "textAlign": "center"
+      },
+      "zIndex": 0
+    },
+    {
+      "id": "daa9ae428a76755f",
+      "type": "text",
+      "x": 1302,
+      "y": -1401,
+      "width": 300,
+      "height": 70,
+      "text": "MTF-01P光流测距一体传感器",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 1
+    },
+    {
+      "id": "88419a55fe963401",
+      "type": "file",
+      "x": 1326,
+      "y": -1331,
+      "width": 250,
+      "height": 155,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/36a4aa3129933dc31f98.png",
+      "zIndex": 2
+    },
+    {
+      "id": "6aae425015e05d04",
+      "type": "text",
+      "x": 1572,
+      "y": -1299,
+      "width": 75,
+      "height": 43,
+      "text": "➜",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "textAlign": "center",
+        "border": "invisible"
+      },
+      "zIndex": 3
+    },
+    {
+      "id": "335e9030b35195e6",
+      "type": "text",
+      "x": 1622,
+      "y": -1306,
+      "width": 120,
+      "height": 43,
+      "text": "机头方向",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 4
+    },
+    {
+      "id": "2458c666f0d2b6b0",
+      "type": "text",
+      "x": 1453,
+      "y": -1161,
+      "width": 49,
+      "height": 19,
+      "text": "GND",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "shape": "parallelogram",
+        "textAlign": "center"
+      },
+      "zIndex": 5
+    },
+    {
+      "id": "b8ebbf0f152451a7",
+      "type": "text",
+      "x": 1395,
+      "y": -1161,
+      "width": 49,
+      "height": 19,
+      "text": "TX",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "shape": "parallelogram",
+        "textAlign": "center"
+      },
+      "zIndex": 6
+    },
+    {
+      "id": "328ef4466434476f",
+      "type": "text",
+      "x": 1414,
+      "y": -1161,
+      "width": 49,
+      "height": 19,
+      "text": "RX",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "shape": "parallelogram",
+        "textAlign": "center"
+      },
+      "zIndex": 7
+    },
+    {
+      "id": "c08ffbe477011695",
+      "type": "text",
+      "x": 1433,
+      "y": -1161,
+      "width": 49,
+      "height": 19,
+      "text": "5V",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "shape": "parallelogram",
+        "textAlign": "center"
+      },
+      "zIndex": 8
+    },
+    {
+      "id": "ea0f00232a460483",
+      "type": "group",
+      "x": 1284,
+      "y": -1413,
+      "width": 470,
+      "height": 310,
+      "zIndex": 9
+    },
+    {
+      "id": "29ce3919835dd93c",
+      "type": "text",
+      "x": -1093,
+      "y": -1546,
+      "width": 1027,
+      "height": 1182,
+      "text": "",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "shape": "pill",
+        "textAlign": "center"
+      },
+      "zIndex": 10
+    },
+    {
+      "id": "d86dde5847ee26b6",
+      "type": "text",
+      "x": -1087,
+      "y": -418,
+      "width": 159,
+      "height": 47,
+      "text": "NxtPX4v2",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 11
+    },
+    {
+      "id": "97f1eee6fa1f80fc",
+      "type": "file",
+      "x": -1072,
+      "y": -1539,
+      "width": 1000,
+      "height": 563,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/f976444c7df6546755ef.png",
+      "zIndex": 12
+    },
+    {
+      "id": "b0b2a002e0e1eaa0",
+      "type": "file",
+      "x": -1072,
+      "y": -976,
+      "width": 1000,
+      "height": 563,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/5e2bd0e1a5373c78aaf0.png",
+      "zIndex": 13
+    },
+    {
+      "id": "6242eafb3f38b5c8",
+      "type": "group",
+      "x": -1099,
+      "y": -1551,
+      "width": 1039,
+      "height": 1192,
+      "zIndex": 14
+    },
+    {
+      "id": "7b12d3f14a81343e",
+      "type": "group",
+      "x": -1111,
+      "y": -1563,
+      "width": 1063,
+      "height": 1216,
+      "zIndex": 15
+    },
+    {
+      "id": "eb0c332527216831",
+      "type": "text",
+      "x": 264,
+      "y": -1957,
+      "width": 734,
+      "height": 428,
+      "text": "",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "shape": "pill",
+        "textAlign": "center"
+      },
+      "zIndex": 16
+    },
+    {
+      "id": "525ec7a03a829c84",
+      "type": "text",
+      "x": 282,
+      "y": -1576,
+      "width": 114,
+      "height": 47,
+      "text": "TRS接收机",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 17
+    },
+    {
+      "id": "9b23fba9eb55d709",
+      "type": "group",
+      "x": 252,
+      "y": -1969,
+      "width": 758,
+      "height": 452,
+      "zIndex": 18
+    },
+    {
+      "id": "6888e5b51967897c",
+      "type": "file",
+      "x": 282,
+      "y": -1944,
+      "width": 634,
+      "height": 368,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/a0e00dce4a5adfb854f8.png",
+      "zIndex": 19
+    },
+    {
+      "id": "257b769e5d4ad0f8",
+      "type": "group",
+      "x": 240,
+      "y": -1981,
+      "width": 782,
+      "height": 476,
+      "zIndex": 20
+    },
+    {
+      "id": "a2baa7b4650a1a5b",
+      "type": "text",
+      "x": 400,
+      "y": -3027,
+      "width": 681,
+      "height": 635,
+      "text": "",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "shape": "pill",
+        "textAlign": "center"
+      },
+      "zIndex": 21
+    },
+    {
+      "id": "a2159af405c23a1c",
+      "type": "text",
+      "x": 413,
+      "y": -2462,
+      "width": 164,
+      "height": 70,
+      "text": "TRS遥数一体高频头",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 22
+    },
+    {
+      "id": "53b052ff6c045c61",
+      "type": "file",
+      "x": 432,
+      "y": -2998,
+      "width": 635,
+      "height": 538,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/492d8beb77871b1f7736.png",
+      "zIndex": 23
+    },
+    {
+      "id": "475e52f1ac2209d4",
+      "type": "group",
+      "x": 388,
+      "y": -3039,
+      "width": 705,
+      "height": 659,
+      "zIndex": 24
+    },
+    {
+      "id": "049f1358a686edea",
+      "type": "text",
+      "x": -1330,
+      "y": -3004,
+      "width": 1451,
+      "height": 1100,
+      "text": "",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "shape": "pill",
+        "textAlign": "center"
+      },
+      "zIndex": 25
+    },
+    {
+      "id": "37efbac9676b691f",
+      "type": "text",
+      "x": -1309,
+      "y": -1972,
+      "width": 350,
+      "height": 82,
+      "text": "动力（电池+四合一电子调速器）",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 26
+    },
+    {
+      "id": "d287c7d07701c7f5",
+      "type": "group",
+      "x": -1342,
+      "y": -3016,
+      "width": 1475,
+      "height": 1138,
+      "zIndex": 27
+    },
+    {
+      "id": "0ca34d6b5addaaf9",
+      "type": "group",
+      "x": -1354,
+      "y": -3028,
+      "width": 1499,
+      "height": 1162,
+      "zIndex": 28
+    },
+    {
+      "id": "4b41045a8fc82865",
+      "type": "file",
+      "x": -878,
+      "y": -2471,
+      "width": 530,
+      "height": 511,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/08957b13806d5a5591c7.png",
+      "zIndex": 29
+    },
+    {
+      "id": "803b4c362b8639ee",
+      "type": "file",
+      "x": -1272,
+      "y": -2159,
+      "width": 164,
+      "height": 140,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/c030ab1a4cd90f9935b3.png",
+      "zIndex": 30
+    },
+    {
+      "id": "a21369f321dec9e9",
+      "type": "file",
+      "x": -131,
+      "y": -2159,
+      "width": 164,
+      "height": 140,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/c030ab1a4cd90f9935b3.png",
+      "zIndex": 31
+    },
+    {
+      "id": "d3b73d8654667857",
+      "type": "file",
+      "x": -131,
+      "y": -2351,
+      "width": 164,
+      "height": 140,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/c030ab1a4cd90f9935b3.png",
+      "zIndex": 32
+    },
+    {
+      "id": "0c59e2be83d12f8d",
+      "type": "file",
+      "x": -1272,
+      "y": -2367,
+      "width": 164,
+      "height": 140,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/c030ab1a4cd90f9935b3.png",
+      "zIndex": 33
+    },
+    {
+      "id": "ff366f73a6a1709c",
+      "type": "file",
+      "x": -886,
+      "y": -2968,
+      "width": 164,
+      "height": 410,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/284b306aa9adab1099f2.png",
+      "zIndex": 34
+    },
+    {
+      "id": "3d6272acaccc9239",
+      "type": "group",
+      "x": -1140,
+      "y": -2360,
+      "width": 276,
+      "height": 134,
+      "zIndex": 35
+    },
+    {
+      "id": "8e70883ca7162514",
+      "type": "group",
+      "x": -361,
+      "y": -2156,
+      "width": 275,
+      "height": 134,
+      "zIndex": 36
+    },
+    {
+      "id": "c76829d949cb5237",
+      "type": "group",
+      "x": -361,
+      "y": -2348,
+      "width": 275,
+      "height": 134,
+      "zIndex": 37
+    },
+    {
+      "id": "098c60981e94c4f4",
+      "type": "group",
+      "x": -1140,
+      "y": -2156,
+      "width": 276,
+      "height": 134,
+      "zIndex": 38
+    },
+    {
+      "id": "6be1a1658a8c8bd5",
+      "type": "group",
+      "x": -1284,
+      "y": -2980,
+      "width": 1329,
+      "height": 1032,
+      "zIndex": 39
+    },
+    {
+      "id": "0f30e6b6f333283a",
+      "type": "file",
+      "x": -433,
+      "y": -2979,
+      "width": 496,
+      "height": 496,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/67ab430cce03848f442e.png",
+      "zIndex": 40
+    },
+    {
+      "id": "563560fc573310e6",
+      "type": "group",
+      "x": -1296,
+      "y": -2992,
+      "width": 1371,
+      "height": 1056,
+      "zIndex": 41
+    },
+    {
+      "id": "386720cc1b79ff31",
+      "type": "group",
+      "x": -1366,
+      "y": -3040,
+      "width": 1523,
+      "height": 1186,
+      "zIndex": 42
+    },
+    {
+      "id": "e3f7c0db889615f4",
+      "type": "text",
+      "x": 502,
+      "y": -1244,
+      "width": 120,
+      "height": 43,
+      "text": "数传",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 43
+    },
+    {
+      "id": "2ae7f2ad1a3e36ef",
+      "type": "text",
+      "x": -60,
+      "y": -1244,
+      "width": 378,
+      "height": 43,
+      "text": "TELEM1 mavlink1 serial (/dev/ttyS1 @57600)",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 44
+    },
+    {
+      "id": "1b4778c2e63b8de0",
+      "type": "text",
+      "x": 502,
+      "y": -1380,
+      "width": 120,
+      "height": 43,
+      "text": "遥控",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 45
+    },
+    {
+      "id": "cbf9bb2e03811a79",
+      "type": "text",
+      "x": -560,
+      "y": -1666,
+      "width": 162,
+      "height": 47,
+      "text": "电调与飞控通信",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 46
+    },
+    {
+      "id": "ce22e4237cd93bb8",
+      "type": "text",
+      "x": -1667,
+      "y": -1475,
+      "width": 404,
+      "height": 259,
+      "text": "",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "shape": "pill",
+        "textAlign": "center"
+      },
+      "zIndex": 47
+    },
+    {
+      "id": "3f72bc8ee0d3eb5b",
+      "type": "text",
+      "x": -1657,
+      "y": -1245,
+      "width": 63,
+      "height": 28,
+      "text": "TF卡",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 48
+    },
+    {
+      "id": "d4dd5ed4d72806b6",
+      "type": "group",
+      "x": -1679,
+      "y": -1487,
+      "width": 428,
+      "height": 283,
+      "zIndex": 49
+    },
+    {
+      "id": "f313387abf23169e",
+      "type": "file",
+      "x": -1659,
+      "y": -1373,
+      "width": 171,
+      "height": 129,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/b7a3fb4bd046d66dc50e.png",
+      "zIndex": 50
+    },
+    {
+      "id": "b37011d406739cf4",
+      "type": "text",
+      "x": -1645,
+      "y": -1475,
+      "width": 250,
+      "height": 43,
+      "text": "/fs/microsd/etc/extras.txt",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 51
+    },
+    {
+      "id": "b9a8f977637a19e1",
+      "type": "text",
+      "x": -1645,
+      "y": -1442,
+      "width": 357,
+      "height": 69,
+      "text": "",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "shape": "rectangle",
+        "textAlign": "center"
+      },
+      "zIndex": 52
+    },
+    {
+      "id": "364078492fe3eabd",
+      "type": "text",
+      "x": -1639,
+      "y": -1436,
+      "width": 430,
+      "height": 85,
+      "text": "mavlink stream -d /dev/ttyS3 -s ATTITUDE -r 200\nmavlink stream -d /dev/ttyS3 -s HIGHRES\\_IMU -r 1000",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 53
+    },
+    {
+      "id": "d4ffcd2837d49b6d",
+      "type": "group",
+      "x": -1691,
+      "y": -1499,
+      "width": 494,
+      "height": 307,
+      "zIndex": 54
+    },
+    {
+      "id": "ad9ca048ad221791",
+      "type": "text",
+      "x": -263,
+      "y": -1156,
+      "width": 122,
+      "height": 43,
+      "text": "/dev/ttyS3",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 55
+    },
+    {
+      "id": "06ca2a8065ddf3bc",
+      "type": "text",
+      "x": 102,
+      "y": -921,
+      "width": 531,
+      "height": 410,
+      "text": "",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "shape": "pill",
+        "textAlign": "center"
+      },
+      "zIndex": 56
+    },
+    {
+      "id": "229d0962f1415fc6",
+      "type": "text",
+      "x": 102,
+      "y": -919,
+      "width": 209,
+      "height": 41,
+      "text": "orinNX与载板",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 57
+    },
+    {
+      "id": "99757abce365851f",
+      "type": "file",
+      "x": 143,
+      "y": -878,
+      "width": 412,
+      "height": 349,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/5aa2e7236c9f2c53b9fa.png",
+      "zIndex": 58
+    },
+    {
+      "id": "4857cc686b6d1534",
+      "type": "group",
+      "x": 90,
+      "y": -933,
+      "width": 555,
+      "height": 434,
+      "zIndex": 59
+    },
+    {
+      "id": "15c6613d946cfb27",
+      "type": "text",
+      "x": -60,
+      "y": -1093,
+      "width": 370,
+      "height": 43,
+      "text": "GPS1 mavlink2 serial (/dev/ttyS0 @115200)",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 60
+    },
+    {
+      "id": "2312ce7ab8bc8252",
+      "type": "text",
+      "x": -504,
+      "y": -364,
+      "width": 469,
+      "height": 43,
+      "text": "TELEM2 mavlink0 serial (/dev/ttyS3 @921600)",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 61
+    },
+    {
+      "id": "0f06296c3cd6b2d0",
+      "type": "text",
+      "x": 83,
+      "y": -502,
+      "width": 155,
+      "height": 47,
+      "text": "/dev/ttyTHS0",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 62
+    },
+    {
+      "id": "3dca39a6dc711b0f",
+      "type": "text",
+      "x": 851,
+      "y": -921,
+      "width": 427,
+      "height": 222,
+      "text": "",
+      "color": "#FFFFFF",
+      "styleAttributes": {
+        "shape": "pill",
+        "textAlign": "center"
+      },
+      "zIndex": 63
+    },
+    {
+      "id": "f2c79f466047831d",
+      "type": "file",
+      "x": 887,
+      "y": -874,
+      "width": 356,
+      "height": 153,
+      "file": "99-模板与附件/语雀可编辑画板/画板素材/11e5b4fd0b8a03ff9ac5.png",
+      "zIndex": 64
+    },
+    {
+      "id": "d6787978222db768",
+      "type": "text",
+      "x": 851,
+      "y": -919,
+      "width": 209,
+      "height": 41,
+      "text": "realsense D435",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 65
+    },
+    {
+      "id": "d9ee1fa790e9ae9d",
+      "type": "group",
+      "x": 839,
+      "y": -933,
+      "width": 451,
+      "height": 246,
+      "zIndex": 66
+    },
+    {
+      "id": "87c790073980757f",
+      "type": "text",
+      "x": -878,
+      "y": -2240,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 67
+    },
+    {
+      "id": "675307045b0f4089",
+      "type": "text",
+      "x": -1126,
+      "y": -2260,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 68
+    },
+    {
+      "id": "fd7b84cc805c648a",
+      "type": "text",
+      "x": -878,
+      "y": -2288,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 69
+    },
+    {
+      "id": "5b5f6d10d4d551ef",
+      "type": "text",
+      "x": -1126,
+      "y": -2288,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 70
+    },
+    {
+      "id": "b3037617be644166",
+      "type": "text",
+      "x": -878,
+      "y": -2348,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 71
+    },
+    {
+      "id": "f89b4e9740798d01",
+      "type": "text",
+      "x": -1128,
+      "y": -2317,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 72
+    },
+    {
+      "id": "d54272df26975489",
+      "type": "text",
+      "x": -349,
+      "y": -2144,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 73
+    },
+    {
+      "id": "a483f66ff5aa52ee",
+      "type": "text",
+      "x": -101,
+      "y": -2123,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 74
+    },
+    {
+      "id": "a55d68383eb8a05a",
+      "type": "text",
+      "x": -349,
+      "y": -2096,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 75
+    },
+    {
+      "id": "32e9f69de1097927",
+      "type": "text",
+      "x": -101,
+      "y": -2096,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 76
+    },
+    {
+      "id": "0dc32060259b851c",
+      "type": "text",
+      "x": -349,
+      "y": -2036,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 77
+    },
+    {
+      "id": "f09d75d0287399f6",
+      "type": "text",
+      "x": -100,
+      "y": -2067,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 78
+    },
+    {
+      "id": "2c07e1b077325ad1",
+      "type": "text",
+      "x": -349,
+      "y": -2336,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 79
+    },
+    {
+      "id": "39abd6934fc8ffad",
+      "type": "text",
+      "x": -101,
+      "y": -2316,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 80
+    },
+    {
+      "id": "1a7ae8aefa6a9bc1",
+      "type": "text",
+      "x": -349,
+      "y": -2288,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 81
+    },
+    {
+      "id": "b70ea620ecbe1707",
+      "type": "text",
+      "x": -101,
+      "y": -2288,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 82
+    },
+    {
+      "id": "06ce879c72dc2988",
+      "type": "text",
+      "x": -349,
+      "y": -2228,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 83
+    },
+    {
+      "id": "52a195044cf1d78a",
+      "type": "text",
+      "x": -100,
+      "y": -2259,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 84
+    },
+    {
+      "id": "8c3683e2d964d09a",
+      "type": "text",
+      "x": -878,
+      "y": -2036,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 85
+    },
+    {
+      "id": "cc4d4e3c480dce14",
+      "type": "text",
+      "x": -1126,
+      "y": -2056,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 86
+    },
+    {
+      "id": "2f046b97591edc20",
+      "type": "text",
+      "x": -878,
+      "y": -2084,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 87
+    },
+    {
+      "id": "e2aa61ffc2a157d3",
+      "type": "text",
+      "x": -1126,
+      "y": -2084,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 88
+    },
+    {
+      "id": "05dc366d6c866b95",
+      "type": "text",
+      "x": -878,
+      "y": -2144,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 89
+    },
+    {
+      "id": "b4b3822238e30618",
+      "type": "text",
+      "x": -1128,
+      "y": -2113,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 90
+    },
+    {
+      "id": "14d5d91f5ccfac42",
+      "type": "text",
+      "x": -563,
+      "y": -2532,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 91
+    },
+    {
+      "id": "89d42f158ed0b4f4",
+      "type": "text",
+      "x": -676,
+      "y": -2576,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 92
+    },
+    {
+      "id": "92899b644c4ecd8e",
+      "type": "text",
+      "x": -272,
+      "y": -1199,
+      "width": 2,
+      "height": 2,
+      "text": "",
+      "styleAttributes": {
+        "border": "invisible"
+      },
+      "zIndex": 93
+    }
+  ],
+  "edges": [
+    {
+      "id": "2930360a02d366bc",
+      "fromNode": "6888e5b51967897c",
+      "fromSide": "top",
+      "toNode": "53b052ff6c045c61",
+      "toSide": "bottom",
+      "fromEnd": "arrow",
+      "toEnd": "arrow",
+      "styleAttributes": {
+        "pathfindingMethod": "square",
+        "path": "short-dashed"
+      },
+      "color": "#585A5A"
+    },
+    {
+      "id": "258903515d36df24",
+      "fromNode": "ff366f73a6a1709c",
+      "fromSide": "bottom",
+      "toNode": "4b41045a8fc82865",
+      "toSide": "bottom",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#df2a3f"
+    },
+    {
+      "id": "71007c05d8380e5b",
+      "fromNode": "ff366f73a6a1709c",
+      "fromSide": "bottom",
+      "toNode": "4b41045a8fc82865",
+      "toSide": "bottom",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "897abc0327d62062",
+      "fromNode": "87c790073980757f",
+      "fromSide": "left",
+      "toNode": "675307045b0f4089",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "c8d902b17271821f",
+      "fromNode": "fd7b84cc805c648a",
+      "fromSide": "left",
+      "toNode": "5b5f6d10d4d551ef",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "f41dc66e174d33ee",
+      "fromNode": "b3037617be644166",
+      "fromSide": "left",
+      "toNode": "f89b4e9740798d01",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "bfdaa3790948b4c8",
+      "fromNode": "d54272df26975489",
+      "fromSide": "right",
+      "toNode": "a483f66ff5aa52ee",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "e7eefce72e7c4b77",
+      "fromNode": "a55d68383eb8a05a",
+      "fromSide": "right",
+      "toNode": "32e9f69de1097927",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "fa368b374f256e57",
+      "fromNode": "0dc32060259b851c",
+      "fromSide": "right",
+      "toNode": "f09d75d0287399f6",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "78a6d40023f42d41",
+      "fromNode": "2c07e1b077325ad1",
+      "fromSide": "right",
+      "toNode": "39abd6934fc8ffad",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "01e8f013dfff0e1d",
+      "fromNode": "1a7ae8aefa6a9bc1",
+      "fromSide": "right",
+      "toNode": "b70ea620ecbe1707",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "bea5940bb3e7eccd",
+      "fromNode": "06ce879c72dc2988",
+      "fromSide": "right",
+      "toNode": "52a195044cf1d78a",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "37dd4f24d94e11ca",
+      "fromNode": "8c3683e2d964d09a",
+      "fromSide": "left",
+      "toNode": "cc4d4e3c480dce14",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "30db218639eb1edc",
+      "fromNode": "2f046b97591edc20",
+      "fromSide": "left",
+      "toNode": "e2aa61ffc2a157d3",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "3338710b70b51fcd",
+      "fromNode": "05dc366d6c866b95",
+      "fromSide": "left",
+      "toNode": "b4b3822238e30618",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "61f8477e102c2f32",
+      "fromNode": "14d5d91f5ccfac42",
+      "fromSide": "right",
+      "toNode": "0f30e6b6f333283a",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#df2a3f"
+    },
+    {
+      "id": "45c552475e4b2ce9",
+      "fromNode": "0f30e6b6f333283a",
+      "fromSide": "left",
+      "toNode": "89d42f158ed0b4f4",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "f5d343c17307e115",
+      "fromNode": "97f1eee6fa1f80fc",
+      "fromSide": "right",
+      "toNode": "6888e5b51967897c",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "8d4a8be32bb2dc94",
+      "fromNode": "92899b644c4ecd8e",
+      "fromSide": "right",
+      "toNode": "6888e5b51967897c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "6038b739ffa8b682",
+      "fromNode": "97f1eee6fa1f80fc",
+      "fromSide": "bottom",
+      "toNode": "2458c666f0d2b6b0",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "e33c32d3e14c475f",
+      "fromNode": "97f1eee6fa1f80fc",
+      "fromSide": "top",
+      "toNode": "4b41045a8fc82865",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "794afd5cc46b52ba",
+      "fromNode": "f313387abf23169e",
+      "fromSide": "right",
+      "toNode": "97f1eee6fa1f80fc",
+      "toSide": "bottom",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "f378534c6c726674",
+      "fromNode": "b0b2a002e0e1eaa0",
+      "fromSide": "bottom",
+      "toNode": "99757abce365851f",
+      "toSide": "bottom",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    },
+    {
+      "id": "a7d894416dcc8901",
+      "fromNode": "99757abce365851f",
+      "fromSide": "right",
+      "toNode": "f2c79f466047831d",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "square"
+      },
+      "color": "#262626"
+    }
+  ]
+}

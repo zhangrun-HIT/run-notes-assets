@@ -1,0 +1,955 @@
+{
+  "diagramData": {
+    "head": {
+      "version": "2.0.0",
+      "theme": {
+        "name": "default"
+      },
+      "rough": {
+        "name": "default"
+      }
+    },
+    "body": [
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:left;\"><span style=\"font-weight:bold; font-size:22px;\">PX4飞控板</span></div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "8f4d26ef-a8cc-4ae3-bfb1-1d116d22cbe8",
+        "x": -251.50003051757812,
+        "y": 93.83749389648438,
+        "fill": {
+          "color": "#e4f3e7"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 1233.2276084863279,
+        "height": 203.18560600213425,
+        "zIndex": 0,
+        "rotate": 0,
+        "textVerticalAlign": "top"
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:left;\"><span style=\"font-size:22px; font-weight:bold;\">Orin机载电脑</span></div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "bd2100c9-a636-454c-918c-446a6f60801f",
+        "x": -251.5000610351563,
+        "y": 372.70807897973486,
+        "fill": {
+          "color": "#e1effa"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 1233.2276084863279,
+        "height": 216.15936279296875,
+        "zIndex": 1,
+        "rotate": 0,
+        "textVerticalAlign": "top"
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">&nbsp;<span style=\"font-weight:bold; font-size:18px;\">EKF2状态估计</span></div><div style=\"text-align:center;\">飞控IMU预测</div><div style=\"text-align:center;\">外部视觉位置/速度/yaw</div><div style=\"text-align:center;\">统一local_position</div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "09457fff-27fe-42b0-9c43-6ec77543296d",
+        "x": -243.42470423385612,
+        "y": 142.40330229317453,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 204,
+        "height": 132,
+        "zIndex": 2,
+        "rotate": 0
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">&nbsp;<span style=\"font-weight:bold; font-size:18px;\">姿态与角速度内环</span></div><div style=\"text-align:center;\">姿态控制器</div><div style=\"text-align:center;\">角速度控制器</div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "775ec91c-32b5-4b4e-8b10-80dbfcaa509c",
+        "x": 381.374970474243,
+        "y": 169.90330229317453,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 204,
+        "height": 77,
+        "rotate": 0,
+        "zIndex": 3
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\"><span style=\"font-size:18px; font-weight:bold;\">混控器</span></div><div style=\"text-align:center;\">电机PWM</div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "be80ff31-9410-4599-86cb-c15bf5d86914",
+        "x": 708.9055485916138,
+        "y": 169.90330229317453,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 204,
+        "height": 77,
+        "rotate": 0,
+        "zIndex": 4
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0,
+            0.5
+          ],
+          "id": "be80ff31-9410-4599-86cb-c15bf5d86914"
+        },
+        "type": "line",
+        "source": {
+          "id": "775ec91c-32b5-4b4e-8b10-80dbfcaa509c",
+          "connection": "E"
+        },
+        "stroke": {
+          "color": "#dfb85d"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "c30ca771-f94d-492b-a3f7-1b744bfcbc66",
+        "controlPoints": [
+          [
+            647.1402595329284,
+            208.40330229317453,
+            "V"
+          ]
+        ],
+        "zIndex": 5,
+        "textPosition": 0.5221312945803733,
+        "html": "<div style=\"text-align:center;\">期望力矩​</div>",
+        "opacity": 1,
+        "textDirection": "right"
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:left;\"><span style=\"font-size:22px; font-weight:bold;\">无人机硬件</span></div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "2a7ed1da-74c6-480a-9b14-9a4a0673b2f9",
+        "x": 1036.4361267089844,
+        "y": 92.49739825585937,
+        "fill": {
+          "color": "#fae6e6"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 267,
+        "height": 392.49945843359376,
+        "rotate": 0,
+        "textVerticalAlign": "top",
+        "zIndex": 6
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\"><span style=\"font-size:18px; font-weight:700;\">动力系统</span></div><div style=\"text-align:center;\">电调ESC</div><div style=\"text-align:center;\">电机/桨叶</div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "8cf7731a-8d5e-4190-82bf-8fb4065468b1",
+        "x": 1077.9361267089844,
+        "y": 126.99739825585937,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 204,
+        "height": 77,
+        "rotate": 0,
+        "zIndex": 7
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\"><span style=\"font-size:18px; font-weight:700;\">传感器</span></div><div style=\"text-align:center;\">Livox Mid-360/IMU</div><div style=\"text-align:center;\">D455 RGB-D</div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "9f0c2065-8ce2-4d54-982c-5cdd01dfefa0",
+        "x": 1077.9361267089844,
+        "y": 360.49114215234374,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 204,
+        "height": 77,
+        "rotate": 0,
+        "zIndex": 8
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\"><span style=\"font-size:18px; font-weight:700;\">飞控硬件</span></div><div style=\"text-align:center;\">IMU</div><div style=\"text-align:center;\">RC接收机</div><div style=\"text-align:center;\">电源/电池</div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "e9c88936-d639-4af2-925d-96b3a74fd174",
+        "x": 1077.9361267089844,
+        "y": 225.94270312646483,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 204,
+        "height": 111.2671890258789,
+        "rotate": 0,
+        "zIndex": 9
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">&nbsp;<span style=\"font-weight:bold; font-size:18px;\">轨迹规划器</span></div><div style=\"text-align:center;\">PositionCommand</div><div style=\"text-align:center;\">位置/速度/加速度</div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "cc69b6aa-5b84-4c7d-bf6e-250968b90570",
+        "x": -230.1000518798828,
+        "y": 434.50651037621924,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 141.1999969482422,
+        "height": 92.5625,
+        "rotate": 0,
+        "zIndex": 10
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">&nbsp;<span style=\"font-size:18px; font-weight:700;\">安全桥接</span></div><div style=\"text-align:center;\">PositionCommand</div><div style=\"text-align:center;\">坐标系对齐</div><div style=\"text-align:center;\">限速/限加速度</div><div style=\"text-align:center;\">超时保持当前位置</div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "0c056246-f0eb-417d-be44-9b2fcd56d7bd",
+        "x": 114.24992752075195,
+        "y": 407.78776037621924,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 173.50000762939453,
+        "height": 146,
+        "rotate": 0,
+        "zIndex": 11
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">&nbsp;<span style=\"font-size:18px; font-weight:700;\">MAVROS</span></div><div style=\"text-align:center;\">ROS&lt;-&gt;MAVlink</div><div style=\"text-align:center;\">状态订阅</div><div style=\"text-align:center;\">姿态推力下发</div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "cbc1834e-eb97-4ab8-a3b9-800f8a1cda80",
+        "x": 420.7499237060547,
+        "y": 414.78776037621924,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 141.1999969482422,
+        "height": 132,
+        "rotate": 0,
+        "zIndex": 12
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">&nbsp;<span style=\"font-size:18px; font-weight:700;\">FAST-LIVO2</span></div><div style=\"text-align:center;\">雷达视觉惯性里程计</div><div style=\"text-align:center;\">机体外参变换</div><div style=\"text-align:center;\">位置/速度/姿态</div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "664233dc-f841-4eaa-9385-ed8f5008e4f8",
+        "x": 762.8506807734377,
+        "y": 425.1541658632798,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 152.6999969482422,
+        "height": 111.2671890258789,
+        "rotate": 0,
+        "zIndex": 13
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "8cf7731a-8d5e-4190-82bf-8fb4065468b1"
+        },
+        "type": "line",
+        "source": {
+          "id": "be80ff31-9410-4599-86cb-c15bf5d86914",
+          "connection": "E"
+        },
+        "stroke": {
+          "color": "#e48484"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "ff3e8c7e-9358-4de7-b37e-cf339076a3f6",
+        "zIndex": 14,
+        "textPosition": 0.7273549014224803,
+        "html": "<div style=\"text-align:center;\">PWM​</div>",
+        "opacity": 1,
+        "textDirection": "center"
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#77c386"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0.5,
+            0
+          ],
+          "id": "09457fff-27fe-42b0-9c43-6ec77543296d"
+        },
+        "source": {
+          "id": "e9c88936-d639-4af2-925d-96b3a74fd174",
+          "connection": "E"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "13bc6068-0bd9-461f-afa9-45f2e5f73230",
+        "controlPoints": [
+          [
+            1336.0850009918215,
+            166.97798722912597,
+            "H"
+          ],
+          [
+            633.2924776077272,
+            52.379676818847656,
+            "V"
+          ]
+        ],
+        "zIndex": 15,
+        "textPosition": 0.5664740066514675,
+        "html": "<div style=\"text-align:center;\">IMU/RC/BAT​</div>"
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#dfb85d"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0,
+            0.5
+          ],
+          "id": "775ec91c-32b5-4b4e-8b10-80dbfcaa509c"
+        },
+        "source": {
+          "id": "6a422334-df04-490b-af09-92ecf9324c3b",
+          "connection": [
+            1,
+            0.4898477602982954
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "414e5da1-eacf-48a6-a3b8-590660437727",
+        "zIndex": 16,
+        "textPosition": 0.5165155189029903,
+        "html": "<div style=\"text-align:center;\">姿态+推力​</div>",
+        "controlPoints": [],
+        "opacity": 1,
+        "textDirection": "center"
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#69b1e4"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            1,
+            0.5
+          ],
+          "id": "cbc1834e-eb97-4ab8-a3b9-800f8a1cda80"
+        },
+        "source": {
+          "id": "664233dc-f841-4eaa-9385-ed8f5008e4f8",
+          "connection": "W"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "088087b7-1a43-4825-9fd1-804291d85f62",
+        "zIndex": 17,
+        "textPosition": 0.5184823385304654,
+        "html": "<div style=\"text-align:center;\">/mavros/odometry/out</div>",
+        "opacity": 1,
+        "textDirection": "center"
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#dfb85d"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0,
+            0.5
+          ],
+          "id": "cbc1834e-eb97-4ab8-a3b9-800f8a1cda80"
+        },
+        "source": {
+          "id": "0c056246-f0eb-417d-be44-9b2fcd56d7bd",
+          "connection": [
+            1,
+            0.5
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "ed60e637-c94b-4210-8add-5cb2996df1e5",
+        "controlPoints": [
+          [
+            354.2499294281006,
+            480.78776037621924,
+            "V"
+          ]
+        ],
+        "zIndex": 18,
+        "textPosition": 0.4696219417124048,
+        "html": "<div style=\"text-align:center;\">本地设定值</div>",
+        "opacity": 1
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#dfb85d"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0,
+            0.5
+          ],
+          "id": "0c056246-f0eb-417d-be44-9b2fcd56d7bd"
+        },
+        "source": {
+          "id": "cc69b6aa-5b84-4c7d-bf6e-250968b90570",
+          "connection": "E"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "6ec81327-7b38-4c25-bbbc-19db091deb90",
+        "zIndex": 19,
+        "textPosition": 0.4606837452922256,
+        "html": "<div style=\"text-align:center;\">轨迹指令​</div>"
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#dfb85d"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0.5,
+            1
+          ],
+          "id": "6a422334-df04-490b-af09-92ecf9324c3b"
+        },
+        "source": {
+          "id": "cbc1834e-eb97-4ab8-a3b9-800f8a1cda80",
+          "connection": [
+            0.5,
+            0
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "3bf0b693-ce20-4a21-a96a-2c4fdfebf86e",
+        "controlPoints": [
+          [
+            334.3960820344049,
+            327.3186872145667,
+            "V"
+          ]
+        ],
+        "zIndex": 20,
+        "textPosition": 0.45110435608469407,
+        "html": "<div style=\"text-align:center;\">OFFBOARD_setpoint</div>",
+        "opacity": 1
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#77c386"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            1,
+            0.5
+          ],
+          "id": "664233dc-f841-4eaa-9385-ed8f5008e4f8"
+        },
+        "source": {
+          "marker": "none",
+          "id": "9f0c2065-8ce2-4d54-982c-5cdd01dfefa0",
+          "connection": "W"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "ec90f804-ebc6-48a1-8955-e49f9e2e7e25",
+        "zIndex": 21,
+        "textPosition": 0.5931213420556786,
+        "html": "<div style=\"text-align:center;\">点云/IMU/图像​</div>",
+        "textDirection": "center",
+        "opacity": 1
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#69b1e4"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0.5,
+            1
+          ],
+          "id": "09457fff-27fe-42b0-9c43-6ec77543296d"
+        },
+        "source": {
+          "id": "cbc1834e-eb97-4ab8-a3b9-800f8a1cda80",
+          "connection": [
+            0.2620396657201246,
+            0
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "4ee0f216-6af8-446a-aac4-9c06e7b95cfd",
+        "controlPoints": [],
+        "zIndex": 22,
+        "textPosition": 0.5587033561111266,
+        "html": "<div style=\"text-align:center;\">MAVLink ODOMETRY​</div>",
+        "opacity": 1
+      },
+      {
+        "shape": "straight",
+        "stroke": {
+          "width": 2,
+          "color": "#69b1e4"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            -180.95502952575697,
+            617.9666956369921
+          ]
+        },
+        "source": {
+          "connection": [
+            -229.465029525757,
+            617.9666956369921
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "81816047-f78c-41c6-9345-5dec397ac7f1",
+        "zIndex": 23
+      },
+      {
+        "shape": "straight",
+        "stroke": {
+          "width": 2,
+          "color": "#dfb85d"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            -21.09252952575693,
+            619.0691956369919
+          ]
+        },
+        "source": {
+          "connection": [
+            -69.60252952575695,
+            619.0691956369919
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "eeb4b744-4864-424d-abdf-5ce9e95c5aad",
+        "zIndex": 24
+      },
+      {
+        "shape": "straight",
+        "stroke": {
+          "width": 2,
+          "color": "#77c386"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            154.20497047424323,
+            619.0691956369922
+          ]
+        },
+        "source": {
+          "connection": [
+            105.6949704742432,
+            619.0691956369922
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "936c3c5c-32de-40a2-bfa4-3095e575eda3",
+        "zIndex": 25
+      },
+      {
+        "shape": "straight",
+        "stroke": {
+          "width": 2,
+          "color": "#e48484"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            312.96497047424333,
+            620.171695636992
+          ]
+        },
+        "source": {
+          "connection": [
+            264.4549704742433,
+            620.171695636992
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "0d3cb52e-12ea-4146-bd5f-55a6bab8ad63",
+        "zIndex": 26,
+        "textPosition": 0.9727344620156217,
+        "textDirection": "left",
+        "opacity": 1
+      },
+      {
+        "type": "text",
+        "html": "里程计/状态",
+        "shape": "text",
+        "id": "819b07d2-008e-47de-a422-f51f04149c54",
+        "x": -173.237529525757,
+        "y": 602.531695636992,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 27
+      },
+      {
+        "type": "text",
+        "html": "期望/设定值",
+        "shape": "text",
+        "id": "5755345f-b042-484c-8cab-5fbfc49db0ba",
+        "x": -17.785029525756954,
+        "y": 602.531695636992,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 28
+      },
+      {
+        "type": "text",
+        "html": "传感器数据",
+        "shape": "text",
+        "id": "8d9d2bd4-307a-4ec9-a43f-b034ef41ba8d",
+        "x": 158.99993133544922,
+        "y": 602.531695636992,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 29
+      },
+      {
+        "type": "text",
+        "html": "执行机构",
+        "shape": "text",
+        "id": "752cd0a6-f59d-44e5-b9b5-ee0a4f0b2e3a",
+        "x": 317.374970474243,
+        "y": 602.531695636992,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 30
+      },
+      {
+        "shape": "straight",
+        "stroke": {
+          "width": 2,
+          "color": "#a287e1"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            475.03247047424327,
+            619.0691956369919
+          ]
+        },
+        "source": {
+          "connection": [
+            426.52247047424316,
+            619.0691956369919
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "f3a783ce-1de7-4865-8b40-6d44bae41c58",
+        "textPosition": 0.9727344620156217,
+        "textDirection": "left",
+        "opacity": 1,
+        "zIndex": 31
+      },
+      {
+        "type": "text",
+        "html": "反馈",
+        "shape": "text",
+        "id": "4cf15c2e-054d-4f48-8075-aefe1753ef99",
+        "x": 482.7499704742429,
+        "y": 602.531695636992,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 32
+      },
+      {
+        "type": "text",
+        "html": " ",
+        "x": 469.1705770690288,
+        "y": 465.9131122365857,
+        "id": "7149467d-13c3-4a3e-8ad5-35a296b8b8ab",
+        "zIndex": 33
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">&nbsp;<span style=\"font-weight:bold; font-size:18px;\">PX4原生MPC</span></div><div style=\"text-align:center;\">位置控制器</div><div style=\"text-align:center;\">速度PID</div><div style=\"text-align:center;\">加速度/倾角/推力约束</div><div style=\"text-align:center;\">起降与失效保护</div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "6a422334-df04-490b-af09-92ecf9324c3b",
+        "x": 75.44224188863404,
+        "y": 142.40330229317453,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 204,
+        "height": 132,
+        "rotate": 0,
+        "zIndex": 34
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0,
+            0.5
+          ],
+          "id": "6a422334-df04-490b-af09-92ecf9324c3b"
+        },
+        "type": "line",
+        "source": {
+          "id": "09457fff-27fe-42b0-9c43-6ec77543296d",
+          "connection": "E"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "d75deb40-f077-4b1c-97a3-85dee5fa8487",
+        "zIndex": 35,
+        "textPosition": 0.47184173327692813,
+        "html": "<div style=\"text-align:center;\">local_position​</div>",
+        "textDirection": "center",
+        "opacity": 1
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0.6981392654718137,
+            1
+          ],
+          "id": "6a422334-df04-490b-af09-92ecf9324c3b"
+        },
+        "type": "line",
+        "source": {
+          "id": "e9c88936-d639-4af2-925d-96b3a74fd174",
+          "connection": [
+            1.5998578009220735e-08,
+            0.7609159426832656
+          ]
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "5258ff51-d053-4e7f-b778-192c89abc9a4",
+        "controlPoints": [
+          [
+            647.8993910087892,
+            312.17089355659266,
+            "V"
+          ]
+        ],
+        "zIndex": 36,
+        "textPosition": 0.42498391166919675,
+        "html": "<div style=\"text-align:center;\">Position模式遥控期望​</div>"
+      }
+    ]
+  },
+  "viewportOption": "adapt",
+  "viewportSetting": {
+    "zoom": 0.6115358687083859,
+    "tlCanvasPoint": [
+      -751.1721841564737,
+      24.621020370324338,
+      1
+    ],
+    "width": 1601.4000244140625,
+    "height": 496.125
+  },
+  "search": "PX4飞控板Orin机载电脑 EKF2状态估计飞控IMU预测外部视觉位置/速度/yaw统一local_position 姿态与角速度内环姿态控制器角速度控制器混控器电机PWM期望力矩​无人机硬件动力系统电调ESC电机/桨叶传感器Livox Mid-360/IMUD455 RGB-D飞控硬件IMURC接收机电源/电池 轨迹规划器PositionCommand位置/速度/加速度 安全桥接PositionCommand坐标系对齐限速/限加速度超时保持当前位置 MAVROSROS<->MAVlink状态订阅姿态推力下发 FAST-LIVO2雷达视觉惯性里程计机体外参变换位置/速度/姿态PWM​IMU/RC/BAT​姿态+推力​/mavros/odometry/out本地设定值轨迹指令​OFFBOARD_setpoint点云/IMU/图像​MAVLink ODOMETRY​里程计/状态期望/设定值传感器数据执行机构反馈 PX4原生MPC位置控制器速度PID加速度/倾角/推力约束起降与失效保护local_position​Position模式遥控期望​",
+  "src": "https://cdn.nlark.com/yuque/0/2026/jpeg/8427069/1790041876704-2fb9e0dd-28c3-4c82-9750-def2d641b8c5.jpeg",
+  "graphicsBBox": {
+    "x": -251.50006103515625,
+    "y": 39.879737854003906,
+    "width": 1587.5849609375,
+    "height": 595.6519165039062
+  },
+  "__height": 478.125,
+  "id": "kvvP8",
+  "height": 478.125
+}

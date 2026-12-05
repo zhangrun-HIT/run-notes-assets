@@ -1,0 +1,747 @@
+{
+  "diagramData": {
+    "head": {
+      "version": "2.0.0",
+      "theme": {
+        "name": "default"
+      },
+      "rough": {
+        "name": "default"
+      }
+    },
+    "body": [
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+        "shape": "rect",
+        "category": "basic",
+        "id": "1ad3c4e9-982b-404c-904f-9dbf990b8742",
+        "x": -146,
+        "y": -47.457618713378906,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 547,
+        "height": 444.4576187133789,
+        "zIndex": 0,
+        "rotate": 0
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+        "shape": "rect",
+        "category": "basic",
+        "id": "a1f96433-6159-47be-8f59-abf0e15cbbee",
+        "x": -709.5,
+        "y": -47.457618713378906,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 547,
+        "height": 354,
+        "zIndex": 1,
+        "rotate": 0
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">K1928-a</div>",
+        "shape": "rect",
+        "category": "basic",
+        "id": "6796c4d9-797e-4936-8b84-d175650e3904",
+        "x": -251,
+        "y": 67,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 49,
+        "height": 88,
+        "zIndex": 2,
+        "rotate": 0
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">K1928-b</div>",
+        "shape": "rect",
+        "category": "basic",
+        "id": "65e9b248-d7ea-440d-9f94-e9695e3115bd",
+        "x": -251,
+        "y": 167,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 49,
+        "height": 88,
+        "zIndex": 3,
+        "rotate": 0
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">K1928-c</div>",
+        "shape": "rect",
+        "category": "basic",
+        "id": "263066ca-49c9-4e18-bcc1-800c3befeefa",
+        "x": -67,
+        "y": 61,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 92,
+        "height": 33,
+        "zIndex": 4,
+        "rotate": 0
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">K1928-d</div>",
+        "shape": "rect",
+        "category": "basic",
+        "id": "d2049699-7e86-4c65-b58a-5e75f65a4fab",
+        "x": 40,
+        "y": 61,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 92,
+        "height": 33,
+        "zIndex": 5,
+        "rotate": 0
+      },
+      {
+        "type": "text",
+        "html": "K1928",
+        "shape": "text",
+        "category": "basic",
+        "id": "10cafa55-1e54-480c-8b2c-256a7374b52d",
+        "x": -702.4610785574935,
+        "y": -39.45593689793377,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 6
+      },
+      {
+        "type": "text",
+        "html": "K1938",
+        "shape": "text",
+        "category": "basic",
+        "id": "b8ce1f70-5605-42dc-b026-6a5af4f8ce07",
+        "x": -140.0111204121447,
+        "y": -39.45593689793377,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 7,
+        "width": 113,
+        "height": 33,
+        "rotate": 0
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2026/svg/8427069/1774438891048-a3a5059b-3785-4f70-ace5-dadc867738aa.svg",
+          "naturalWidth": 150,
+          "naturalHeight": 150,
+          "uploadInfo": {
+            "hash": "af2fed1311dae2d8f4ea634c2ae57df27129638f20f0245ea4a17111f9173241",
+            "fileName": "iconfont.svg",
+            "fileType": "image/svg+xml",
+            "fileSize": 561,
+            "localTempSrc": "blob:https://www.yuque.com/35e31a3f-987b-453b-a210-d4fe2dbe46fa",
+            "state": -2
+          }
+        },
+        "width": 32,
+        "height": 32,
+        "x": -648,
+        "y": 310,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "6855ccf7-6f3e-4f2e-9544-967217a9e858",
+        "zIndex": 8
+      },
+      {
+        "type": "text",
+        "html": "K1928/K1928-5G",
+        "shape": "text",
+        "category": "basic",
+        "id": "14c58215-8069-4f8d-88d0-35a0f1c1cbe4",
+        "x": -679.5,
+        "y": 335,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 9
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2026/svg/8427069/1774438891048-a3a5059b-3785-4f70-ace5-dadc867738aa.svg",
+          "naturalWidth": 150,
+          "naturalHeight": 150,
+          "uploadInfo": {
+            "hash": "af2fed1311dae2d8f4ea634c2ae57df27129638f20f0245ea4a17111f9173241",
+            "fileName": "iconfont.svg",
+            "fileType": "image/svg+xml",
+            "fileSize": 561,
+            "localTempSrc": "blob:https://www.yuque.com/35e31a3f-987b-453b-a210-d4fe2dbe46fa",
+            "state": -2
+          }
+        },
+        "width": 32,
+        "height": 32,
+        "x": -343.5,
+        "y": 55,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "24ff9d82-9606-49fc-b1b6-7adad07b6d88",
+        "zIndex": 10
+      },
+      {
+        "type": "text",
+        "html": "K1928/K1928-5G",
+        "shape": "text",
+        "category": "basic",
+        "id": "ba3579d4-0a8d-42f9-af3c-3bbe353c3e41",
+        "x": -375,
+        "y": 80,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 11
+      },
+      {
+        "shape": "curve",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "marker": "none",
+          "id": "24ff9d82-9606-49fc-b1b6-7adad07b6d88",
+          "connection": [
+            0,
+            0.5
+          ]
+        },
+        "source": {
+          "marker": "none",
+          "id": "6855ccf7-6f3e-4f2e-9544-967217a9e858"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "46eddce2-cd85-4342-a992-e5b4b9268f31",
+        "zIndex": 12,
+        "textPosition": 0.48647015625254736,
+        "html": "<div style=\"text-align:center;\">无线桥接​</div>"
+      },
+      {
+        "shape": "curve",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "marker": "none",
+          "id": "263066ca-49c9-4e18-bcc1-800c3befeefa",
+          "connection": [
+            0.5,
+            0
+          ]
+        },
+        "source": {
+          "marker": "none",
+          "id": "24ff9d82-9606-49fc-b1b6-7adad07b6d88",
+          "connection": [
+            1,
+            0.3869081735610962
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "57b0ac3a-662f-40f8-88f2-335de0043144",
+        "zIndex": 13,
+        "controlPoints": [
+          [
+            -158.27224082428938,
+            19.914915093469425
+          ]
+        ]
+      },
+      {
+        "shape": "curve",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "marker": "none",
+          "id": "d2049699-7e86-4c65-b58a-5e75f65a4fab",
+          "connection": [
+            0.5,
+            0
+          ]
+        },
+        "source": {
+          "marker": "none",
+          "id": "24ff9d82-9606-49fc-b1b6-7adad07b6d88"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "74e99689-19b3-4ff9-943c-798fb7173715",
+        "zIndex": 14,
+        "controlPoints": [
+          [
+            -150.2277591757105,
+            -4.218529852267281
+          ]
+        ]
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">试飞区</div>",
+        "shape": "rect",
+        "category": "basic",
+        "id": "99f41e1b-a9db-406b-9727-532d5128b951",
+        "x": 177,
+        "y": 62.715335845947266,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 206,
+        "height": 319,
+        "zIndex": 15,
+        "rotate": 0
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">笔记本工作站</div><div style=\"text-align:center;\">动捕环境</div>",
+        "shape": "rect",
+        "category": "basic",
+        "id": "661c752b-3f76-473d-b730-f229eaa2c68d",
+        "x": -67,
+        "y": 173.71533584594727,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 92,
+        "height": 58.284664154052734,
+        "rotate": 0,
+        "zIndex": 16
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">动捕</div>",
+        "shape": "rect",
+        "category": "basic",
+        "id": "f18c411b-2243-4570-ba2f-9da64abef2a6",
+        "x": 187,
+        "y": 76.71533584594727,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 49,
+        "height": 33,
+        "zIndex": 17,
+        "rotate": 0
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">无人机</div>",
+        "shape": "rect",
+        "category": "basic",
+        "id": "22ed4d1c-ba66-4232-963c-224487982bc5",
+        "x": 204,
+        "y": 261.71533584594727,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 71,
+        "height": 32,
+        "rotate": 0,
+        "zIndex": 18
+      },
+      {
+        "shape": "curve",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "marker": "none",
+          "id": "661c752b-3f76-473d-b730-f229eaa2c68d",
+          "connection": [
+            1,
+            0.5
+          ]
+        },
+        "source": {
+          "marker": "none",
+          "id": "f18c411b-2243-4570-ba2f-9da64abef2a6"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "88d35c2c-b9a9-4034-8547-8e4b85524359",
+        "zIndex": 19
+      },
+      {
+        "shape": "curve",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "marker": "none",
+          "id": "ba3579d4-0a8d-42f9-af3c-3bbe353c3e41",
+          "connection": [
+            0.5,
+            0
+          ]
+        },
+        "source": {
+          "marker": "none",
+          "id": "661c752b-3f76-473d-b730-f229eaa2c68d"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "882b61ca-452a-4289-9fb3-560f5b09ce7e",
+        "zIndex": 20,
+        "controlPoints": [
+          [
+            -152.2388795878552,
+            43.04279983313378
+          ]
+        ]
+      },
+      {
+        "shape": "curve",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "marker": "none",
+          "id": "22ed4d1c-ba66-4232-963c-224487982bc5",
+          "connection": [
+            0,
+            0.5
+          ]
+        },
+        "source": {
+          "marker": "none",
+          "id": "24ff9d82-9606-49fc-b1b6-7adad07b6d88"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "83105c5f-3c5c-4968-9c1e-49aa56a5e55e",
+        "zIndex": 21,
+        "controlPoints": [
+          [
+            -197,
+            313.71533584594727
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2026/svg/8427069/1774440045880-7455236d-61f5-47b6-93f6-44e7c90a007d.svg",
+          "naturalWidth": 150,
+          "naturalHeight": 150,
+          "uploadInfo": {
+            "hash": "78afd839562257f808aebf93d841b6f107c68795185dbd511a810ae4bb97ef53",
+            "fileName": "iconfont.svg",
+            "fileType": "image/svg+xml",
+            "fileSize": 992,
+            "localTempSrc": "blob:https://www.yuque.com/3c90ae6e-ff98-40c8-9ed8-c8b9d0a9c2d3",
+            "state": -2
+          }
+        },
+        "width": 32,
+        "height": 32,
+        "x": -283,
+        "y": 135,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "7eef14a5-208d-4fc3-8e43-15ff8e0eaaca",
+        "zIndex": 22
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2026/svg/8427069/1774440045880-7455236d-61f5-47b6-93f6-44e7c90a007d.svg",
+          "naturalWidth": 150,
+          "naturalHeight": 150,
+          "uploadInfo": {
+            "hash": "78afd839562257f808aebf93d841b6f107c68795185dbd511a810ae4bb97ef53",
+            "fileName": "iconfont.svg",
+            "fileType": "image/svg+xml",
+            "fileSize": 992,
+            "localTempSrc": "blob:https://www.yuque.com/3c90ae6e-ff98-40c8-9ed8-c8b9d0a9c2d3",
+            "state": -2
+          }
+        },
+        "width": 32,
+        "height": 32,
+        "x": -283,
+        "y": 218.85766792297363,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "9f5d7c4b-8ec6-4207-a810-4ced47685878",
+        "zIndex": 23
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2026/svg/8427069/1774440045880-7455236d-61f5-47b6-93f6-44e7c90a007d.svg",
+          "naturalWidth": 150,
+          "naturalHeight": 150,
+          "uploadInfo": {
+            "hash": "78afd839562257f808aebf93d841b6f107c68795185dbd511a810ae4bb97ef53",
+            "fileName": "iconfont.svg",
+            "fileType": "image/svg+xml",
+            "fileSize": 992,
+            "localTempSrc": "blob:https://www.yuque.com/3c90ae6e-ff98-40c8-9ed8-c8b9d0a9c2d3",
+            "state": -2
+          }
+        },
+        "width": 32,
+        "height": 32,
+        "x": -37,
+        "y": 109.71533584594727,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "f869d2e3-eea4-4b65-a717-6b469fe577f8",
+        "zIndex": 24
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2026/svg/8427069/1774440045880-7455236d-61f5-47b6-93f6-44e7c90a007d.svg",
+          "naturalWidth": 150,
+          "naturalHeight": 150,
+          "uploadInfo": {
+            "hash": "78afd839562257f808aebf93d841b6f107c68795185dbd511a810ae4bb97ef53",
+            "fileName": "iconfont.svg",
+            "fileType": "image/svg+xml",
+            "fileSize": 992,
+            "localTempSrc": "blob:https://www.yuque.com/3c90ae6e-ff98-40c8-9ed8-c8b9d0a9c2d3",
+            "state": -2
+          }
+        },
+        "width": 32,
+        "height": 32,
+        "x": 70,
+        "y": 109.71533584594727,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "7ce61c30-0584-4bef-8fcd-81321c899df6",
+        "zIndex": 25
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2026/svg/8427069/1774440381826-6850ae31-4fc5-4934-bb5c-ed722153b624.svg",
+          "naturalWidth": 150,
+          "naturalHeight": 150,
+          "uploadInfo": {
+            "hash": "a877f26fc1e8bd41c4bf852f540847a431c75f9db603a751be264fb0e8d2fa56",
+            "fileName": "iconfont.svg",
+            "fileType": "image/svg+xml",
+            "fileSize": 896,
+            "localTempSrc": "blob:https://www.yuque.com/f645653d-98c8-4aaa-9ff5-aec85e29576c",
+            "state": -2
+          }
+        },
+        "width": 32,
+        "height": 32,
+        "x": -283,
+        "y": 100.43829097035788,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "cd77299e-011f-45f8-ac9a-263544bcf412",
+        "zIndex": 26
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2026/svg/8427069/1774440381826-6850ae31-4fc5-4934-bb5c-ed722153b624.svg",
+          "naturalWidth": 150,
+          "naturalHeight": 150,
+          "uploadInfo": {
+            "hash": "a877f26fc1e8bd41c4bf852f540847a431c75f9db603a751be264fb0e8d2fa56",
+            "fileName": "iconfont.svg",
+            "fileType": "image/svg+xml",
+            "fileSize": 896,
+            "localTempSrc": "blob:https://www.yuque.com/f645653d-98c8-4aaa-9ff5-aec85e29576c",
+            "state": -2
+          }
+        },
+        "width": 32,
+        "height": 32,
+        "x": -283,
+        "y": 186.85766792297363,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "ecc8e4da-4be8-4c75-bf58-e3d2f377aa8c",
+        "zIndex": 27
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2026/svg/8427069/1774440381826-6850ae31-4fc5-4934-bb5c-ed722153b624.svg",
+          "naturalWidth": 150,
+          "naturalHeight": 150,
+          "uploadInfo": {
+            "hash": "a877f26fc1e8bd41c4bf852f540847a431c75f9db603a751be264fb0e8d2fa56",
+            "fileName": "iconfont.svg",
+            "fileType": "image/svg+xml",
+            "fileSize": 896,
+            "localTempSrc": "blob:https://www.yuque.com/f645653d-98c8-4aaa-9ff5-aec85e29576c",
+            "state": -2
+          }
+        },
+        "width": 32,
+        "height": 32,
+        "x": -37,
+        "y": 81,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "75949a03-998a-4207-b61e-ae0402c77c65",
+        "zIndex": 28
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2026/svg/8427069/1774440381826-6850ae31-4fc5-4934-bb5c-ed722153b624.svg",
+          "naturalWidth": 150,
+          "naturalHeight": 150,
+          "uploadInfo": {
+            "hash": "a877f26fc1e8bd41c4bf852f540847a431c75f9db603a751be264fb0e8d2fa56",
+            "fileName": "iconfont.svg",
+            "fileType": "image/svg+xml",
+            "fileSize": 896,
+            "localTempSrc": "blob:https://www.yuque.com/f645653d-98c8-4aaa-9ff5-aec85e29576c",
+            "state": -2
+          }
+        },
+        "width": 32,
+        "height": 32,
+        "x": 70,
+        "y": 81,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "d8ff3782-fb81-40ce-ae8b-4274baebe027",
+        "zIndex": 29
+      }
+    ]
+  },
+  "viewportOption": "adapt",
+  "viewportSetting": {
+    "zoom": 0.9944705388709836,
+    "tlCanvasPoint": [
+      -832.2789072988892,
+      -70.58550345304323,
+      1
+    ],
+    "width": 1128,
+    "height": 478
+  },
+  "search": "  K1928-aK1928-bK1928-cK1928-dK1928K1938K1928/K1928-5GK1928/K1928-5G无线桥接​试飞区笔记本工作站动捕环境动捕无人机",
+  "src": "https://cdn.nlark.com/yuque/0/2026/jpeg/8427069/1775301297867-6a8a54c2-04ce-42a0-b8aa-97e5710fc8cb.jpeg",
+  "graphicsBBox": {
+    "x": -709.5,
+    "y": -47.457618713378906,
+    "width": 1110.5,
+    "height": 444.4576110839844
+  },
+  "id": "kDSrV"
+}

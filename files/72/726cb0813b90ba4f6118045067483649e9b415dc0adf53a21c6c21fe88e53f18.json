@@ -1,0 +1,3427 @@
+{
+  "diagramData": {
+    "head": {
+      "version": "2.0.0",
+      "theme": {
+        "name": "default"
+      },
+      "rough": {
+        "name": "default"
+      }
+    },
+    "body": [
+      {
+        "id": "4a749c6b",
+        "html": "main",
+        "type": "mindmap",
+        "children": [
+          {
+            "id": "8308b1b9",
+            "html": "定义ROS节点",
+            "treeEdge": {
+              "stroke": "#A287E1"
+            },
+            "children": [
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "d8c5f52a-ac26-4603-8bbb-6d2f5d96a471",
+                "children": [],
+                "zIndex": 147,
+                "html": "​节点名px4ctrl",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "html": "​节点退出回调函数注册",
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "7b4c5123-3776-49f4-9c04-3f3451c41f03",
+                "children": [],
+                "zIndex": 146,
+                "border": {
+                  "shape": "rect"
+                }
+              }
+            ],
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "zIndex": 148,
+            "border": {
+              "shape": "rect"
+            }
+          },
+          {
+            "id": "06492f3c",
+            "html": "初始化参数",
+            "treeEdge": {
+              "stroke": "#6F81DB"
+            },
+            "children": [],
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "zIndex": 149,
+            "border": {
+              "shape": "rect"
+            }
+          },
+          {
+            "layout": {
+              "quadrant": 1
+            },
+            "treeEdge": {
+              "stroke": "#69B1E4"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "62220972-efcf-441f-af90-d37a7aaeaa24",
+            "children": [
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "f47b029b-341e-4a19-b552-badfe4c8a838",
+                "children": [],
+                "zIndex": 150,
+                "html": "​初始状态MANUAL_CTRL",
+                "border": {
+                  "shape": "rect"
+                }
+              }
+            ],
+            "zIndex": 151,
+            "html": "实例化fsm状态管理​",
+            "border": {
+              "shape": "rect"
+            }
+          },
+          {
+            "id": "fc4c524c",
+            "html": "订阅话题",
+            "treeEdge": {
+              "stroke": "#6EC4C4"
+            },
+            "children": [
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "4f47662d-49a4-4437-9880-aa7190c415c6",
+                "children": [],
+                "zIndex": 153,
+                "html": "​/mavros/state&nbsp; mavros的连接状态",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "bee9b1fb-c3af-4e73-87a2-15a8dfa72e88",
+                "children": [],
+                "zIndex": 155,
+                "html": "​/mavros/extended_state",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "a91ce409-f91a-4a19-9ea0-2abad58eb54d",
+                "children": [],
+                "zIndex": 157,
+                "html": "​odom",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "d3ac0543-bc9d-4584-9789-4a78688db01e",
+                "children": [],
+                "zIndex": 159,
+                "html": "​cmd",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "ca779c78-b14e-4fd8-8520-8d156f299ced",
+                "children": [],
+                "zIndex": 161,
+                "html": "​/mavros/imu/data",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "4f26fce2-2599-43fe-bbf2-633335f1984a",
+                "children": [],
+                "zIndex": 160,
+                "html": "​/mavros/rc/in&nbsp; （参数no_RC为0）",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "92bc9c7a-24e7-41f0-8534-48690bd831c1",
+                "children": [],
+                "zIndex": 158,
+                "html": "​/mavros/battery",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "e9a16753-16aa-487b-aedd-d0892a244ab0",
+                "children": [],
+                "zIndex": 156,
+                "html": "​takeoff_land",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "afcc8883-095a-4018-8ef2-78f3e817ad7e",
+                "children": [],
+                "zIndex": 154,
+                "html": "​/planning/Emergency_hover",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "eea0da17-72b6-4acc-aab2-7fb47380b75a",
+                "children": [],
+                "zIndex": 152,
+                "html": "​/Search_plan/search_hover",
+                "border": {
+                  "shape": "rect"
+                }
+              }
+            ],
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "zIndex": 162,
+            "border": {
+              "shape": "rect"
+            }
+          },
+          {
+            "treeEdge": {
+              "stroke": "#DFB85D"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "3e23ab07-4bde-4a04-a980-d2a76c43fe4b",
+            "children": [
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "2582df50-bfea-4450-ac12-5d6d70968b78",
+                "children": [],
+                "zIndex": 164,
+                "html": "​/mavros/setpoint_raw/attitude",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "3937a385-9087-479b-9179-a565a917c548",
+                "children": [],
+                "zIndex": 165,
+                "html": "​traj_start_trigger",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "9316495f-0f1d-4234-bfdd-ef7f3d18ef2f",
+                "children": [],
+                "zIndex": 163,
+                "html": "​/debugPx4ctrl",
+                "border": {
+                  "shape": "rect"
+                }
+              }
+            ],
+            "zIndex": 166,
+            "html": "​发布话题",
+            "border": {
+              "shape": "rect"
+            }
+          },
+          {
+            "border": {
+              "shape": "rect"
+            },
+            "treeEdge": {
+              "stroke": "#A287E1"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "f62685a4-46ad-47c3-bae6-d534038942e0",
+            "children": [
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "6ad8aac6-2a2b-4122-b47d-887ae29c691e",
+                "children": [],
+                "html": "​/mavros/set_mode",
+                "layout": {
+                  "quadrant": 1
+                },
+                "zIndex": 168,
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "4038b0f3-6cad-4771-871f-91f2d3a9705a",
+                "children": [],
+                "html": "​/mavros/cmd/arming",
+                "layout": {
+                  "quadrant": 1
+                },
+                "zIndex": 169,
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "ba3242f3-320d-4909-8765-caa7d92d8b68",
+                "children": [],
+                "html": "​/mavros/cmd/command",
+                "layout": {
+                  "quadrant": 1
+                },
+                "zIndex": 167,
+                "border": {
+                  "shape": "rect"
+                }
+              }
+            ],
+            "html": "​发布服务",
+            "layout": {
+              "quadrant": 1
+            },
+            "zIndex": 170
+          },
+          {
+            "treeEdge": {
+              "stroke": "#77C386"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "7f621ee5-19a0-4d12-9104-657bd13491f6",
+            "children": [],
+            "zIndex": 171,
+            "html": "​等待RC连接，或者不使用RC",
+            "border": {
+              "shape": "rect"
+            }
+          },
+          {
+            "treeEdge": {
+              "stroke": "#E48484"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "63e1dffb-ee47-47b8-b9f2-a1afd44e2757",
+            "children": [],
+            "zIndex": 172,
+            "html": "等待mavros连接​",
+            "border": {
+              "shape": "rect"
+            }
+          },
+          {
+            "treeEdge": {
+              "stroke": "#E482D4"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "cca08eea-3108-4909-b548-d8edd4974ff2",
+            "children": [
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "cf62f6b9-0ab7-48bc-b256-b6b5a39cb526",
+                "children": [],
+                "zIndex": 2,
+                "html": "以当前的动捕数据作为期望位姿​",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "f914ba23-6c46-4647-803a-d78c968e3bf1",
+                "children": [
+                  {
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "60919ef9-5406-487e-b4cc-7c1ed4442c88",
+                    "children": [
+                      {
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "dbff67e9-3e95-413d-af70-a6ffee9dc0cb",
+                        "children": [
+                          {
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "953bf956-2cfb-43e4-8a00-7c1f9a89526d",
+                            "children": [],
+                            "zIndex": 83,
+                            "html": "判断里程计在线​",
+                            "border": {
+                              "shape": "rect"
+                            }
+                          },
+                          {
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "c4dc6037-c19c-4a73-a4f6-44fc69267513",
+                            "children": [],
+                            "zIndex": 86,
+                            "html": "判断cmd数据在线​",
+                            "border": {
+                              "shape": "rect"
+                            }
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "40d3cea9-9ee3-49b1-a187-c6796665a72f",
+                            "children": [],
+                            "zIndex": 87,
+                            "html": "​判断合速度是否&gt;3"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#df2a3f"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "dc9b9897-5583-4414-b861-1d6c57e248fd",
+                            "children": [],
+                            "zIndex": 91,
+                            "html": "​state=AUTO_HOVER"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "c46411c2-8405-4961-8dc2-acfdfce9eece",
+                            "children": [
+                              {
+                                "border": {
+                                  "shape": "rect"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "8c3fd320-3d06-4d16-bd8a-4f7645061f29",
+                                "children": [],
+                                "zIndex": 89,
+                                "html": "​最小二乘法（RLS）带遗忘因子的P置为10^-6"
+                              },
+                              {
+                                "border": {
+                                  "shape": "rect"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "0c7fa918-a132-4df3-8620-98cd17a92277",
+                                "children": [],
+                                "zIndex": 88,
+                                "html": "​thr_acc置为g/hover_thr"
+                              }
+                            ],
+                            "zIndex": 90,
+                            "html": "​resetThrustMapping"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "b444c022-aafa-4b7c-b507-5100d2c142db",
+                            "children": [
+                              {
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "1424e841-0232-40b7-bd4b-6a5627f20423",
+                                "children": [],
+                                "zIndex": 84,
+                                "html": "​设置当前的里程计p和yaw为悬停的位置",
+                                "border": {
+                                  "shape": "rect"
+                                }
+                              }
+                            ],
+                            "zIndex": 85,
+                            "html": "​set_hov_with_odom"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "abf45b39-bd68-45a0-8c17-e9bbf01c6396",
+                            "children": [
+                              {
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "85454db9-0ab1-4fb1-882b-61d6c7124e96",
+                                "children": [],
+                                "zIndex": 81,
+                                "html": "​记录当前的模式，如果已经是OFFboard，记录当前模式为手动",
+                                "border": {
+                                  "shape": "rect"
+                                }
+                              },
+                              {
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "6d222c1d-b9e1-4860-b1fc-e6ace9dcc3fe",
+                                "children": [],
+                                "zIndex": 80,
+                                "html": "​发布服务消息进入离板模式",
+                                "border": {
+                                  "shape": "rect"
+                                }
+                              }
+                            ],
+                            "zIndex": 82,
+                            "html": "​toggle_offboard_mode（true）开启离板模式"
+                          }
+                        ],
+                        "zIndex": 92,
+                        "html": "判断enter hover模式​",
+                        "border": {
+                          "shape": "rect"
+                        }
+                      },
+                      {
+                        "border": {
+                          "shape": "rect"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "f6e78124-6a87-4fc5-b467-03c022bafd0f",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "08e90d45-7275-450b-b45c-effaca4d892e",
+                            "children": [],
+                            "zIndex": 58,
+                            "html": "参数表takeoff_land.enable生效，takeoff_land_data.triggered生效​，且takeoff_land_data.takeoff_land_cmd为TAKEOFF"
+                          },
+                          {
+                            "html": "判断cmd数据在线​",
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "3b12cb65-dc67-4f30-acfb-d0b81b39513d",
+                            "children": [],
+                            "zIndex": 60
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "0d6c8d79-1e8a-4cc3-9d9a-60540b6ce488",
+                            "children": [],
+                            "zIndex": 64,
+                            "html": "​判断合速度是否&gt;3"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "1e756a92-af87-4ddd-8bf5-aa6d1dfc4570",
+                            "children": [],
+                            "zIndex": 66,
+                            "html": "​takeoff_land.landed，判断是否在地面"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "de4776f2-68dd-48e6-8e2b-e2cc4b3cef7b",
+                            "children": [
+                              {
+                                "border": {
+                                  "shape": "rect"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "e996383d-6dee-4b08-b6a6-933763b0e252",
+                                "children": [
+                                  {
+                                    "border": {
+                                      "shape": "rect"
+                                    },
+                                    "defaultContentStyle": {
+                                      "color": "#262626"
+                                    },
+                                    "id": "f23aacd7-5fb1-4ec1-84d5-1cb00e0437c1",
+                                    "children": [
+                                      {
+                                        "border": {
+                                          "shape": "rect"
+                                        },
+                                        "defaultContentStyle": {
+                                          "color": "#262626"
+                                        },
+                                        "id": "fd9fff48-466d-4fe8-9a76-8973a9a3a940",
+                                        "children": [],
+                                        "zIndex": 71,
+                                        "html": "​输出拒绝AUTO_TAKEOFF状态切换"
+                                      },
+                                      {
+                                        "border": {
+                                          "shape": "rect"
+                                        },
+                                        "defaultContentStyle": {
+                                          "color": "#262626"
+                                        },
+                                        "id": "131fdeb3-6a93-4b2c-8d13-0ae8e937cc91",
+                                        "children": [],
+                                        "zIndex": 72,
+                                        "html": "​死循环等待满足条件"
+                                      },
+                                      {
+                                        "border": {
+                                          "shape": "rect"
+                                        },
+                                        "defaultContentStyle": {
+                                          "color": "#262626"
+                                        },
+                                        "id": "980c6e46-c708-497f-90ce-8f431466ee05",
+                                        "children": [],
+                                        "zIndex": 70,
+                                        "html": "​直接跳出循环，不将状态改变成AUTO_TAKEOFF，安全机制"
+                                      }
+                                    ],
+                                    "zIndex": 73,
+                                    "html": "​任意一个不满足"
+                                  }
+                                ],
+                                "zIndex": 74,
+                                "html": "判断​is_hover_mode，is_command_mode都应该不生效，摇杆在中位"
+                              }
+                            ],
+                            "zIndex": 75,
+                            "html": "​判断rc连接"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#df2a3f"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "fccfed3d-fefe-465f-9029-44821d72b68c",
+                            "children": [],
+                            "html": "​state = AUTO_TAKEOFF",
+                            "layout": {
+                              "quadrant": 1
+                            },
+                            "zIndex": 78
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "70f043f6-f80a-4ffc-af97-1d59d85c25dc",
+                            "children": [],
+                            "zIndex": 77,
+                            "html": "​检查电池信息接收，未接收到的话一直等待阻塞进程"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "8063a9b1-5678-45f6-9210-8ef850751f9a",
+                            "children": [],
+                            "zIndex": 76,
+                            "html": "​controller.resetThrustMapping();"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "c782e7cb-70f7-4bf4-b720-0e8977563179",
+                            "children": [
+                              {
+                                "html": "记录当前里程计的p和yaw为起飞点​",
+                                "id": "94981f0d-80c2-4679-8864-f82df6dc8b30",
+                                "children": [],
+                                "zIndex": 68
+                              }
+                            ],
+                            "zIndex": 69,
+                            "html": "set_start_pose_for_takeoff_land(odom_data);​"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "1872e94e-2d4b-4e81-a21b-86b1e4d186b8",
+                            "children": [],
+                            "zIndex": 67,
+                            "html": "​toggle_offboard_mode(true)切换离板模式"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "216ad7fb-344a-4f6b-9e38-647cd9c54c4f",
+                            "children": [],
+                            "zIndex": 65,
+                            "html": "​等待0.1s，切换到离板模式"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "5411dc1b-9ece-4d99-a20e-e3434946eac4",
+                            "children": [
+                              {
+                                "border": {
+                                  "shape": "rect"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "a9c9dec1-081d-450a-8f23-7fa26c650ab0",
+                                "children": [
+                                  {
+                                    "border": {
+                                      "shape": "rect"
+                                    },
+                                    "defaultContentStyle": {
+                                      "color": "#262626"
+                                    },
+                                    "id": "5f131433-edda-4451-9f5d-08be537ce382",
+                                    "children": [],
+                                    "zIndex": 61,
+                                    "html": "​通过mavros服务进行解锁指令发布"
+                                  }
+                                ],
+                                "zIndex": 62,
+                                "html": "​toggle_arm_disarm(true)"
+                              }
+                            ],
+                            "zIndex": 63,
+                            "html": "​参数表中允许自动解锁"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "d9252ea5-8325-407b-a057-3c7ee2fe6851",
+                            "children": [],
+                            "zIndex": 59,
+                            "html": "​记录当前时间为起飞时间"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "22bff3c3-c206-4791-8fa2-c70a64b1b484",
+                            "children": [
+                              {
+                                "border": {
+                                  "shape": "rect"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "ad7f599b-ba24-4946-93f4-92bcafa703ec",
+                                "children": [],
+                                "zIndex": 56,
+                                "html": "​如果当前为解锁状态，拒绝重启"
+                              },
+                              {
+                                "border": {
+                                  "shape": "rect"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "c45939ed-3fb6-48fe-9f3e-2c4603d16b06",
+                                "children": [],
+                                "zIndex": 55,
+                                "html": "​否则重启FCU（PX4）&nbsp;"
+                              }
+                            ],
+                            "zIndex": 57,
+                            "html": "​如果遥控数据请求重启"
+                          }
+                        ],
+                        "zIndex": 79,
+                        "html": "​判断AUTO_TAKEOFF模式"
+                      }
+                    ],
+                    "zIndex": 93,
+                    "html": "​MANUL_CTRL",
+                    "border": {
+                      "shape": "rect",
+                      "stroke": "#df2a3f"
+                    }
+                  },
+                  {
+                    "border": {
+                      "shape": "rect",
+                      "stroke": "#df2a3f"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "d66be7d8-90f5-4113-a3f8-91baca586147",
+                    "children": [
+                      {
+                        "border": {
+                          "shape": "rect"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "d6286c43-e75b-4871-a36b-dd70e757324f",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "7a23a330-0f88-4e5f-9c18-d2e69ef3a8fd",
+                            "children": [
+                              {
+                                "border": {
+                                  "shape": "rect",
+                                  "stroke": "#df2a3f"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "d433bdb1-7cf9-4686-bd76-615835c0e88d",
+                                "children": [],
+                                "zIndex": 123,
+                                "html": "​state = MANUAL_CTRL转为手动模式"
+                              },
+                              {
+                                "border": {
+                                  "shape": "rect"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "359ff39e-e4ee-4f27-837c-0bcd9383f0c5",
+                                "children": [],
+                                "zIndex": 122,
+                                "html": "​切换在板模式"
+                              }
+                            ],
+                            "zIndex": 124,
+                            "html": "里程计无数据，或，rc不是hover模式​"
+                          }
+                        ],
+                        "zIndex": 125,
+                        "html": "判断里程计和遥控模式"
+                      },
+                      {
+                        "border": {
+                          "shape": "rect"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "0445879c-23a0-435b-9096-e5a5ba59d442",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "f80523ba-d798-4784-ac4b-216c7d228fc5",
+                            "children": [
+                              {
+                                "border": {
+                                  "shape": "rect",
+                                  "stroke": "#df2a3f"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "3970e674-5358-40fc-8219-1a97b60a89c8",
+                                "children": [],
+                                "zIndex": 129,
+                                "html": "​切换状态到CMD_CTRL"
+                              },
+                              {
+                                "border": {
+                                  "shape": "rect"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "cac7ab33-b426-43ad-93cf-090d9cf5346d",
+                                "children": [],
+                                "zIndex": 128,
+                                "html": "​des设置为当前cmd（vins）发来的期望"
+                              }
+                            ],
+                            "zIndex": 130,
+                            "html": "​当前模式是离板模式"
+                          }
+                        ],
+                        "zIndex": 131,
+                        "html": "​判断rc指令模式、cmd消息、emergency_hover未发生、search_hover未发生"
+                      },
+                      {
+                        "border": {
+                          "shape": "rect"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "24a3c072-396a-420b-a187-633baa01a31e",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "8f2ae0b6-0658-4d79-bade-449f066d03a1",
+                            "children": [],
+                            "zIndex": 140,
+                            "html": "触发了且是LAND，或，emergency_hover​"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#df2a3f"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "e9bbe590-bf1f-49d0-850b-a67fe73d6674",
+                            "children": [],
+                            "zIndex": 141,
+                            "html": "切换状态到AUTO_LAND​"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "06f2af99-7a59-47e1-82b6-d14ea854938b",
+                            "children": [],
+                            "zIndex": 139,
+                            "html": "​设置当前的里程计p和yaw为当前的降落开始位置"
+                          }
+                        ],
+                        "zIndex": 142,
+                        "html": "​判断takeoff_land_data是否触发（ros手动发布的一条消息）、emergency_hover"
+                      },
+                      {
+                        "border": {
+                          "shape": "rect"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "3ae78147-637d-4208-a555-584dae1b07a3",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "63668885-5af0-40f6-ba60-88663b148942",
+                            "children": [
+                              {
+                                "border": {
+                                  "shape": "rect"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "c669ead6-bcf2-4081-87ac-ee0d93c02fe2",
+                                "children": [],
+                                "zIndex": 134,
+                                "html": "​Roll - ch0"
+                              },
+                              {
+                                "html": "pitch - ch1​",
+                                "border": {
+                                  "shape": "rect"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "40c81b9d-4f67-4f9e-b00e-9f787a4b7c93",
+                                "children": [],
+                                "layout": {
+                                  "quadrant": 1
+                                },
+                                "zIndex": 136
+                              },
+                              {
+                                "border": {
+                                  "shape": "rect"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "b5613265-797b-4de1-9a21-9bd4211e66c9",
+                                "children": [],
+                                "zIndex": 135,
+                                "html": "​throttle - ch2"
+                              },
+                              {
+                                "border": {
+                                  "shape": "rect"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "e6354e3f-6577-4ff2-8200-d5632a189be6",
+                                "children": [],
+                                "zIndex": 133,
+                                "html": "​yaw - ch3"
+                              }
+                            ],
+                            "zIndex": 137,
+                            "html": "使用delta时间把摇杆量更新到下一时刻的hover_pose​"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "834a0164-45c5-44a3-859f-751dd3442d2d",
+                            "children": [],
+                            "zIndex": 132,
+                            "html": "对Z进行限制到不小于-0.3"
+                          }
+                        ],
+                        "zIndex": 138,
+                        "html": "​set_hov_with_rc"
+                      },
+                      {
+                        "border": {
+                          "shape": "rect"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "840186bd-ec46-4666-8f2f-0dea4f659d35",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "9f0b9756-48e1-4cd8-b056-6e804480b9dc",
+                            "children": [],
+                            "zIndex": 126,
+                            "html": "​获取刚刚计算出的期望P，v/a/j设为0，赋值给des"
+                          }
+                        ],
+                        "zIndex": 127,
+                        "html": "​get_hover_des"
+                      },
+                      {
+                        "border": {
+                          "shape": "rect"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "17298c9d-ff0f-44e0-8684-3fbe0714ccce",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "eb20d245-2ba8-4c2f-9309-2adac967e00e",
+                            "children": [],
+                            "zIndex": 119,
+                            "html": "​如果现在是指令模式，或，延迟触发生效，且当前时间大于延迟到的时间"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "5f8af8e8-5df0-449c-a845-51c7b78a5a82",
+                            "children": [],
+                            "zIndex": 120,
+                            "html": "​把延迟生效标志位置为0"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "9cecb218-5a73-4a3d-9508-f0b7ad043acb",
+                            "children": [],
+                            "zIndex": 118,
+                            "html": "​发布轨迹开始的触发信号，将当前里程计的P发布出去"
+                          }
+                        ],
+                        "zIndex": 121,
+                        "html": "​判断进入rc指令模式、takeoff_land.delay_trigger.first、takeoff_land.delay_trigger的时间"
+                      }
+                    ],
+                    "zIndex": 143,
+                    "html": "​AUTO_HOVER"
+                  },
+                  {
+                    "border": {
+                      "shape": "rect",
+                      "stroke": "#df2a3f"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "5558000e-4d7f-4a35-98f8-0798b2c071be",
+                    "children": [
+                      {
+                        "border": {
+                          "shape": "rect",
+                          "stroke": "#e482d4"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "2d76ae51-adef-4721-8aa6-29d1a2702e52",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#df2a3f"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "09b969df-7cc1-4023-b64a-82de441b7f91",
+                            "children": [],
+                            "zIndex": 110,
+                            "html": "​切换到MANUAL_CTRL"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#e482d4"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "d4703ec1-5c53-441c-852d-407fcde9677b",
+                            "children": [],
+                            "zIndex": 109,
+                            "html": "​切换在板模式"
+                          }
+                        ],
+                        "zIndex": 111,
+                        "html": "当前rc不是hover模式，或，里程计数据断了​"
+                      },
+                      {
+                        "border": {
+                          "shape": "rect",
+                          "stroke": "#e482d4"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "43172a67-435d-45d6-9e68-74fa64aa7ff2",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#df2a3f"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "6eb82144-ce59-4d70-9bd5-995d90cc7a82",
+                            "children": [],
+                            "zIndex": 114,
+                            "html": "切换到AUTO_HOVER​"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#e482d4"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "7f260d6b-4084-46c2-9967-dfb956366681",
+                            "children": [],
+                            "zIndex": 115,
+                            "html": "​设置当前hover的P"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#e482d4"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "61bf494c-dd59-4a5c-bf81-37f8fa83d009",
+                            "children": [],
+                            "zIndex": 113,
+                            "html": "​将hover的P设置为des"
+                          }
+                        ],
+                        "zIndex": 116,
+                        "html": "​rc不是指令模式，或，指令没收到，或，emergency_hover，或，search_hover"
+                      },
+                      {
+                        "border": {
+                          "shape": "rect",
+                          "stroke": "#e482d4"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "c2077279-cabc-44ba-8d5b-7d77afaffdbe",
+                        "children": [],
+                        "zIndex": 112,
+                        "html": "​赋值des为cmd的des"
+                      },
+                      {
+                        "border": {
+                          "shape": "rect",
+                          "stroke": "#e482d4"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "4fb73f1c-3232-41d4-b9e6-d9f0a74bc0cf",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#e482d4"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "df741c4f-0760-4ffd-9ee4-8b2158bab67a",
+                            "children": [],
+                            "zIndex": 107,
+                            "html": "​拒绝，降落指令只能在hover模式触发"
+                          }
+                        ],
+                        "zIndex": 108,
+                        "html": "​如果，触发了降落指令"
+                      }
+                    ],
+                    "zIndex": 117,
+                    "html": "​CMD_CTRL"
+                  },
+                  {
+                    "border": {
+                      "shape": "rect",
+                      "stroke": "#df2a3f"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "17d24878-eb85-4012-bfca-0dea57a575a7",
+                    "children": [
+                      {
+                        "border": {
+                          "shape": "rect",
+                          "stroke": "#e482d4"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "751e99e4-9957-44d5-a164-be1a158b8531",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#e482d4"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "06242ba8-cdf3-4db2-bf3f-5a184668ce9d",
+                            "children": [],
+                            "zIndex": 104,
+                            "html": "输出一个des_a_z，Z轴的加速度，让其从负的慢慢增加，但是不超出0.1​"
+                          }
+                        ],
+                        "zIndex": 105,
+                        "html": "当前时间-​触发自动起飞的时间&lt;MOTORS_SPEEDUP_TIME"
+                      },
+                      {
+                        "border": {
+                          "shape": "rect",
+                          "stroke": "#e482d4"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "23d1d28e-83b4-4993-9894-2fabc8fcfaf4",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#e482d4"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "7240739e-cd43-4e43-ade7-3c2964c1cc10",
+                            "children": [
+                              {
+                                "border": {
+                                  "shape": "rect",
+                                  "stroke": "#df2a3f"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "3706cf34-dbdf-4bd8-9bf4-f5ba6dd9204f",
+                                "children": [],
+                                "zIndex": 101,
+                                "html": "​状态切换到AUTO_HOVER"
+                              },
+                              {
+                                "border": {
+                                  "shape": "rect",
+                                  "stroke": "#e482d4"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "c41b7d70-5912-455a-ac1b-1266233ea9de",
+                                "children": [],
+                                "zIndex": 100,
+                                "html": "​设置hover的位置"
+                              }
+                            ],
+                            "html": "​如果当前的里程计高度&gt;起飞高度+参数表中的起飞高度",
+                            "layout": {
+                              "quadrant": 1
+                            },
+                            "zIndex": 102
+                          },
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#e482d4"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "bb331c69-baa4-4dff-a5c6-ed4334456134",
+                            "children": [
+                              {
+                                "border": {
+                                  "shape": "rect",
+                                  "stroke": "#e482d4"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "f9571072-a474-415c-8f5f-46108959657f",
+                                "children": [],
+                                "zIndex": 96,
+                                "html": "​计算实际起飞的时间delta_t（减去预旋时间）"
+                              },
+                              {
+                                "border": {
+                                  "shape": "rect",
+                                  "stroke": "#e482d4"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "f19f0b2d-aecb-4a07-890e-7d857caea7ce",
+                                "children": [],
+                                "zIndex": 98,
+                                "html": "​期望位置=速度 x delta_t"
+                              },
+                              {
+                                "border": {
+                                  "shape": "rect",
+                                  "stroke": "#e482d4"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "bbf96bfb-8c98-41e6-b09f-7d95b2ce04ab",
+                                "children": [],
+                                "zIndex": 97,
+                                "html": "​期望速度=参数表中速度"
+                              },
+                              {
+                                "border": {
+                                  "shape": "rect",
+                                  "stroke": "#e482d4"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "0bb93230-bc4c-4d6b-ab46-9345d8d83ab7",
+                                "children": [
+                                  {
+                                    "border": {
+                                      "shape": "rect",
+                                      "stroke": "#e482d4"
+                                    },
+                                    "defaultContentStyle": {
+                                      "color": "#262626"
+                                    },
+                                    "id": "d3d71574-a7fd-4fcc-bac5-e75846577ef3",
+                                    "children": [],
+                                    "zIndex": 94,
+                                    "html": "如果是降落阶段，期望加速度恒为0（speed&lt;0）​"
+                                  }
+                                ],
+                                "zIndex": 95,
+                                "html": "期望加速度先达到最大，在变为0，0.01*9.81 sin(((π)/(0.1)) t)​"
+                              }
+                            ],
+                            "zIndex": 99,
+                            "html": "​否则，get_takeoff_land_des赋值给des，参数为参数表中的起飞速度"
+                          }
+                        ],
+                        "zIndex": 103,
+                        "html": "判断​当前的里程计高度&gt;起飞高度+参数表中的起飞高度"
+                      }
+                    ],
+                    "zIndex": 106,
+                    "html": "​AUTO_TAKEOFF"
+                  },
+                  {
+                    "border": {
+                      "shape": "rect",
+                      "stroke": "#df2a3f"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "4879167c-453f-4dfe-a7c5-14d7e034e632",
+                    "children": [
+                      {
+                        "border": {
+                          "shape": "rect",
+                          "stroke": "#e482d4"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "561dfb9e-f571-47f7-a82f-832a30407920",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#df2a3f"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "72bb47a9-b302-491c-9faf-9fb013b6f0a9",
+                            "children": [],
+                            "zIndex": 45,
+                            "html": "​切换到MANUAL_CTRL"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#e482d4"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "9d8abaad-b4b1-4f67-ae35-2de9f92ed8bd",
+                            "children": [],
+                            "zIndex": 44,
+                            "html": "​切换到在板模式"
+                          }
+                        ],
+                        "zIndex": 46,
+                        "html": "如果不是hover模式，或，里程计离线​"
+                      },
+                      {
+                        "border": {
+                          "shape": "rect",
+                          "stroke": "#e482d4"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "3a86aaf5-9458-4cec-870d-96886161a25a",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#df2a3f"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "e3c9478d-8cb9-43e1-b3f9-6f27efb6e9ff",
+                            "children": [],
+                            "zIndex": 48,
+                            "html": "​切换到AUTO_HOVER"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#e482d4"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "8fc6c6b9-2631-46b1-85de-c05c935efc3a",
+                            "children": [],
+                            "zIndex": 47,
+                            "html": "​设置hover的位置"
+                          }
+                        ],
+                        "zIndex": 49,
+                        "html": "如果RC开关不是指令模式​"
+                      },
+                      {
+                        "border": {
+                          "shape": "rect",
+                          "stroke": "#e482d4"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "dcc00d13-0ed8-4c39-8ff8-d471c82f4bb9",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#e482d4"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "b0586809-07ec-42fe-9b9e-a4d90ed99b95",
+                            "children": [
+                              {
+                                "border": {
+                                  "shape": "rect",
+                                  "stroke": "#e482d4"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "62cad010-a749-4186-9286-c9e78b617f32",
+                                "children": [],
+                                "zIndex": 51,
+                                "html": "​计算delta_t"
+                              },
+                              {
+                                "border": {
+                                  "shape": "rect",
+                                  "stroke": "#e482d4"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "f0ff9dd5-0344-4438-9a16-86c1c46db807",
+                                "children": [],
+                                "zIndex": 50,
+                                "html": "​计算期望位置、速度、加速度为0"
+                              }
+                            ],
+                            "zIndex": 52,
+                            "html": "​计算期望，参数速度是负的起飞降落速度"
+                          }
+                        ],
+                        "zIndex": 53,
+                        "html": "​如果当前不在地面takeoff_land.landed为0"
+                      },
+                      {
+                        "border": {
+                          "shape": "rect",
+                          "stroke": "#e482d4"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "87a0ea23-4936-4f94-885d-6332f5470eeb",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#e482d4"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "639286b1-4325-45fc-aef7-f1a16c6349f6",
+                            "children": [],
+                            "zIndex": 41,
+                            "html": "​rotor_low_speed_during_land = true低速电机模式"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#e482d4"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "8275ba4a-f571-40cb-ad48-f985d878833d",
+                            "children": [],
+                            "zIndex": 42,
+                            "html": "​等 10 秒左右，让 PX4 完成降落状态判定（landed_state = ON_GROUND）"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect",
+                              "stroke": "#e482d4"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "19d9eec2-af5f-47e6-97b5-1384ae2be6fb",
+                            "children": [
+                              {
+                                "border": {
+                                  "shape": "rect",
+                                  "stroke": "#df2a3f"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "647ec6f2-e494-45c3-89b7-491481b9a7e7",
+                                "children": [],
+                                "zIndex": 39,
+                                "html": "切换MANUAL_CTRL​"
+                              },
+                              {
+                                "border": {
+                                  "shape": "rect",
+                                  "stroke": "#e482d4"
+                                },
+                                "defaultContentStyle": {
+                                  "color": "#262626"
+                                },
+                                "id": "e0779ca6-12a3-4350-a967-93120e85acd8",
+                                "children": [],
+                                "zIndex": 38,
+                                "html": "​切换到在板模式"
+                              }
+                            ],
+                            "zIndex": 40,
+                            "html": "​每1s尝试进行锁定飞控"
+                          }
+                        ],
+                        "zIndex": 43,
+                        "html": "​此时飞机已经落地"
+                      }
+                    ],
+                    "zIndex": 54,
+                    "html": "​AUTO_LAND"
+                  }
+                ],
+                "zIndex": 144,
+                "html": "​switch state",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "border": {
+                  "shape": "rect"
+                },
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "7a90f4e4-22d8-4525-bb55-32fd4d7336a3",
+                "children": [
+                  {
+                    "border": {
+                      "shape": "rect"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "720d669c-61c0-4413-bf67-6803bcf8cd2c",
+                    "children": [
+                      {
+                        "border": {
+                          "shape": "rect"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "5ed68c9e-c4a7-4676-b900-dfa2e342e4b0",
+                        "children": [],
+                        "zIndex": 35,
+                        "html": "​进行滤波"
+                      }
+                    ],
+                    "zIndex": 36,
+                    "html": "​如果当前状态是起飞或悬停或CMD"
+                  }
+                ],
+                "zIndex": 37,
+                "html": "​系统滤波imu加速度"
+              },
+              {
+                "border": {
+                  "shape": "rect"
+                },
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "d3e3c82c-be59-4bf6-b29e-316628b33e8c",
+                "children": [
+                  {
+                    "border": {
+                      "shape": "rect"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "a3526dd0-b52c-497e-b411-ed435bdc02de",
+                    "children": [
+                      {
+                        "border": {
+                          "shape": "rect"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "e85d8c2d-5dfe-49ae-a534-c8d0bd61fc33",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "3e9b840c-ef54-4df0-af4a-27f2ccda8509",
+                            "children": [],
+                            "zIndex": 31,
+                            "html": "​最小二乘法（RLS）带遗忘因子估计thr_acc"
+                          }
+                        ],
+                        "zIndex": 32,
+                        "html": "实际起飞时间（去掉怠速时间）0.2s后"
+                      }
+                    ],
+                    "zIndex": 33,
+                    "html": "​如果是起飞模式"
+                  },
+                  {
+                    "border": {
+                      "shape": "rect"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "dd3c8306-dde8-4fc1-addd-6b20ca47ef9f",
+                    "children": [],
+                    "zIndex": 30,
+                    "html": "​如果是悬停或者CMD模式"
+                  }
+                ],
+                "zIndex": 34,
+                "html": "​估计油门模型"
+              },
+              {
+                "border": {
+                  "shape": "rect"
+                },
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "66625619-7d9e-4a24-a161-bea3e4b8e6c1",
+                "children": [
+                  {
+                    "border": {
+                      "shape": "rect"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "266f126f-c495-4ffa-abf6-44dc13a5b7bc",
+                    "children": [
+                      {
+                        "border": {
+                          "shape": "rect"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "f13ce234-1ba9-474d-a6cf-3136237d39bd",
+                        "children": [],
+                        "zIndex": 27,
+                        "html": "​设置油门0.04，期望q为imu本身q"
+                      }
+                    ],
+                    "zIndex": 28,
+                    "html": "​如果是rotor_low_speed_during_land在起飞怠速"
+                  },
+                  {
+                    "border": {
+                      "shape": "rect"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "4163c087-7b1e-4cc9-bfbf-204d317967f6",
+                    "children": [
+                      {
+                        "border": {
+                          "shape": "rect"
+                        },
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "57687ef0-4328-42e4-b969-aad50ad4576c",
+                        "children": [
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "aef48c12-34f7-4a7a-9fee-54cd0f8596ca",
+                            "children": [],
+                            "zIndex": 17,
+                            "html": "​读取控制增益，三个轴<div>Kp  = [Kp0 Kp1 Kp2]\r<div>Kv  = [Kv0 Kv1 Kv2]\r</div><div>Kvi = [Kvi0 Kvi1 Kvi2]\r</div><div>Kvd = [Kvd0 Kvd1 Kvd2]</div></div>",
+                            "width": 196.83990202639507
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "74d23876-f1c2-44bc-b05b-81cdc5d73055",
+                            "children": [],
+                            "zIndex": 20,
+                            "html": "位置误差=期望-里程计<div>err_p = des.p - odom.p;\r</div><div>des_vel_fb = Kp.asDiagonal() * err_p;\r</div><div>乘以各轴Kp，得到​des_vel_fb期望速度反馈</div>"
+                          },
+                          {
+                            "html": "err_v = (des_vel_fb + des.v) - odom.v;\r<div>期望速度误差=（期望速度反馈+期望速度）-里程计速度​</div>",
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "layout": {
+                              "quadrant": 1
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "4d34c2cb-157e-4770-b766-851a92d40099",
+                            "children": [],
+                            "zIndex": 22
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "5d8abb08-f51e-4fd1-9695-5301693c0b64",
+                            "children": [],
+                            "zIndex": 24,
+                            "html": "​速度误差进行积分，积分限幅在6以内<div>err_v_inte += err_v;\r</div><div>vel_inte_part = Kvi.asDiagonal() * err_v_inte;</div>"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "1595387e-4b81-43e0-824f-55dc47c8e4e6",
+                            "children": [],
+                            "zIndex": 23,
+                            "html": "速度误差微分项<div>delta_err_v = err_v - last_err_v;\n</div><div>last_err_v = err_v;</div><div><span style>对速度误差微分项进行一阶低通滤波，乘上微分比例系数​</span></div>"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "1b7a5e22-dee2-4f30-b816-6c50e4233abc",
+                            "children": [],
+                            "zIndex": 21,
+                            "html": "​合成到期望加速度<div>des_acc_fb = Kv * err_v + vel_inte_part + vel_diff_part;\r</div><div>des_acc = des.a + des_acc_fb;\r</div><div>des_acc += [0,0,gravity];</div>"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "60121b26-52cd-4c1e-9549-2d4b55d6254e",
+                            "children": [],
+                            "zIndex": 19,
+                            "html": "​计算期望推力<div>thrust=imu_a​/(thr2acc)</div><div><span style=\"color:rgb(223, 42, 63);\">这里后面推力会有损失，基于了小角度近似</span></div>"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "16fb7ab6-e1d5-4411-8532-e7e48a97a0ae",
+                            "children": [],
+                            "zIndex": 18,
+                            "html": "计算roll pitch​"
+                          },
+                          {
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "5fb26f2e-be46-4a3f-9636-5c8239481d46",
+                            "children": [],
+                            "zIndex": 16,
+                            "html": "​u.q = imu.q * odom.q.inverse() * q;<div>期望的集体姿态=当前集体姿态+（世界系的期望-世界系当前，也就是相对机体姿态变化）</div>"
+                          },
+                          {
+                            "html": "把当前的输出油门和时间记录在timed_thrust_，以供后面油门估计",
+                            "border": {
+                              "shape": "rect"
+                            },
+                            "defaultContentStyle": {
+                              "color": "#262626"
+                            },
+                            "id": "7fe02bbc-2f5b-40e2-9838-79472a373466",
+                            "children": [],
+                            "zIndex": 15
+                          }
+                        ],
+                        "zIndex": 25,
+                        "html": "​计算u&nbsp; controller.calculateControl(des, odom_data, imu_data, u)"
+                      }
+                    ],
+                    "zIndex": 26,
+                    "html": "​否则"
+                  }
+                ],
+                "zIndex": 29,
+                "html": "​输出底层控制指令"
+              },
+              {
+                "border": {
+                  "shape": "rect"
+                },
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "38c37160-7849-4f64-b06a-3ea37f681258",
+                "children": [],
+                "zIndex": 14,
+                "html": "发布底层控制到mavros​"
+              },
+              {
+                "border": {
+                  "shape": "rect"
+                },
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "ae914b89-3782-401b-9dd0-30c70c73bbc0",
+                "children": [
+                  {
+                    "treeEdge": {
+                      "stroke": "#A287E1"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "3643706e-e064-42d0-a2ac-2c24f4439439",
+                    "children": [
+                      {
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "10f3f214-8a47-43c3-9bbf-5b665308f46f",
+                        "children": [],
+                        "zIndex": 5,
+                        "html": "​takeoff_land.landed = false"
+                      }
+                    ],
+                    "html": "​一旦从 手动模式 MANUAL_CTRL 切换到<span style>自动悬停 AUTO_HOVER 或 自动起飞 AUTO_TAKEOFF，</span><span style>认为飞机“肯定不在地面”</span>",
+                    "layout": {
+                      "quadrant": 1
+                    },
+                    "zIndex": 6
+                  },
+                  {
+                    "treeEdge": {
+                      "stroke": "#6F81DB"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "b722b485-b97f-4d59-a449-1b74c176f4b4",
+                    "children": [
+                      {
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "86ddaa09-b5ef-4fd6-be9d-39cc619aeb8d",
+                        "children": [],
+                        "zIndex": 7,
+                        "html": "takeoff_land.landed = true;​"
+                      }
+                    ],
+                    "html": "​手动模式且没有解锁，认为在地面",
+                    "layout": {
+                      "quadrant": 1
+                    },
+                    "zIndex": 8
+                  },
+                  {
+                    "treeEdge": {
+                      "stroke": "#6EC4C4"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "f9708edf-e6c1-401b-8966-4537c137bba1",
+                    "children": [
+                      {
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "2bc2a585-f86d-40ca-9421-27bf810386e2",
+                        "children": [],
+                        "zIndex": 10,
+                        "html": "​目标位置在当前位置下方，期望的高度比当前高度至少低 0.5 m"
+                      },
+                      {
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "6993d6e6-0d35-472c-9d6b-ff450e1af6de",
+                        "children": [],
+                        "zIndex": 11,
+                        "html": "​速度非常小，&lt;0.1"
+                      },
+                      {
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "0b6d88cd-b723-4e7a-b5b8-5f6f7552ff8a",
+                        "children": [],
+                        "zIndex": 9,
+                        "html": "​前两个约束坚持时间超过3s"
+                      }
+                    ],
+                    "html": "​三个约束：",
+                    "layout": {
+                      "quadrant": 1
+                    },
+                    "zIndex": 12
+                  },
+                  {
+                    "treeEdge": {
+                      "stroke": "#DFB85D"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "c27ea926-35f0-4e25-a420-914de5445606",
+                    "children": [
+                      {
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "b05bac7f-f2d8-4a5b-ad7b-d3be27f2d09f",
+                        "children": [],
+                        "zIndex": 3,
+                        "html": "takeoff_land.landed = true;​"
+                      }
+                    ],
+                    "html": "​约束成立",
+                    "layout": {
+                      "quadrant": 1
+                    },
+                    "zIndex": 4
+                  }
+                ],
+                "zIndex": 13,
+                "html": "land_detector​"
+              },
+              {
+                "border": {
+                  "shape": "rect"
+                },
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "104c8258-b349-4d88-ae6a-83ae91b58ddc",
+                "children": [
+                  {
+                    "border": {
+                      "shape": "rect"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "b8c70515-cb71-4b3b-9180-b817bd833418",
+                    "children": [],
+                    "zIndex": 0,
+                    "html": "​rc_data.enter_hover_mode    = false;\r<div>rc_data.enter_command_mode  = false;\r</div><div>rc_data.toggle_reboot       = false;\r</div><div>takeoff_land_data.triggered = false;</div>"
+                  }
+                ],
+                "zIndex": 1,
+                "html": "​清除一些标志位"
+              }
+            ],
+            "zIndex": 145,
+            "html": "​使用参数中的ctrl_freq_max作为频率运行fsm.process()",
+            "border": {
+              "shape": "rect"
+            }
+          }
+        ],
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "border": {
+          "fill": "#EFF0F0"
+        },
+        "x": -118,
+        "y": -102,
+        "zIndex": 173
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2025/png/8427069/1764600765760-808c354a-0ab9-49b7-91cc-d5cc63ba5e25.png",
+          "naturalWidth": 511,
+          "naturalHeight": 686,
+          "uploadInfo": {
+            "hash": "2274b6f1571514444e538d46ea03f6952bed382f27a27067c238e8ef528a1bd2",
+            "fileName": "image.png",
+            "fileType": "image/png",
+            "fileSize": 35934,
+            "localTempSrc": "blob:https://www.yuque.com/aa537a93-72fe-4479-83d1-74eb4daaba1b",
+            "state": -2
+          },
+          "firstInsertRatio": 0.8
+        },
+        "width": 370.199951171875,
+        "height": 496.9807563677226,
+        "x": -539,
+        "y": 343.25,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "a616ae90-692f-4d40-b671-6f091d7dd9e0",
+        "zIndex": 174,
+        "rotate": 0
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "connection": [
+            0,
+            0.5
+          ],
+          "id": "cca08eea-3108-4909-b548-d8edd4974ff2"
+        },
+        "type": "line",
+        "source": {
+          "id": "a616ae90-692f-4d40-b671-6f091d7dd9e0",
+          "connection": "E"
+        },
+        "stroke": {
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "b78ee5b6-1906-4c0e-bd28-d66969b205d5",
+        "zIndex": 175
+      },
+      {
+        "html": "rc_data  feed",
+        "type": "mindmap",
+        "border": {
+          "fill": "#EFF0F0"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "x": 1060.5896905647721,
+        "y": -1224.0081373512417,
+        "id": "cd5b507b-a45f-4040-8af2-e761f114204e",
+        "children": [
+          {
+            "treeEdge": {
+              "stroke": "#A287E1"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "9b98b296-cd4b-4f14-ac96-b7b303a9a21c",
+            "children": [
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "084bd201-76ce-498f-b797-8d49da78f135",
+                "children": [],
+                "zIndex": 179,
+                "html": "​进行pwm信号的归一化，归一到[-1,1]，pwm信号中值1500，范围[1000,2000]",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "a5bb7160-82ad-4c1e-b74d-ced460cb0bf2",
+                "children": [],
+                "zIndex": 178,
+                "html": "​把信号在死区以外的部分继续归一化，死区[-0.25,0.25]中的值设置为0",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "border": {
+                  "shape": "rect"
+                },
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "323878bc-681d-41cb-8ff1-65ddaded840e",
+                "children": [],
+                "zIndex": 177,
+                "html": "​把归一化后超出[-1,1]的归为1和-1"
+              }
+            ],
+            "zIndex": 180,
+            "html": "​处理ch0/1/2/3",
+            "border": {
+              "shape": "rect"
+            }
+          },
+          {
+            "treeEdge": {
+              "stroke": "#6F81DB"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "15647da0-8331-4f41-bca0-6f57e871cce2",
+            "children": [
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "0bf7a9a7-3998-45f4-972e-933e9fe509de",
+                "children": [],
+                "zIndex": 193,
+                "html": "​ch4 [1000,2000]对应于遥控器SA，归一化，表示mode",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "02d92fa9-2b8f-40a9-9ac1-c6843b363c6e",
+                "children": [],
+                "zIndex": 195,
+                "html": "ch5 [1000,2000]对应于遥控器SB，归一化，表示gear",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "7e9469ac-7363-406f-9320-05ed64580f96",
+                "children": [],
+                "zIndex": 194,
+                "html": "​ch7 [1000,2000]对应于遥控器SD，归一化，表示重启指令",
+                "border": {
+                  "shape": "rect"
+                }
+              },
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "7b5d5aa0-1652-44ee-acb7-3ec4ee692f35",
+                "children": [],
+                "zIndex": 192,
+                "html": "​对ch4/5/7有效性检查，必须在[-0.1,1.1]",
+                "border": {
+                  "shape": "rect"
+                }
+              }
+            ],
+            "zIndex": 196,
+            "html": "​处理ch4/5/7",
+            "border": {
+              "shape": "rect"
+            }
+          },
+          {
+            "border": {
+              "shape": "rect"
+            },
+            "layout": {
+              "quadrant": 1
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "f1c24cc7-02c4-4944-ab0c-62924877afed",
+            "children": [
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "41e83dfb-7bde-4828-b205-52097ff4f0ef",
+                "children": [],
+                "zIndex": 190,
+                "html": "​enter_hover_mode标志位生效",
+                "border": {
+                  "shape": "rect"
+                }
+              }
+            ],
+            "html": "​last mode&lt;0.75&nbsp; mode &gt;0.75",
+            "zIndex": 191
+          },
+          {
+            "border": {
+              "shape": "rect"
+            },
+            "layout": {
+              "quadrant": 1
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "f23b8081-6d88-4cb1-a777-5ae08fd2319f",
+            "children": [
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "448235ec-e7b8-43bd-902e-8afdc2596be8",
+                "children": [
+                  {
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "cef4c4db-1a38-4610-bbb6-89bdd933951a",
+                    "children": [
+                      {
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "5412938c-4d18-40b0-8d23-c7ba707ca851",
+                        "children": [],
+                        "zIndex": 186,
+                        "html": "enter_command_mode生效​",
+                        "border": {
+                          "shape": "rect"
+                        }
+                      }
+                    ],
+                    "zIndex": 187,
+                    "html": "last gear&lt;0.75&nbsp; gear &gt;0.75​",
+                    "border": {
+                      "shape": "rect"
+                    }
+                  },
+                  {
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "d438ecbe-3484-444e-b662-a9e37a915f6f",
+                    "children": [
+                      {
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "2e4d9654-3c8a-4e7e-8a7f-e824708d8c22",
+                        "children": [],
+                        "zIndex": 184,
+                        "html": "​is_command_mode生效",
+                        "border": {
+                          "shape": "rect"
+                        }
+                      }
+                    ],
+                    "zIndex": 185,
+                    "html": "gear &gt;0.75​",
+                    "border": {
+                      "shape": "rect"
+                    }
+                  }
+                ],
+                "zIndex": 188,
+                "html": "​is_hover_mode 生效",
+                "border": {
+                  "shape": "rect"
+                }
+              }
+            ],
+            "html": "​mode&gt;0.75",
+            "zIndex": 189
+          },
+          {
+            "border": {
+              "shape": "rect"
+            },
+            "treeEdge": {
+              "stroke": "#77C386"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "e6c7fff3-5dbc-45a3-8f7c-ae33f3108c53",
+            "children": [
+              {
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "f9e564a9-a0f3-44d1-9da1-0fe84309c67e",
+                "children": [
+                  {
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "b6ec3e9c-f59a-45b2-ad4d-8acbbad4b824",
+                    "children": [],
+                    "zIndex": 181,
+                    "html": "​toggle_reboot生效",
+                    "border": {
+                      "shape": "rect"
+                    }
+                  }
+                ],
+                "zIndex": 182,
+                "html": "last reboot_cmd&lt;0.75&nbsp; reboot_cmd&gt;0.75",
+                "border": {
+                  "shape": "rect"
+                }
+              }
+            ],
+            "zIndex": 183,
+            "html": "is_hover_mode和is_command_mode都不生效​"
+          },
+          {
+            "border": {
+              "shape": "rect"
+            },
+            "treeEdge": {
+              "stroke": "#E48484"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "30e1c80c-4de9-4642-80c3-4fa0107a0a5e",
+            "children": [],
+            "zIndex": 176,
+            "html": "​更新mode gear reboot的last状态"
+          }
+        ],
+        "zIndex": 197
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "id": "cd5b507b-a45f-4040-8af2-e761f114204e",
+          "connection": [
+            0,
+            0.5
+          ]
+        },
+        "source": {
+          "id": "4f26fce2-2599-43fe-bbf2-633335f1984a"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "1eb22ea8-8e5a-4c92-bac3-256fb427818b",
+        "zIndex": 198,
+        "controlPoints": [
+          [
+            269.5,
+            -650.6438936245793,
+            "H"
+          ],
+          [
+            683.75,
+            -1012.8667123002001,
+            "V"
+          ]
+        ]
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "dbff67e9-3e95-413d-af70-a6ffee9dc0cb",
+          "connection": [
+            0.5,
+            0
+          ]
+        },
+        "type": "line",
+        "source": {
+          "id": "5412938c-4d18-40b0-8d23-c7ba707ca851"
+        },
+        "stroke": {
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "b1a0d842-c358-4686-b0de-439db553b39a",
+        "zIndex": 199
+      },
+      {
+        "html": "command data feed",
+        "type": "mindmap",
+        "border": {
+          "fill": "#EFF0F0"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "x": 1078.5036495886598,
+        "y": -1795.5388062487584,
+        "id": "afb081e5-054e-4004-bd82-8ae28309e827",
+        "children": [
+          {
+            "treeEdge": {
+              "stroke": "#A287E1"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "928fd43c-0ed7-42ba-9318-5fe5708c8e61",
+            "children": [],
+            "zIndex": 201,
+            "html": "​位置0 1 2",
+            "border": {
+              "shape": "rect"
+            }
+          },
+          {
+            "treeEdge": {
+              "stroke": "#6F81DB"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "2f36b98e-b569-4486-bfad-988dce08cd12",
+            "children": [],
+            "zIndex": 203,
+            "html": "​速度 0 1 2&nbsp;",
+            "border": {
+              "shape": "rect"
+            }
+          },
+          {
+            "border": {
+              "shape": "rect"
+            },
+            "treeEdge": {
+              "stroke": "#6EC4C4"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "7bf8ac47-419a-4ea9-8464-a5a8543dada5",
+            "children": [],
+            "zIndex": 204,
+            "html": "​加速度 0 1 2"
+          },
+          {
+            "border": {
+              "shape": "rect"
+            },
+            "treeEdge": {
+              "stroke": "#DFB85D"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "fdf3db24-bdbf-477e-a530-1bedd2a3ab3e",
+            "children": [],
+            "zIndex": 202,
+            "html": "​加加速度jerk 0 1 2"
+          },
+          {
+            "border": {
+              "shape": "rect"
+            },
+            "treeEdge": {
+              "stroke": "#77C386"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "cbe2cd26-707f-4c39-9ac3-5239c61dc3e7",
+            "children": [],
+            "zIndex": 200,
+            "html": "​yaw和yaw rate"
+          }
+        ],
+        "zIndex": 205
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "afb081e5-054e-4004-bd82-8ae28309e827",
+          "connection": [
+            0,
+            0.5
+          ]
+        },
+        "type": "line",
+        "source": {
+          "id": "d3ac0543-bc9d-4584-9789-4a78688db01e"
+        },
+        "stroke": {
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "32bd0b53-2ed6-4f36-8086-f331faa32557",
+        "zIndex": 206
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "c4dc6037-c19c-4a73-a4f6-44fc69267513",
+          "connection": [
+            0.5,
+            0
+          ]
+        },
+        "type": "line",
+        "source": {
+          "id": "afb081e5-054e-4004-bd82-8ae28309e827"
+        },
+        "stroke": {
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "bf32178b-bca4-4b57-b59b-a6b5e8e8bb59",
+        "zIndex": 207
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "6ad8aac6-2a2b-4122-b47d-887ae29c691e",
+          "connection": [
+            1,
+            0.5
+          ]
+        },
+        "type": "line",
+        "source": {
+          "id": "6d222c1d-b9e1-4860-b1fc-e6ace9dcc3fe"
+        },
+        "stroke": {
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "cc54d96f-5643-44f2-9c82-5075ad26a62a",
+        "zIndex": 208,
+        "controlPoints": [
+          [
+            1398.2760191668783,
+            -671,
+            "H"
+          ]
+        ]
+      },
+      {
+        "html": "Takeoff_Land_Data_t::feed",
+        "type": "mindmap",
+        "border": {
+          "fill": "#EFF0F0"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "x": 1078.5036495886598,
+        "y": -625.90625,
+        "id": "6fc66905-d926-43aa-bc9e-55e1e6f08745",
+        "children": [
+          {
+            "treeEdge": {
+              "stroke": "#A287E1"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "28df8b6a-2245-4ec7-9f7a-01bcddcf8c0e",
+            "children": [],
+            "zIndex": 210,
+            "html": "​triggered生效",
+            "border": {
+              "shape": "rect"
+            }
+          },
+          {
+            "treeEdge": {
+              "stroke": "#6F81DB"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "9cb2a3fe-fad7-42da-964a-25f619a5e4d2",
+            "children": [],
+            "zIndex": 209,
+            "html": "获取​takeoff_land_cmd",
+            "border": {
+              "shape": "rect"
+            }
+          }
+        ],
+        "zIndex": 211
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "6fc66905-d926-43aa-bc9e-55e1e6f08745",
+          "connection": [
+            0,
+            0.5
+          ]
+        },
+        "type": "line",
+        "source": {
+          "id": "e9a16753-16aa-487b-aedd-d0892a244ab0"
+        },
+        "stroke": {
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "759e556a-99a8-4a67-b13b-aa9832af55d5",
+        "zIndex": 212
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "08e90d45-7275-450b-b45c-effaca4d892e",
+          "connection": [
+            0.522433524324787,
+            0.10989272795537496
+          ]
+        },
+        "type": "line",
+        "source": {
+          "id": "28df8b6a-2245-4ec7-9f7a-01bcddcf8c0e"
+        },
+        "stroke": {
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "e92ed603-c747-47f6-a7c9-3b314fedfeb9",
+        "zIndex": 213
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "131fdeb3-6a93-4b2c-8d13-0ae8e937cc91",
+          "connection": [
+            0.5973856465799825,
+            1
+          ]
+        },
+        "type": "line",
+        "source": {
+          "id": "e996383d-6dee-4b08-b6a6-933763b0e252"
+        },
+        "stroke": {
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "e4026e30-6b34-4735-8ea2-613d0788e003",
+        "zIndex": 214,
+        "controlPoints": [
+          [
+            1594.8668072738496,
+            86.5,
+            "H"
+          ],
+          [
+            1727.6464773673936,
+            117,
+            "V"
+          ]
+        ]
+      },
+      {
+        "html": "Battery_Data_t::feed",
+        "type": "mindmap",
+        "border": {
+          "fill": "#EFF0F0"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "x": 1078.5036495886598,
+        "y": -791.90625,
+        "id": "157fac19-acd0-49ed-bcf3-6ee5cafb74ce",
+        "children": [
+          {
+            "treeEdge": {
+              "stroke": "#A287E1"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "d2b93f21-cc11-42a8-9d82-26c264b9e475",
+            "children": [],
+            "zIndex": 216,
+            "html": "根据cell_voltage.size对消息中的cell_voltage进行求和，实际上代码中cell_voltage只有一个就是总电压​"
+          },
+          {
+            "treeEdge": {
+              "stroke": "#6F81DB"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "cff50faa-c24d-4f21-be80-5c3fafc09026",
+            "children": [],
+            "zIndex": 217,
+            "html": "​进行一阶低通滤波"
+          },
+          {
+            "treeEdge": {
+              "stroke": "#6EC4C4"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "08daa141-77d8-4a71-92da-974118f0fa4e",
+            "children": [],
+            "zIndex": 215,
+            "html": "​对percentage字段检查（目前mavros消息中此字段为0，未使用）"
+          }
+        ],
+        "zIndex": 218
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "marker": "arrow",
+          "id": "157fac19-acd0-49ed-bcf3-6ee5cafb74ce"
+        },
+        "source": {
+          "id": "92bc9c7a-24e7-41f0-8534-48690bd831c1"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "e81d358c-72ff-48e1-a80d-ac69877e606a",
+        "zIndex": 219
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "marker": "arrow",
+          "id": "4038b0f3-6cad-4771-871f-91f2d3a9705a"
+        },
+        "source": {
+          "id": "5f131433-edda-4451-9f5d-08be537ce382"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "2068b5b3-8e89-4f05-9548-e72a92afe047",
+        "zIndex": 220
+      },
+      {
+        "html": "State_Data_t::feed",
+        "type": "mindmap",
+        "border": {
+          "fill": "#EFF0F0"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "x": 598.302146934873,
+        "y": -896.6300197761778,
+        "id": "16bcae16-9b12-44e7-9729-537460a3290e",
+        "children": [
+          {
+            "treeEdge": {
+              "stroke": "#A287E1"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "id": "8b4c568d-2d0e-4f8e-a1bd-c9a756171946",
+            "children": [],
+            "zIndex": 221,
+            "html": "赋值​current_state，里面有arm，mode标志位"
+          }
+        ],
+        "zIndex": 222
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "marker": "arrow",
+          "id": "16bcae16-9b12-44e7-9729-537460a3290e",
+          "connection": [
+            0,
+            0.5
+          ]
+        },
+        "source": {
+          "id": "4f47662d-49a4-4437-9880-aa7190c415c6"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "7b6ed435-7d0e-4370-a235-24d9ee3796ed",
+        "zIndex": 223
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "marker": "arrow",
+          "id": "ba3242f3-320d-4909-8765-caa7d92d8b68",
+          "connection": [
+            0.5,
+            1
+          ]
+        },
+        "source": {
+          "id": "c45939ed-3fb6-48fe-9f3e-2c4603d16b06"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "89c329be-ebe5-4b78-9551-0ad705950705",
+        "zIndex": 224
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            1460.437220971934,
+            2209.007501215843
+          ]
+        },
+        "source": {
+          "connection": [
+            1569.9035419877473,
+            2209.007501215843
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "edd79337-ada0-4da4-b028-720665b2d055",
+        "zIndex": 225,
+        "controlPoints": []
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            1572.0711919088526,
+            2099.54118020003
+          ]
+        },
+        "source": {
+          "connection": [
+            1572.0711919088526,
+            2207.9236762552905
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "77f4b97b-d8fd-46f2-a69b-25bc8b9f48fb",
+        "zIndex": 226,
+        "textPosition": 0.3810062434421533,
+        "textDirection": "left",
+        "opacity": 1,
+        "controlPoints": [
+          [
+            1572.0711919088526,
+            2153.7324282276604,
+            "H"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "html": "X",
+        "shape": "text",
+        "id": "7064826a-cf6c-4a63-9f53-6e79fd065c23",
+        "x": 1577,
+        "y": 2092.734375,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 227
+      },
+      {
+        "type": "text",
+        "html": "Y",
+        "shape": "text",
+        "id": "7a49fc28-db29-4bb1-979b-2d6256f8ceec",
+        "x": 1465.5,
+        "y": 2208.231425236684,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 228
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 2,
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "target": {
+          "marker": "arrow",
+          "id": "3937a385-9087-479b-9179-a565a917c548",
+          "connection": [
+            1,
+            0.5
+          ]
+        },
+        "source": {
+          "id": "9cecb218-5a73-4a3d-9508-f0b7ad043acb"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "8c91ab68-ac2e-4b3c-8aa0-c1829b47f530",
+        "zIndex": 229
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2025/png/8427069/1764858134245-e8b36d30-bd76-4592-bd44-b73cb1d9357a.png",
+          "naturalWidth": 252,
+          "naturalHeight": 335,
+          "uploadInfo": {
+            "hash": "a29575c44fbdddb2b13b1d501b43f9d8f9da5cfbeea3586c863e0f5c7f1f4e14",
+            "fileName": "image.png",
+            "fileType": "image/png",
+            "fileSize": 17558,
+            "localTempSrc": "blob:https://www.yuque.com/4baa9d7e-0bfa-4ec5-a475-bc1bcafe776a",
+            "state": -2
+          },
+          "firstInsertRatio": 0.8
+        },
+        "width": 80.34658661069079,
+        "height": 106.8099464864341,
+        "x": 1277.1473820345811,
+        "y": 2658.361928513566,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "0adecf47-3d08-4f67-8f40-3b423b03f66c",
+        "zIndex": 230,
+        "rotate": 0
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2025/png/8427069/1764859327181-b7b7dad1-e1c1-46ff-804a-1f7e185301c7.png",
+          "naturalWidth": 510,
+          "naturalHeight": 479,
+          "uploadInfo": {
+            "hash": "d50d25b027da63951f3c20014a13c787e6ce3315e35838c61510ff9e0ca1b6ec",
+            "fileName": "image.png",
+            "fileType": "image/png",
+            "fileSize": 57607,
+            "localTempSrc": "blob:https://www.yuque.com/88196398-2cce-40c2-b2cd-7ede81560f1d",
+            "state": -2
+          },
+          "firstInsertRatio": 0.8
+        },
+        "width": 214.7315854551216,
+        "height": 201.6792733980456,
+        "x": 2062.9494796178465,
+        "y": 2845.234375,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "33910092-8c60-4a2d-96bf-485419f497bb",
+        "zIndex": 231,
+        "rotate": 0
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "3e9b840c-ef54-4df0-af4a-27f2ccda8509",
+          "connection": [
+            0.5,
+            1
+          ]
+        },
+        "type": "line",
+        "source": {
+          "id": "dd3c8306-dde8-4fc1-addd-6b20ca47ef9f"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "dba2d3bb-af69-4f1e-a060-e9b3466aee53",
+        "zIndex": 232
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2025/png/8427069/1764989450983-a0e89ef0-3a85-4bd7-a79b-d401021f886c.png",
+          "naturalWidth": 1615,
+          "naturalHeight": 899,
+          "uploadInfo": {
+            "hash": "a5ea4f75adafb9c299f9cd7922480bd9d8e0de2715564d31f8cedd43ee47b1cf",
+            "fileName": "image.png",
+            "fileType": "image/png",
+            "fileSize": 2395696,
+            "localTempSrc": "blob:https://www.yuque.com/f11758b0-9f04-45bf-baf9-e8003f57629c",
+            "state": -2
+          },
+          "firstInsertRatio": 0.8
+        },
+        "width": 578.4024560415269,
+        "height": 321.9713981308562,
+        "x": 1735.7426856294805,
+        "y": 3431.841101869144,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "ba65e3b6-d207-4075-be1b-767e6b2b0d4b",
+        "zIndex": 233,
+        "rotate": 0
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "https://cdn.nlark.com/yuque/0/2025/png/8427069/1764991543777-29a03c4d-41a4-4b3a-a93c-ac5c92e133a7.png",
+          "naturalWidth": 2155,
+          "naturalHeight": 882,
+          "uploadInfo": {
+            "hash": "9711485ebc94de4361c958af3efeab25f1046e73fc9b07abce1b94bebd0882e2",
+            "fileName": "image.png",
+            "fileType": "image/png",
+            "fileSize": 3439605,
+            "localTempSrc": "blob:https://www.yuque.com/9a433795-5b90-41ed-b97e-e811f8fc1d33",
+            "state": -2
+          },
+          "firstInsertRatio": 0.8
+        },
+        "width": 640.7678289128785,
+        "height": 262.25393276155864,
+        "x": 1704.5599991938047,
+        "y": 3862.454872330973,
+        "constraints": {
+          "proportion": true
+        },
+        "id": "3cc6e877-6a3d-43bc-869f-24e91cb4f90c",
+        "zIndex": 234,
+        "rotate": 0
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "3cc6e877-6a3d-43bc-869f-24e91cb4f90c",
+          "connection": [
+            8.44232868544074e-09,
+            0.47570913611542953
+          ]
+        },
+        "type": "line",
+        "source": {
+          "id": "16fb7ab6-e1d5-4411-8532-e7e48a97a0ae"
+        },
+        "stroke": {
+          "color": "#585A5A",
+          "style": "dash"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "b0aa9779-27f3-4921-85c4-e81f3d5b1214",
+        "zIndex": 235
+      }
+    ]
+  },
+  "viewportOption": "adapt",
+  "viewportSetting": {
+    "zoom": 0.06477732793522267,
+    "tlCanvasPoint": [
+      -7087.850753784179,
+      -3262.7250471115117,
+      1
+    ],
+    "width": 795.4000244140625,
+    "height": 478
+  },
+  "search": "XYmain定义ROS节点​节点名px4ctrl​节点退出回调函数注册初始化参数实例化fsm状态管理​​初始状态MANUAL_CTRL订阅话题​/mavros/state  mavros的连接状态​/mavros/extended_state​odom​cmd​/mavros/imu/data​/mavros/rc/in  （参数no_RC为0）​/mavros/battery​takeoff_land​/planning/Emergency_hover​/Search_plan/search_hover​发布话题​/mavros/setpoint_raw/attitude​traj_start_trigger​/debugPx4ctrl​发布服务​/mavros/set_mode​/mavros/cmd/arming​/mavros/cmd/command​等待RC连接，或者不使用RC等待mavros连接​​使用参数中的ctrl_freq_max作为频率运行fsm.process()以当前的动捕数据作为期望位姿​​switch state​MANUL_CTRL判断enter hover模式​判断里程计在线​判断cmd数据在线​​判断合速度是否>3​state=AUTO_HOVER​resetThrustMapping​最小二乘法（RLS）带遗忘因子的P置为10^-6​thr_acc置为g/hover_thr​set_hov_with_odom​设置当前的里程计p和yaw为悬停的位置​toggle_offboard_mode（true）开启离板模式​记录当前的模式，如果已经是OFFboard，记录当前模式为手动​发布服务消息进入离板模式​判断AUTO_TAKEOFF模式参数表takeoff_land.enable生效，takeoff_land_data.triggered生效​，且takeoff_land_data.takeoff_land_cmd为TAKEOFF判断cmd数据在线​​判断合速度是否>3​takeoff_land.landed，判断是否在地面​判断rc连接判断​is_hover_mode，is_command_mode都应该不生效，摇杆在中位​任意一个不满足​输出拒绝AUTO_TAKEOFF状态切换​死循环等待满足条件​直接跳出循环，不将状态改变成AUTO_TAKEOFF，安全机制​state = AUTO_TAKEOFF​检查电池信息接收，未接收到的话一直等待阻塞进程​controller.resetThrustMapping();set_start_pose_for_takeoff_land(odom_data);​记录当前里程计的p和yaw为起飞点​​toggle_offboard_mode(true)切换离板模式​等待0.1s，切换到离板模式​参数表中允许自动解锁​toggle_arm_disarm(true)​通过mavros服务进行解锁指令发布​记录当前时间为起飞时间​如果遥控数据请求重启​如果当前为解锁状态，拒绝重启​否则重启FCU（PX4） ​AUTO_HOVER判断里程计和遥控模式里程计无数据，或，rc不是hover模式​​state = MANUAL_CTRL转为手动模式​切换在板模式​判断rc指令模式、cmd消息、emergency_hover未发生、search_hover未发生​当前模式是离板模式​切换状态到CMD_CTRL​des设置为当前cmd（vins）发来的期望​判断takeoff_land_data是否触发（ros手动发布的一条消息）、emergency_hover触发了且是LAND，或，emergency_hover​切换状态到AUTO_LAND​​设置当前的里程计p和yaw为当前的降落开始位置​set_hov_with_rc使用delta时间把摇杆量更新到下一时刻的hover_pose​​Roll - ch0pitch - ch1​​throttle - ch2​yaw - ch3对Z进行限制到不小于-0.3​get_hover_des​获取刚刚计算出的期望P，v/a/j设为0，赋值给des​判断进入rc指令模式、takeoff_land.delay_trigger.first、takeoff_land.delay_trigger的时间​如果现在是指令模式，或，延迟触发生效，且当前时间大于延迟到的时间​把延迟生效标志位置为0​发布轨迹开始的触发信号，将当前里程计的P发布出去​CMD_CTRL当前rc不是hover模式，或，里程计数据断了​​切换到MANUAL_CTRL​切换在板模式​rc不是指令模式，或，指令没收到，或，emergency_hover，或，search_hover切换到AUTO_HOVER​​设置当前hover的P​将hover的P设置为des​赋值des为cmd的des​如果，触发了降落指令​拒绝，降落指令只能在hover模式触发​AUTO_TAKEOFF当前时间-​触发自动起飞的时间<MOTORS_SPEEDUP_TIME输出一个des_a_z，Z轴的加速度，让其从负的慢慢增加，但是不超出0.1​判断​当前的里程计高度>起飞高度+参数表中的起飞高度​如果当前的里程计高度>起飞高度+参数表中的起飞高度​状态切换到AUTO_HOVER​设置hover的位置​否则，get_takeoff_land_des赋值给des，参数为参数表中的起飞速度​计算实际起飞的时间delta_t（减去预旋时间）​期望位置=速度 x delta_t​期望速度=参数表中速度期望加速度先达到最大，在变为0，0.01*9.81 sin(((π)/(0.1)) t)​如果是降落阶段，期望加速度恒为0（speed<0）​​AUTO_LAND如果不是hover模式，或，里程计离线​​切换到MANUAL_CTRL​切换到在板模式如果RC开关不是指令模式​​切换到AUTO_HOVER​设置hover的位置​如果当前不在地面takeoff_land.landed为0​计算期望，参数速度是负的起飞降落速度​计算delta_t​计算期望位置、速度、加速度为0​此时飞机已经落地​rotor_low_speed_during_land = true低速电机模式​等 10 秒左右，让 PX4 完成降落状态判定（landed_state = ON_GROUND）​每1s尝试进行锁定飞控切换MANUAL_CTRL​​切换到在板模式​系统滤波imu加速度​如果当前状态是起飞或悬停或CMD​进行滤波​估计油门模型​如果是起飞模式实际起飞时间（去掉怠速时间）0.2s后​最小二乘法（RLS）带遗忘因子估计thr_acc​如果是悬停或者CMD模式​输出底层控制指令​如果是rotor_low_speed_during_land在起飞怠速​设置油门0.04，期望q为imu本身q​否则​计算u  controller.calculateControl(des, odom_data, imu_data, u)​读取控制增益，三个轴Kp  = [Kp0 Kp1 Kp2]\nKv  = [Kv0 Kv1 Kv2]\nKvi = [Kvi0 Kvi1 Kvi2]\nKvd = [Kvd0 Kvd1 Kvd2]位置误差=期望-里程计err_p = des.p - odom.p;\ndes_vel_fb = Kp.asDiagonal() * err_p;\n乘以各轴Kp，得到​des_vel_fb期望速度反馈err_v = (des_vel_fb + des.v) - odom.v;\n期望速度误差=（期望速度反馈+期望速度）-里程计速度​​速度误差进行积分，积分限幅在6以内err_v_inte += err_v;\nvel_inte_part = Kvi.asDiagonal() * err_v_inte;速度误差微分项delta_err_v = err_v - last_err_v;\nlast_err_v = err_v;对速度误差微分项进行一阶低通滤波，乘上微分比例系数​​合成到期望加速度des_acc_fb = Kv * err_v + vel_inte_part + vel_diff_part;\ndes_acc = des.a + des_acc_fb;\ndes_acc += [0,0,gravity];​计算期望推力thrust=imu_a​/(thr2acc)这里后面推力会有损失，基于了小角度近似计算roll pitch​​u.q = imu.q * odom.q.inverse() * q;期望的集体姿态=当前集体姿态+（世界系的期望-世界系当前，也就是相对机体姿态变化）把当前的输出油门和时间记录在timed_thrust_，以供后面油门估计发布底层控制到mavros​land_detector​​一旦从 手动模式 MANUAL_CTRL 切换到自动悬停 AUTO_HOVER 或 自动起飞 AUTO_TAKEOFF，认为飞机“肯定不在地面”​takeoff_land.landed = false​手动模式且没有解锁，认为在地面takeoff_land.landed = true;​​三个约束：​目标位置在当前位置下方，期望的高度比当前高度至少低 0.5 m​速度非常小，<0.1​前两个约束坚持时间超过3s​约束成立takeoff_land.landed = true;​​清除一些标志位​rc_data.enter_hover_mode    = false;\nrc_data.enter_command_mode  = false;\nrc_data.toggle_reboot       = false;\ntakeoff_land_data.triggered = false;rc_data  feed​处理ch0/1/2/3​进行pwm信号的归一化，归一到[-1,1]，pwm信号中值1500，范围[1000,2000]​把信号在死区以外的部分继续归一化，死区[-0.25,0.25]中的值设置为0​把归一化后超出[-1,1]的归为1和-1​处理ch4/5/7​ch4 [1000,2000]对应于遥控器SA，归一化，表示modech5 [1000,2000]对应于遥控器SB，归一化，表示gear​ch7 [1000,2000]对应于遥控器SD，归一化，表示重启指令​对ch4/5/7有效性检查，必须在[-0.1,1.1]​last mode<0.75  mode >0.75​enter_hover_mode标志位生效​mode>0.75​is_hover_mode 生效last gear<0.75  gear >0.75​enter_command_mode生效​gear >0.75​​is_command_mode生效is_hover_mode和is_command_mode都不生效​last reboot_cmd<0.75  reboot_cmd>0.75​toggle_reboot生效​更新mode gear reboot的last状态command data feed​位置0 1 2​速度 0 1 2 ​加速度 0 1 2​加加速度jerk 0 1 2​yaw和yaw rateTakeoff_Land_Data_t::feed​triggered生效获取​takeoff_land_cmdBattery_Data_t::feed根据cell_voltage.size对消息中的cell_voltage进行求和，实际上代码中cell_voltage只有一个就是总电压​​进行一阶低通滤波​对percentage字段检查（目前mavros消息中此字段为0，未使用）State_Data_t::feed赋值​current_state，里面有arm，mode标志位",
+  "src": "https://cdn.nlark.com/yuque/0/2025/jpeg/8427069/1765004913427-d84d7b1d-0391-4ac4-8409-969d3dfcae8f.jpeg",
+  "graphicsBBox": {
+    "x": -539,
+    "y": -2058.25,
+    "width": 2982,
+    "height": 6569.5
+  },
+  "id": "L6pmF"
+}

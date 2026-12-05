@@ -1,0 +1,131 @@
+{
+  "diagramData": {
+    "head": {
+      "version": "2.0.0",
+      "theme": {
+        "name": "default"
+      },
+      "rough": {
+        "name": "default"
+      }
+    },
+    "body": [
+      {
+        "id": "4a749c6b",
+        "html": "路径规划",
+        "type": "mindmap",
+        "children": [
+          {
+            "id": "8308b1b9",
+            "html": "基于搜索的路径规划",
+            "treeEdge": {
+              "stroke": "#A287E1"
+            },
+            "children": [
+              {
+                "border": {
+                  "shape": "rect"
+                },
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "961444c6-e823-4c1c-a142-3279ef6e9cbe",
+                "children": [],
+                "zIndex": 2,
+                "html": "​Dijkstra"
+              },
+              {
+                "border": {
+                  "shape": "rect"
+                },
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "0b9258b6-2b16-4056-83b3-1fb717d1654f",
+                "children": [],
+                "zIndex": 1,
+                "html": "​A^*"
+              }
+            ],
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "border": {
+              "shape": "rect"
+            },
+            "zIndex": 3
+          },
+          {
+            "id": "06492f3c",
+            "html": "基于采样的路径规划",
+            "treeEdge": {
+              "stroke": "#6F81DB"
+            },
+            "children": [
+              {
+                "border": {
+                  "shape": "rect"
+                },
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "a20fda23-b4f8-41a8-b26a-01ebe19e7f8a",
+                "children": [],
+                "zIndex": 4
+              }
+            ],
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "border": {
+              "shape": "rect"
+            },
+            "zIndex": 5
+          },
+          {
+            "id": "fc4c524c",
+            "html": "基于智能算法的路径规划",
+            "treeEdge": {
+              "stroke": "#6EC4C4"
+            },
+            "children": [],
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "border": {
+              "shape": "rect"
+            },
+            "zIndex": 0
+          }
+        ],
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "border": {
+          "fill": "#EFF0F0"
+        },
+        "zIndex": 6
+      }
+    ]
+  },
+  "viewportOption": "adapt",
+  "viewportSetting": {
+    "zoom": 1,
+    "tlCanvasPoint": [
+      -251.70001220703125,
+      -221.5,
+      1
+    ],
+    "width": 797.7999877929688,
+    "height": 478
+  },
+  "search": "路径规划基于搜索的路径规划​Dijkstra​A^*基于采样的路径规划基于智能算法的路径规划",
+  "src": "https://cdn.nlark.com/yuque/0/2025/jpeg/8427069/1765180749545-72c1cea7-13fe-4fbd-a4a8-08782aaea2f4.jpeg",
+  "graphicsBBox": {
+    "x": 0,
+    "y": -100.25,
+    "width": 435,
+    "height": 216
+  },
+  "id": "r8OxA"
+}

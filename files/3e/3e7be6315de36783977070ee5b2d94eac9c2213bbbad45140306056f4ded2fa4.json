@@ -1,0 +1,2104 @@
+{
+  "diagramData": {
+    "head": {
+      "version": "2.0.0",
+      "theme": {
+        "name": "default"
+      },
+      "rough": {
+        "name": "default"
+      }
+    },
+    "body": [
+      {
+        "id": "35c62768-b57d-41f7-a6c6-da2c8166a090",
+        "type": "group",
+        "children": [
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rounded-rect",
+            "category": "basic",
+            "round": 10,
+            "id": "fc8b0458-6eee-4368-8195-296eefe27478",
+            "x": 1295.6111659821204,
+            "y": -1389.0265754903844,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 403.6499107927764,
+            "height": 274.3650253647229,
+            "rotate": 0,
+            "zIndex": 0
+          },
+          {
+            "type": "text",
+            "html": "<span style=\"font-size:22px; font-weight:bold;\">MTF-01P光流测距一体传感器</span>",
+            "shape": "text",
+            "category": "basic",
+            "id": "618e662e-8f2d-428c-a718-b05bd6b56478",
+            "x": 1301.527788448051,
+            "y": -1401.4398230949662,
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "height": 70.30716124659371,
+            "rotate": 0,
+            "zIndex": 1,
+            "width": 300
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778087792286-38090f96-6542-469a-bbe2-d287d67797f3.png",
+              "naturalWidth": 248,
+              "naturalHeight": 154,
+              "uploadInfo": {
+                "hash": "cb547554dec254bd48e6f3bd829aaae7d40192038e0580befa22d76f4e7661ec",
+                "fileName": "image.png",
+                "fileType": "image/png",
+                "fileSize": 57558,
+                "localTempSrc": "blob:https://www.yuque.com/2076f271-4997-42c0-96ab-7bbb15dd6307",
+                "state": -2
+              },
+              "firstInsertRatio": 0.8
+            },
+            "width": 250.2857502279266,
+            "height": 155.4193771576641,
+            "x": 1326.3849133340877,
+            "y": -1331.1326618483724,
+            "constraints": {
+              "proportion": true
+            },
+            "id": "43d2710b-5610-460a-a8a8-a338f174ac15",
+            "zIndex": 2,
+            "rotate": 0
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "arrow-1",
+            "category": "basic",
+            "id": "cd6e958b-5e58-4953-9e43-ff7fade1b9e4",
+            "x": 1571.637311982678,
+            "y": -1298.7691993466142,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 74.9845261768985,
+            "height": 26.466150713246634,
+            "zIndex": 3,
+            "rotate": -90
+          },
+          {
+            "type": "text",
+            "html": "机头方向",
+            "shape": "text",
+            "category": "basic",
+            "id": "aa19fd6f-5e46-4046-b56e-57fe693e3398",
+            "x": 1622.3626504277506,
+            "y": -1306.0839581818238,
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "zIndex": 4
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">GND</div>",
+            "shape": "send-signal",
+            "category": "UML",
+            "id": "d19e30e6-018b-4dc0-a734-9191c04c0d92",
+            "x": 1452.711162922027,
+            "y": -1160.8367261438598,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 49.09998982309821,
+            "height": 19.34687272940073,
+            "zIndex": 5,
+            "rotate": 90
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">TX</div>",
+            "shape": "send-signal",
+            "category": "UML",
+            "id": "19e7999c-4bec-4a11-a3f5-bd03ccc8faab",
+            "x": 1394.6705447338247,
+            "y": -1160.8367261438598,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 49.09998982309821,
+            "height": 19.34687272940073,
+            "rotate": 90,
+            "zIndex": 6
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">RX</div>",
+            "shape": "send-signal",
+            "category": "UML",
+            "id": "1e1cde6d-46a9-4f5c-bf7b-72774f5458e1",
+            "x": 1414.0174174632255,
+            "y": -1160.8367261438598,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 49.09998982309821,
+            "height": 19.34687272940073,
+            "rotate": 90,
+            "zIndex": 7
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">5V</div>",
+            "shape": "send-signal",
+            "category": "UML",
+            "id": "09a26642-ae1f-4ca0-8699-c8a9b066d031",
+            "x": 1433.3642901926262,
+            "y": -1160.8367261438598,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#df2a3f"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 49.09998982309821,
+            "height": 19.34687272940073,
+            "rotate": 90,
+            "zIndex": 8
+          }
+        ],
+        "zIndex": 9
+      },
+      {
+        "id": "8f682998-8a0b-42be-9685-bee8c825c2bd",
+        "type": "group",
+        "children": [
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rounded-rect",
+            "category": "basic",
+            "round": 10,
+            "id": "341c40e3-320f-42f7-b77c-94d6a2dbfe2f",
+            "x": -1092.9214164257166,
+            "y": -1545.6951083667761,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 1026.8574377829786,
+            "height": 1181.6238588327249,
+            "rotate": 0,
+            "zIndex": 10
+          },
+          {
+            "id": "a28d910d-1633-4837-be3f-fb902d7b7b4a",
+            "type": "group",
+            "children": [
+              {
+                "type": "text",
+                "html": "<span style=\"font-size:22px; font-weight:bold;\">NxtPX4v2</span>",
+                "shape": "text",
+                "category": "basic",
+                "id": "1f2055e9-a346-4ae4-9fdb-690739d6fa04",
+                "x": -1086.623126472058,
+                "y": -417.5620005522994,
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "zIndex": 11,
+                "width": 159.05613749413556,
+                "height": 46.758405083422645,
+                "rotate": 0
+              },
+              {
+                "type": "image",
+                "image": {
+                  "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778083052852-2f0dd292-8cb2-4277-8891-7f2849886109.png",
+                  "naturalWidth": 1672,
+                  "naturalHeight": 941,
+                  "uploadInfo": {
+                    "hash": "67642b62a26c2ec9bf93619c42bb598251103753f222e691dd7f41915ea1a119",
+                    "fileName": "ChatGPT Image 2026年5月6日 23_57_10 (2).png",
+                    "fileType": "image/png",
+                    "fileSize": 1250614,
+                    "localTempSrc": "blob:https://www.yuque.com/a475f883-e0a9-4104-b53e-8033a14b468c",
+                    "state": -2
+                  }
+                },
+                "width": 1000,
+                "height": 562.7990430622009,
+                "x": -1072.3622685963967,
+                "y": -1538.9627624319508,
+                "constraints": {
+                  "proportion": true
+                },
+                "id": "74d41220-e5b7-4871-a154-87048c48d04f",
+                "zIndex": 12
+              },
+              {
+                "type": "image",
+                "image": {
+                  "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778083894614-23520804-3986-435c-9025-9579273aa3a5.png",
+                  "naturalWidth": 1672,
+                  "naturalHeight": 941,
+                  "uploadInfo": {
+                    "hash": "2b0afebef1a405b5d6f0302217ae55550296f02da429553e1e3aed59311960a5",
+                    "fileName": "ChatGPT Image 2026年5月7日 00_11_18.png",
+                    "fileType": "image/png",
+                    "fileSize": 1153140,
+                    "localTempSrc": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778083894614-23520804-3986-435c-9025-9579273aa3a5.png",
+                    "state": -2
+                  }
+                },
+                "width": 1000,
+                "height": 562.7990430622009,
+                "x": -1072.3622685963967,
+                "y": -976.1637193697497,
+                "constraints": {
+                  "proportion": true
+                },
+                "id": "7044f1b0-a061-4c00-8f61-0eb5e80fa7b6",
+                "zIndex": 13
+              }
+            ],
+            "zIndex": 14
+          }
+        ],
+        "zIndex": 15
+      },
+      {
+        "id": "e46c1c5e-227c-4bb6-8761-a40e47cb67f9",
+        "type": "group",
+        "children": [
+          {
+            "id": "1eff7371-a10a-47ec-969e-ec88163be1d9",
+            "type": "group",
+            "children": [
+              {
+                "type": "geometry",
+                "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+                "shape": "rounded-rect",
+                "category": "basic",
+                "round": 10,
+                "id": "3ab3258e-acf0-4c66-8248-0b6be8d5e218",
+                "x": 264.31222224175383,
+                "y": -1956.7806759203293,
+                "fill": {
+                  "color": "#FFFFFF"
+                },
+                "stroke": {
+                  "color": "#585A5A"
+                },
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "width": 733.7668768515781,
+                "height": 428.32304410612505,
+                "zIndex": 16,
+                "rotate": 0
+              },
+              {
+                "type": "text",
+                "html": "<span style=\"font-size:22px; font-weight:bold;\">TRS接收机</span>",
+                "shape": "text",
+                "category": "basic",
+                "id": "bce551e4-a718-4a72-a054-ebc42f761cec",
+                "x": 282.26009736513004,
+                "y": -1576.463287421158,
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "zIndex": 17,
+                "width": 114.0211652560077,
+                "height": 47,
+                "rotate": 0
+              }
+            ],
+            "zIndex": 18
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778084265755-93f3e3c1-ec46-4a5e-9ec0-98b25de41950.png",
+              "naturalWidth": 634,
+              "naturalHeight": 368,
+              "uploadInfo": {
+                "hash": "e87e54aa8799b337def6fc4d3adb1d1a9cf2c675d6336028a56cf1f1f6a87f4b",
+                "fileName": "image.png",
+                "fileType": "image/png",
+                "fileSize": 118658,
+                "localTempSrc": "blob:https://www.yuque.com/88a8a3ed-5fed-4106-b0b4-e71f13f3b6eb",
+                "state": -2
+              },
+              "firstInsertRatio": 1
+            },
+            "width": 634.1177085290253,
+            "height": 368.068322931674,
+            "x": 282.26009736513004,
+            "y": -1944.463287421158,
+            "constraints": {
+              "proportion": true
+            },
+            "id": "9231ec44-b884-49a7-9059-19b4b15439af",
+            "zIndex": 19,
+            "rotate": 0
+          }
+        ],
+        "zIndex": 20
+      },
+      {
+        "id": "d83dd61e-b616-4ffc-8981-fae0db1d17a4",
+        "type": "group",
+        "children": [
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rounded-rect",
+            "category": "basic",
+            "round": 10,
+            "id": "91f25a27-3183-4d62-8107-a749e1477720",
+            "x": 400.36324909415816,
+            "y": -3027.190144520903,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 681.1656413192136,
+            "height": 634.8756962658881,
+            "rotate": 0,
+            "zIndex": 21
+          },
+          {
+            "type": "text",
+            "html": "<span style=\"font-size:22px; font-weight:bold;\">TRS遥数一体高频头</span>",
+            "shape": "text",
+            "category": "basic",
+            "id": "3cd7de40-a094-40d9-ac07-b9e1d0e83fa2",
+            "x": 412.95982900147555,
+            "y": -2461.979524965441,
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "zIndex": 22,
+            "height": 69.66507671042685,
+            "rotate": 0
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778085647252-202ae930-c323-4264-a518-9c680c1f0f5b.png",
+              "naturalWidth": 1443,
+              "naturalHeight": 1223,
+              "uploadInfo": {
+                "hash": "9fbef7f366fb309371f08d6ee10732b7b3c0750eebb37609efc4bed3575a84b6",
+                "fileName": "image.png",
+                "fileType": "image/png",
+                "fileSize": 921625,
+                "localTempSrc": "blob:https://www.yuque.com/bf5ec679-e77d-43cc-96fd-6b0500abae15",
+                "state": -2
+              },
+              "firstInsertRatio": 0.8
+            },
+            "width": 634.957461604221,
+            "height": 538.15175020233,
+            "x": 431.75531019424807,
+            "y": -2997.8466150370145,
+            "constraints": {
+              "proportion": true
+            },
+            "id": "24c63d15-e5aa-4f31-a39a-e765c2be7ec3",
+            "zIndex": 23,
+            "rotate": 0
+          }
+        ],
+        "zIndex": 24
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "24c63d15-e5aa-4f31-a39a-e765c2be7ec3"
+        },
+        "type": "line",
+        "source": {
+          "id": "9231ec44-b884-49a7-9059-19b4b15439af",
+          "marker": "arrow"
+        },
+        "stroke": {
+          "color": "#585A5A",
+          "width": 10,
+          "style": "dash"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "5cef3d57-6adc-42a5-8255-b6cf3c95c310",
+        "zIndex": 25,
+        "controlPoints": [
+          [
+            227.1796015214295,
+            -1758.224050919412,
+            "H"
+          ],
+          [
+            213.73311561701075,
+            -1756.0189758835031,
+            "V"
+          ],
+          [
+            200.286629712592,
+            -1968.5009294840256,
+            "H"
+          ],
+          [
+            474.7603353544753,
+            -2180.982883084548,
+            "V"
+          ]
+        ]
+      },
+      {
+        "id": "f5459259-53c6-408a-824c-c4e1ad77ef1e",
+        "type": "group",
+        "children": [
+          {
+            "id": "0465369c-e9a6-4f58-a41d-968cec878be8",
+            "type": "group",
+            "children": [
+              {
+                "id": "ef027c99-fd8d-4511-a8e2-a2236d219d45",
+                "type": "group",
+                "children": [
+                  {
+                    "type": "geometry",
+                    "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+                    "shape": "rounded-rect",
+                    "category": "basic",
+                    "round": 10,
+                    "id": "19a76234-5cd4-457f-989c-c765dd4d0a04",
+                    "x": -1330.2817358533696,
+                    "y": -3003.713305154628,
+                    "fill": {
+                      "color": "#FFFFFF"
+                    },
+                    "stroke": {
+                      "color": "#585A5A"
+                    },
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "width": 1450.8456536288645,
+                    "height": 1099.5098656674065,
+                    "rotate": 0,
+                    "zIndex": 26
+                  },
+                  {
+                    "type": "text",
+                    "html": "<span style=\"font-size:22px; font-weight:bold;\">动力（电池+四合一电子调速器）</span>",
+                    "shape": "text",
+                    "category": "basic",
+                    "id": "956187f2-d27d-4cd7-a6e4-ee9ea4da0312",
+                    "x": -1308.6302904750046,
+                    "y": -1972.0900128079106,
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "zIndex": 27,
+                    "width": 349.53387721442937,
+                    "height": 81.72268868689434,
+                    "rotate": 0
+                  }
+                ],
+                "zIndex": 28
+              }
+            ],
+            "zIndex": 29
+          },
+          {
+            "id": "59ee618c-bcad-48dc-a8ea-8abde8a9a59f",
+            "type": "group",
+            "children": [
+              {
+                "id": "7dff4bfd-7442-4f22-bd88-d68d8f8bbd4c",
+                "type": "group",
+                "children": [
+                  {
+                    "type": "image",
+                    "image": {
+                      "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778144305318-24e2e8c8-a04b-4287-abbe-263df9845d7f.png",
+                      "naturalWidth": 530,
+                      "naturalHeight": 511,
+                      "uploadInfo": {
+                        "hash": "1ba59e58a1eb24da9a0326a61af1df7644c6680b095770b6aa96572c8c036d8e",
+                        "fileName": "image.png",
+                        "fileType": "image/png",
+                        "fileSize": 632676,
+                        "localTempSrc": "blob:https://www.yuque.com/1c31b1bb-5ca1-49e2-96e6-db2f458fff13",
+                        "state": -2
+                      },
+                      "firstInsertRatio": 0.8
+                    },
+                    "width": 530,
+                    "height": 511,
+                    "x": -878.4221829642337,
+                    "y": -2471.172345303321,
+                    "constraints": {
+                      "proportion": true
+                    },
+                    "id": "abc2b611-8ac8-4bc2-b01a-99db0dcecbc1",
+                    "zIndex": 30,
+                    "rotate": 180
+                  },
+                  {
+                    "type": "image",
+                    "image": {
+                      "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778144459825-6b9600ee-4361-4328-aea5-d95783e8c10d.png",
+                      "naturalWidth": 1357,
+                      "naturalHeight": 1159,
+                      "uploadInfo": {
+                        "hash": "7c94786eb272066a74cab3ac08444033ee24610f1c65e4466eca17ff1302635d",
+                        "fileName": "ChatGPT Image 2026年5月7日 17_00_39.png",
+                        "fileType": "image/png",
+                        "fileSize": 1651665,
+                        "localTempSrc": "blob:https://www.yuque.com/3fd20b45-07c4-41cd-b67c-e0fa743c23b5",
+                        "state": -2
+                      }
+                    },
+                    "width": 163.7851746546894,
+                    "height": 139.88726413027635,
+                    "x": -1272.187922688805,
+                    "y": -2158.7750494041456,
+                    "constraints": {
+                      "proportion": true
+                    },
+                    "id": "3c0c1894-0356-4b21-a089-466f775947ee",
+                    "zIndex": 31,
+                    "rotate": 180
+                  },
+                  {
+                    "type": "image",
+                    "image": {
+                      "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778144459825-6b9600ee-4361-4328-aea5-d95783e8c10d.png",
+                      "naturalWidth": 1357,
+                      "naturalHeight": 1159,
+                      "uploadInfo": {
+                        "hash": "7c94786eb272066a74cab3ac08444033ee24610f1c65e4466eca17ff1302635d",
+                        "fileName": "ChatGPT Image 2026年5月7日 17_00_39.png",
+                        "fileType": "image/png",
+                        "fileSize": 1651665,
+                        "localTempSrc": "blob:https://www.yuque.com/3fd20b45-07c4-41cd-b67c-e0fa743c23b5",
+                        "state": -2
+                      }
+                    },
+                    "width": 163.7851746546894,
+                    "height": 139.88726413027635,
+                    "x": -130.7940064446076,
+                    "y": -2158.7750494041456,
+                    "constraints": {
+                      "proportion": true
+                    },
+                    "id": "237302d5-c74c-49ea-b694-133eebedf4ff",
+                    "rotate": 180,
+                    "zIndex": 32
+                  },
+                  {
+                    "type": "image",
+                    "image": {
+                      "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778144459825-6b9600ee-4361-4328-aea5-d95783e8c10d.png",
+                      "naturalWidth": 1357,
+                      "naturalHeight": 1159,
+                      "uploadInfo": {
+                        "hash": "7c94786eb272066a74cab3ac08444033ee24610f1c65e4466eca17ff1302635d",
+                        "fileName": "ChatGPT Image 2026年5月7日 17_00_39.png",
+                        "fileType": "image/png",
+                        "fileSize": 1651665,
+                        "localTempSrc": "blob:https://www.yuque.com/3fd20b45-07c4-41cd-b67c-e0fa743c23b5",
+                        "state": -2
+                      }
+                    },
+                    "width": 163.7851746546894,
+                    "height": 139.88726413027635,
+                    "x": -130.79400644460748,
+                    "y": -2350.865001380931,
+                    "constraints": {
+                      "proportion": true
+                    },
+                    "id": "9f4aac03-939b-4eed-97f1-959e12e5f748",
+                    "rotate": 180,
+                    "zIndex": 33
+                  },
+                  {
+                    "type": "image",
+                    "image": {
+                      "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778144459825-6b9600ee-4361-4328-aea5-d95783e8c10d.png",
+                      "naturalWidth": 1357,
+                      "naturalHeight": 1159,
+                      "uploadInfo": {
+                        "hash": "7c94786eb272066a74cab3ac08444033ee24610f1c65e4466eca17ff1302635d",
+                        "fileName": "ChatGPT Image 2026年5月7日 17_00_39.png",
+                        "fileType": "image/png",
+                        "fileSize": 1651665,
+                        "localTempSrc": "blob:https://www.yuque.com/3fd20b45-07c4-41cd-b67c-e0fa743c23b5",
+                        "state": -2
+                      }
+                    },
+                    "width": 163.7851746546894,
+                    "height": 139.88726413027635,
+                    "x": -1272.187922688805,
+                    "y": -2366.8086334460695,
+                    "constraints": {
+                      "proportion": true
+                    },
+                    "id": "fa03f3c1-8615-4ec9-8bf4-82f3a58c4a4f",
+                    "rotate": 180,
+                    "zIndex": 34
+                  },
+                  {
+                    "type": "image",
+                    "image": {
+                      "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778144508376-95ff2b58-5811-426d-9ee1-298c9c1fcb65.png",
+                      "naturalWidth": 793,
+                      "naturalHeight": 1983,
+                      "uploadInfo": {
+                        "hash": "c1c2a87a2ad8435df92fbec7a184ed0896deec1190c4f9f9584fdef3a5a002a0",
+                        "fileName": "ChatGPT Image 2026年5月7日 17_01_36.png",
+                        "fileType": "image/png",
+                        "fileSize": 1001904,
+                        "localTempSrc": "blob:https://www.yuque.com/420e81d7-84af-4902-9118-ccb8d74681e3",
+                        "state": -2
+                      }
+                    },
+                    "width": 163.7851746546894,
+                    "height": 409.56620597761565,
+                    "x": -885.7144847901848,
+                    "y": -2967.849652214585,
+                    "constraints": {
+                      "proportion": true
+                    },
+                    "id": "8e2fe8b6-f338-48f2-91d3-c278d992bc4e",
+                    "zIndex": 35,
+                    "rotate": -90
+                  },
+                  {
+                    "shape": "elbow",
+                    "stroke": {
+                      "width": 10,
+                      "color": "#df2a3f"
+                    },
+                    "target": {
+                      "id": "abc2b611-8ac8-4bc2-b01a-99db0dcecbc1",
+                      "connection": [
+                        0.39949604510204306,
+                        0.9322318823856534
+                      ]
+                    },
+                    "source": {
+                      "marker": "none",
+                      "id": "8e2fe8b6-f338-48f2-91d3-c278d992bc4e",
+                      "connection": [
+                        0.40712763645529293,
+                        0.6050944564183505
+                      ]
+                    },
+                    "type": "line",
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "65fd0434-63e3-4ebe-aab0-285392952b0e",
+                    "zIndex": 36,
+                    "controlPoints": [
+                      [
+                        -557.8490676406157,
+                        -2592.199135072202,
+                        "H"
+                      ]
+                    ],
+                    "opacity": 1
+                  },
+                  {
+                    "shape": "elbow",
+                    "stroke": {
+                      "width": 10,
+                      "color": "#262626"
+                    },
+                    "target": {
+                      "connection": [
+                        0.6083430694975976,
+                        0.9322318823856534
+                      ],
+                      "id": "abc2b611-8ac8-4bc2-b01a-99db0dcecbc1"
+                    },
+                    "source": {
+                      "marker": "none",
+                      "connection": [
+                        0.6042411374536468,
+                        0.7796366794225491
+                      ],
+                      "id": "8e2fe8b6-f338-48f2-91d3-c278d992bc4e"
+                    },
+                    "type": "line",
+                    "defaultContentStyle": {
+                      "color": "#262626"
+                    },
+                    "id": "30b8d042-2988-4e6e-84bb-36011a8e0264",
+                    "controlPoints": [
+                      [
+                        -680.0680867087642,
+                        -2782.445721357527,
+                        "V"
+                      ]
+                    ],
+                    "opacity": 1,
+                    "zIndex": 37
+                  },
+                  {
+                    "id": "ba659c3a-6b9a-4f46-aef0-888e9ab437e4",
+                    "type": "group",
+                    "children": [
+                      {
+                        "shape": "elbow",
+                        "stroke": {
+                          "width": 10,
+                          "color": "#262626"
+                        },
+                        "target": {
+                          "connection": [
+                            -1125.3677972015564,
+                            -2259.4982513938485
+                          ]
+                        },
+                        "source": {
+                          "marker": "none",
+                          "connection": [
+                            -876.939076777634,
+                            -2239.1537831029873
+                          ]
+                        },
+                        "type": "line",
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "02e12c0f-fabf-4d65-b75f-e81f8285129b",
+                        "controlPoints": [
+                          [
+                            -926.2439844565934,
+                            -2239.8629037517103,
+                            "V"
+                          ],
+                          [
+                            -975.5488921355527,
+                            -2250.930097808451,
+                            "H"
+                          ],
+                          [
+                            -1050.4583446685547,
+                            -2261.997291865193,
+                            "V"
+                          ]
+                        ],
+                        "opacity": 1,
+                        "zIndex": 38
+                      },
+                      {
+                        "shape": "elbow",
+                        "stroke": {
+                          "width": 10,
+                          "color": "#262626"
+                        },
+                        "target": {
+                          "connection": [
+                            -1125.3677956691233,
+                            -2287.1537831029873
+                          ]
+                        },
+                        "source": {
+                          "marker": "none",
+                          "connection": [
+                            -876.939076777634,
+                            -2287.1537831029873
+                          ]
+                        },
+                        "type": "line",
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "51f63d65-01ff-487c-8bc4-48e3e7d395e7",
+                        "controlPoints": [
+                          [
+                            -1001.1534362233787,
+                            -2291.412215308128,
+                            "V"
+                          ]
+                        ],
+                        "opacity": 1,
+                        "zIndex": 39
+                      },
+                      {
+                        "shape": "elbow",
+                        "stroke": {
+                          "width": 10,
+                          "color": "#262626"
+                        },
+                        "target": {
+                          "connection": [
+                            -1126.8509267490988,
+                            -2316.3271535982876
+                          ]
+                        },
+                        "source": {
+                          "marker": "none",
+                          "connection": [
+                            -876.939076777634,
+                            -2347.1537831029873
+                          ]
+                        },
+                        "type": "line",
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "516c0958-e74d-4389-8738-409def197af1",
+                        "controlPoints": [
+                          [
+                            -975.9346441571703,
+                            -2331.7404683506375,
+                            "H"
+                          ]
+                        ],
+                        "opacity": 1,
+                        "zIndex": 40
+                      }
+                    ],
+                    "zIndex": 41
+                  },
+                  {
+                    "id": "4f68a646-40ee-4390-ad06-4967ad2de5ab",
+                    "type": "group",
+                    "children": [
+                      {
+                        "shape": "elbow",
+                        "stroke": {
+                          "width": 10,
+                          "color": "#262626"
+                        },
+                        "target": {
+                          "connection": [
+                            -99.99346254031116,
+                            -2122.486949048146
+                          ]
+                        },
+                        "source": {
+                          "marker": "none",
+                          "connection": [
+                            -348.4221829642335,
+                            -2142.831417339008
+                          ]
+                        },
+                        "type": "line",
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "ad83d2de-edb3-457d-b320-94072eb8d71f",
+                        "controlPoints": [
+                          [
+                            -299.11727528527416,
+                            -2142.122296690285,
+                            "V"
+                          ],
+                          [
+                            -249.8123676063148,
+                            -2131.0551026335434,
+                            "H"
+                          ],
+                          [
+                            -174.90291507331295,
+                            -2119.9879085768025,
+                            "V"
+                          ]
+                        ],
+                        "opacity": 1,
+                        "zIndex": 42
+                      },
+                      {
+                        "shape": "elbow",
+                        "stroke": {
+                          "width": 10,
+                          "color": "#262626"
+                        },
+                        "target": {
+                          "connection": [
+                            -99.99346407274425,
+                            -2094.831417339008
+                          ]
+                        },
+                        "source": {
+                          "marker": "none",
+                          "connection": [
+                            -348.4221829642335,
+                            -2094.831417339008
+                          ]
+                        },
+                        "type": "line",
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "f4f122ad-df3e-436e-9c77-8592cb99fd49",
+                        "controlPoints": [
+                          [
+                            -224.20782351848885,
+                            -2090.5729851338674,
+                            "V"
+                          ]
+                        ],
+                        "opacity": 1,
+                        "zIndex": 43
+                      },
+                      {
+                        "shape": "elbow",
+                        "stroke": {
+                          "width": 10,
+                          "color": "#262626"
+                        },
+                        "target": {
+                          "connection": [
+                            -98.51033299276878,
+                            -2065.658046843708
+                          ]
+                        },
+                        "source": {
+                          "marker": "none",
+                          "connection": [
+                            -348.4221829642335,
+                            -2034.8314173390079
+                          ]
+                        },
+                        "type": "line",
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "c5400ba4-da60-4196-a4e0-06baa4496491",
+                        "controlPoints": [
+                          [
+                            -249.42661558469723,
+                            -2050.244732091358,
+                            "H"
+                          ]
+                        ],
+                        "opacity": 1,
+                        "zIndex": 44
+                      }
+                    ],
+                    "zIndex": 45
+                  },
+                  {
+                    "id": "e0f5741f-8971-4d66-8db6-47a1d361fead",
+                    "type": "group",
+                    "children": [
+                      {
+                        "shape": "elbow",
+                        "stroke": {
+                          "width": 10,
+                          "color": "#262626"
+                        },
+                        "target": {
+                          "connection": [
+                            -99.99346254031116,
+                            -2314.5769010249314
+                          ]
+                        },
+                        "source": {
+                          "marker": "none",
+                          "connection": [
+                            -348.42218296423357,
+                            -2334.9213693157935
+                          ]
+                        },
+                        "type": "line",
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "8494ff20-c2bf-4ebe-a2d1-6e6cc196bba5",
+                        "controlPoints": [
+                          [
+                            -299.1172752852742,
+                            -2334.21224866707,
+                            "V"
+                          ],
+                          [
+                            -249.81236760631487,
+                            -2323.1450546103288,
+                            "H"
+                          ],
+                          [
+                            -174.90291507331312,
+                            -2312.0778605535875,
+                            "V"
+                          ]
+                        ],
+                        "opacity": 1,
+                        "zIndex": 46
+                      },
+                      {
+                        "shape": "elbow",
+                        "stroke": {
+                          "width": 10,
+                          "color": "#262626"
+                        },
+                        "target": {
+                          "connection": [
+                            -99.99346407274425,
+                            -2286.9213693157935
+                          ]
+                        },
+                        "source": {
+                          "marker": "none",
+                          "connection": [
+                            -348.42218296423357,
+                            -2286.9213693157935
+                          ]
+                        },
+                        "type": "line",
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "a52b2a01-e661-47ee-a0b9-a5c25c489cf0",
+                        "controlPoints": [
+                          [
+                            -224.20782351848902,
+                            -2282.662937110653,
+                            "V"
+                          ]
+                        ],
+                        "opacity": 1,
+                        "zIndex": 47
+                      },
+                      {
+                        "shape": "elbow",
+                        "stroke": {
+                          "width": 10,
+                          "color": "#262626"
+                        },
+                        "target": {
+                          "connection": [
+                            -98.51033299276878,
+                            -2257.747998820493
+                          ]
+                        },
+                        "source": {
+                          "marker": "none",
+                          "connection": [
+                            -348.4221829642335,
+                            -2226.9213693157935
+                          ]
+                        },
+                        "type": "line",
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "631758f4-d5aa-4163-bea8-961c899bcfeb",
+                        "controlPoints": [
+                          [
+                            -249.42661558469723,
+                            -2242.3346840681434,
+                            "H"
+                          ]
+                        ],
+                        "opacity": 1,
+                        "zIndex": 48
+                      }
+                    ],
+                    "zIndex": 49
+                  },
+                  {
+                    "id": "a050a7f3-f64d-4d86-8227-65beb77769f8",
+                    "type": "group",
+                    "children": [
+                      {
+                        "shape": "elbow",
+                        "stroke": {
+                          "width": 10,
+                          "color": "#262626"
+                        },
+                        "target": {
+                          "connection": [
+                            -1125.3677723081805,
+                            -2055.1758856298693
+                          ]
+                        },
+                        "source": {
+                          "marker": "none",
+                          "connection": [
+                            -876.9390518842581,
+                            -2034.8314173390079
+                          ]
+                        },
+                        "type": "line",
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "689eb81e-386a-44d8-b43d-e3cfd8ed0e3f",
+                        "controlPoints": [
+                          [
+                            -926.2439595632175,
+                            -2035.5405379877309,
+                            "V"
+                          ],
+                          [
+                            -975.5488672421768,
+                            -2046.6077320444717,
+                            "H"
+                          ],
+                          [
+                            -1050.4583197751786,
+                            -2057.6749261012137,
+                            "V"
+                          ]
+                        ],
+                        "opacity": 1,
+                        "zIndex": 50
+                      },
+                      {
+                        "shape": "elbow",
+                        "stroke": {
+                          "width": 10,
+                          "color": "#262626"
+                        },
+                        "target": {
+                          "connection": [
+                            -1125.3677707757474,
+                            -2082.831417339008
+                          ]
+                        },
+                        "source": {
+                          "marker": "none",
+                          "connection": [
+                            -876.9390518842581,
+                            -2082.831417339008
+                          ]
+                        },
+                        "type": "line",
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "e7064c60-9646-4740-bc81-6d6c6ce7eedf",
+                        "controlPoints": [
+                          [
+                            -1001.1534113300027,
+                            -2087.089849544149,
+                            "V"
+                          ]
+                        ],
+                        "opacity": 1,
+                        "zIndex": 51
+                      },
+                      {
+                        "shape": "elbow",
+                        "stroke": {
+                          "width": 10,
+                          "color": "#262626"
+                        },
+                        "target": {
+                          "connection": [
+                            -1126.850901855723,
+                            -2112.0047878343084
+                          ]
+                        },
+                        "source": {
+                          "marker": "none",
+                          "connection": [
+                            -876.9390518842581,
+                            -2142.831417339008
+                          ]
+                        },
+                        "type": "line",
+                        "defaultContentStyle": {
+                          "color": "#262626"
+                        },
+                        "id": "dce9454f-70de-4ee2-93af-4c9922f8b428",
+                        "controlPoints": [
+                          [
+                            -975.9346192637943,
+                            -2127.4181025866583,
+                            "H"
+                          ]
+                        ],
+                        "opacity": 1,
+                        "zIndex": 52
+                      }
+                    ],
+                    "zIndex": 53
+                  }
+                ],
+                "zIndex": 54
+              },
+              {
+                "type": "image",
+                "image": {
+                  "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778144963503-765437e5-758a-4971-943e-77cc19adb573.png",
+                  "naturalWidth": 1254,
+                  "naturalHeight": 1254,
+                  "uploadInfo": {
+                    "hash": "3338cadc84d4ccf04bec1a100d1ebc3b10d32f7d404c976064756e7703c42e95",
+                    "fileName": "ChatGPT Image 2026年5月7日 17_09_09.png",
+                    "fileType": "image/png",
+                    "fileSize": 1055792,
+                    "localTempSrc": "blob:https://www.yuque.com/7ec4feee-006c-465d-bdf9-7307bc5e0952",
+                    "state": -2
+                  }
+                },
+                "width": 495.7941339556967,
+                "height": 495.7941339556967,
+                "x": -433.32402934476636,
+                "y": -2979.2696408672837,
+                "constraints": {
+                  "proportion": true
+                },
+                "id": "a38e71c1-0da1-4dd9-b0fd-6751f53b3a4c",
+                "zIndex": 55,
+                "rotate": 0
+              },
+              {
+                "shape": "elbow",
+                "stroke": {
+                  "width": 10,
+                  "color": "#df2a3f"
+                },
+                "target": {
+                  "connection": [
+                    0.348837209302326,
+                    0.41094067726720107
+                  ],
+                  "id": "a38e71c1-0da1-4dd9-b0fd-6751f53b3a4c"
+                },
+                "source": {
+                  "marker": "none",
+                  "connection": [
+                    -562.4611060960176,
+                    -2531.089625538127
+                  ]
+                },
+                "type": "line",
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "4759a3e3-ea69-4fdf-bc50-08c98d5a24dc",
+                "controlPoints": [
+                  [
+                    -255.76054881179562,
+                    -2653.3086446062757,
+                    "H"
+                  ]
+                ],
+                "opacity": 1,
+                "zIndex": 56
+              },
+              {
+                "shape": "elbow",
+                "stroke": {
+                  "width": 10,
+                  "color": "#262626"
+                },
+                "target": {
+                  "connection": [
+                    -675.4560482533625,
+                    -2574.9039908644445
+                  ]
+                },
+                "source": {
+                  "marker": "none",
+                  "connection": [
+                    0.4046511627906985,
+                    0.44814997959278247
+                  ],
+                  "id": "a38e71c1-0da1-4dd9-b0fd-6751f53b3a4c"
+                },
+                "type": "line",
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "id": "b2fd280b-3f06-4d3b-930d-fcb9535cf247",
+                "controlPoints": [
+                  [
+                    -232.70035653478635,
+                    -2665.9917503586307,
+                    "H"
+                  ],
+                  [
+                    -454.0782023940744,
+                    -2574.9039908644445,
+                    "V"
+                  ]
+                ],
+                "opacity": 1,
+                "zIndex": 57
+              }
+            ],
+            "zIndex": 58
+          }
+        ],
+        "zIndex": 59
+      },
+      {
+        "type": "text",
+        "html": "<span style=\"font-size:22px; font-weight:bold;\">数传</span>",
+        "x": 502.3402050138982,
+        "y": -1244.2800056275564,
+        "id": "e67c4639-45d4-4f50-977c-f592d25f6f6e",
+        "zIndex": 60,
+        "css": {
+          "fontSize": 22
+        }
+      },
+      {
+        "type": "text",
+        "html": "TELEM1&nbsp;<span style=\"font-size:22px;\">mavlink1 serial (/dev/ttyS1 @57600)</span>",
+        "x": -59.66434938373163,
+        "y": -1244.2800056275564,
+        "id": "42733a8c-c7e5-49a4-b647-3dd44edd11f8",
+        "css": {
+          "fontSize": 22
+        },
+        "zIndex": 61
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 7,
+          "color": "#262626"
+        },
+        "target": {
+          "connection": [
+            0.689733740479405,
+            0.540528845189896
+          ],
+          "id": "9231ec44-b884-49a7-9059-19b4b15439af"
+        },
+        "source": {
+          "marker": "none",
+          "connection": [
+            0.8016731922338377,
+            0.3631449305135438
+          ],
+          "id": "74d41220-e5b7-4871-a154-87048c48d04f"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "c2381c1c-3d10-45ec-847e-5e25ac6306e6",
+        "textPosition": 0.9247655380342467,
+        "controlPoints": [
+          [
+            403.7540500694736,
+            -1332.6879753204908,
+            "V"
+          ],
+          [
+            1078.1971765015062,
+            -1465.110317301864,
+            "H"
+          ],
+          [
+            908.400665065031,
+            -1597.532659283237,
+            "V"
+          ],
+          [
+            738.6041536285559,
+            -1671.5222005795777,
+            "H"
+          ]
+        ],
+        "zIndex": 62
+      },
+      {
+        "type": "text",
+        "html": "<span style=\"font-size:22px; font-weight:bold;\">遥控</span>",
+        "x": 502.3402050138982,
+        "y": -1380.2758689951002,
+        "id": "e8b453be-c818-457d-b662-e3e9091fd931",
+        "css": {
+          "fontSize": 22
+        },
+        "zIndex": 63
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 7,
+          "color": "#262626"
+        },
+        "target": {
+          "connection": [
+            0.6777664498642376,
+            0.061170564448493565
+          ],
+          "id": "9231ec44-b884-49a7-9059-19b4b15439af"
+        },
+        "source": {
+          "marker": "none",
+          "connection": [
+            -270.6890763625597,
+            -1197.9890668066441
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "f5175e4a-0c69-4045-aa83-ed1a1d46d3d6",
+        "textPosition": 0.9247655380342467,
+        "controlPoints": [
+          [
+            456.4004544534074,
+            -1196.091899081096,
+            "V"
+          ],
+          [
+            1183.4899852693745,
+            -1482.1848268317935,
+            "H"
+          ],
+          [
+            961.0470694489642,
+            -1768.2777545824913,
+            "V"
+          ],
+          [
+            738.6041536285538,
+            -1845.113047467154,
+            "H"
+          ]
+        ],
+        "zIndex": 64
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 7,
+          "color": "#262626"
+        },
+        "target": {
+          "connection": [
+            1,
+            0.5
+          ],
+          "id": "d19e30e6-018b-4dc0-a734-9191c04c0d92"
+        },
+        "source": {
+          "marker": "none",
+          "connection": [
+            0.8066767388773478,
+            0.8681805650593033
+          ],
+          "id": "74d41220-e5b7-4871-a154-87048c48d04f"
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "6ab92be9-eb2f-4230-9d7e-7552a592f36d",
+        "textPosition": 0.9247655380342467,
+        "controlPoints": [
+          [
+            571.9923701286272,
+            -1046.7778651099215,
+            "V"
+          ],
+          [
+            1409.6702699763032,
+            -1086.695579988766,
+            "H"
+          ]
+        ],
+        "zIndex": 65
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 7,
+          "color": "#262626"
+        },
+        "target": {
+          "id": "abc2b611-8ac8-4bc2-b01a-99db0dcecbc1",
+          "connection": [
+            0.620754716981132,
+            0
+          ]
+        },
+        "source": {
+          "marker": "none",
+          "id": "74d41220-e5b7-4871-a154-87048c48d04f",
+          "connection": [
+            0.3476414110093697,
+            0.1193076158711275
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "8ebf255f-df47-4141-9eab-7ea554744d7c",
+        "zIndex": 66,
+        "controlPoints": [
+          [
+            -612.4162757507527,
+            -1470.1403626010456,
+            "V"
+          ],
+          [
+            -500.11169391447834,
+            -1589.149695591725,
+            "H"
+          ],
+          [
+            -528.6068863206972,
+            -1708.1590285824045,
+            "V"
+          ],
+          [
+            -557.102078726916,
+            -1834.1656869428627,
+            "H"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "html": "<div style=\"text-align:center;\"><span style=\"font-size:22px;\">电调与飞控通信</span></div>",
+        "shape": "text",
+        "category": "UML",
+        "id": "f58de60e-857d-4680-bcaf-a07fd0499e46",
+        "x": -560.4544543041186,
+        "y": -1666.2543338673772,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 67,
+        "width": 162,
+        "height": 47,
+        "rotate": 90
+      },
+      {
+        "id": "7e5bb265-015e-4340-bcb8-4d8738063b3c",
+        "type": "group",
+        "children": [
+          {
+            "id": "58b94714-79fe-4f73-9b69-0d7e8ed2f85f",
+            "type": "group",
+            "children": [
+              {
+                "type": "geometry",
+                "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+                "shape": "rounded-rect",
+                "category": "basic",
+                "round": 10,
+                "id": "14747088-da09-454f-a360-ba7b91208f49",
+                "x": -1666.8201686556583,
+                "y": -1474.9288199925763,
+                "fill": {
+                  "color": "#FFFFFF"
+                },
+                "stroke": {
+                  "color": "#585A5A"
+                },
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "width": 403.8287894641561,
+                "height": 258.59190270917134,
+                "rotate": 0,
+                "zIndex": 68
+              },
+              {
+                "type": "text",
+                "html": "<span style=\"font-size:22px; font-weight:bold;\">TF卡</span>",
+                "shape": "text",
+                "category": "basic",
+                "id": "b5bbc1ad-727e-45f4-b587-9231d5515c0c",
+                "x": -1656.9425509637479,
+                "y": -1245.3194200812877,
+                "defaultContentStyle": {
+                  "color": "#262626"
+                },
+                "width": 62.75157763484028,
+                "height": 28.375357325672432,
+                "rotate": 0,
+                "zIndex": 69
+              }
+            ],
+            "zIndex": 70
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778148068822-671e1888-b58b-4e0c-9bf0-c289f360ed97.png",
+              "naturalWidth": 1448,
+              "naturalHeight": 1086,
+              "uploadInfo": {
+                "hash": "36f9624f36c52d6219d3cd72f781ac03e9d31078047331da13065f82a90e26ef",
+                "fileName": "ChatGPT Image 2026年5月7日 18_00_49.png",
+                "fileType": "image/png",
+                "fileSize": 1179895,
+                "localTempSrc": "blob:https://www.yuque.com/bef43529-f8bd-40b6-b6a5-e610070cd3e8",
+                "state": -2
+              }
+            },
+            "width": 171.4853890874001,
+            "height": 128.61404181555014,
+            "x": -1658.5053163275386,
+            "y": -1372.837168697824,
+            "constraints": {
+              "proportion": true
+            },
+            "id": "951541ac-fa4e-46fc-8a5c-86346c3ea916",
+            "zIndex": 71,
+            "rotate": 0
+          },
+          {
+            "type": "text",
+            "html": "/fs/microsd/etc/extras.txt",
+            "shape": "text",
+            "category": "UML",
+            "id": "37b903f5-5b67-4782-9e4d-372879932615",
+            "x": -1645.3779320469423,
+            "y": -1474.9288199925763,
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "zIndex": 72
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "id": "81a99030-6420-4ac1-8fdd-1df31eec3e9f",
+            "x": -1645.3779320469423,
+            "y": -1441.9288199925763,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 357.3706101452717,
+            "height": 69.09165129475241,
+            "zIndex": 73,
+            "rotate": 0
+          },
+          {
+            "type": "text",
+            "html": "mavlink stream -d /dev/ttyS3 -s ATTITUDE -r 200<div>mavlink stream -d /dev/ttyS3 -s HIGHRES_IMU -r 1000</div>",
+            "x": -1638.7882446578822,
+            "y": -1435.914879765538,
+            "id": "cddd395a-5bd8-493e-9779-26b7a9512f25",
+            "zIndex": 74
+          }
+        ],
+        "zIndex": 75
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 7,
+          "color": "#262626"
+        },
+        "target": {
+          "id": "74d41220-e5b7-4871-a154-87048c48d04f",
+          "connection": [
+            0.5110084988827478,
+            0.8047279533990843
+          ]
+        },
+        "source": {
+          "marker": "none",
+          "id": "951541ac-fa4e-46fc-8a5c-86346c3ea916",
+          "connection": [
+            0.8337271081045162,
+            0.49771793035527423
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "61b0c300-9270-43b2-9fa4-37f07bb8a12a",
+        "zIndex": 76,
+        "controlPoints": [
+          [
+            -1149.8240410861954,
+            -1176.5965282370114,
+            "H"
+          ],
+          [
+            -916.3419091246183,
+            -1044.3694024832612,
+            "V"
+          ],
+          [
+            -682.8597771630411,
+            -1065.216021408402,
+            "H"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "html": " /dev/ttyS3",
+        "x": -263.292262620761,
+        "y": -1156.394700282994,
+        "id": "d804ecb6-9610-4dc7-8a27-c3586a98485a",
+        "zIndex": 77
+      },
+      {
+        "id": "e3a9833f-b163-4132-84c2-73ae4a044199",
+        "type": "group",
+        "children": [
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rounded-rect",
+            "category": "basic",
+            "round": 10,
+            "id": "3b829504-dbe8-4509-9f7f-3834bc8b541c",
+            "x": 102.43312011668195,
+            "y": -920.8849384249984,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 530.5433173300535,
+            "height": 409.73763265422485,
+            "rotate": 0,
+            "zIndex": 78
+          },
+          {
+            "type": "text",
+            "html": "<span style=\"font-size:22px; font-weight:bold;\">orinNX与载板</span>",
+            "shape": "text",
+            "category": "basic",
+            "id": "ccfefd24-5bc1-47ff-9260-e5afa90019e7",
+            "x": 102.43312011668195,
+            "y": -918.9602432569242,
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 209.43820364931275,
+            "height": 40.71009554033602,
+            "rotate": 0,
+            "zIndex": 79
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778149321733-bbb0f058-7406-4e85-a6c8-58bf7362947e.png",
+              "naturalWidth": 1364,
+              "naturalHeight": 1153,
+              "uploadInfo": {
+                "hash": "cf6077d60c9f48807819d60e374070b2e8552ee178243505a7dde45475b463dd",
+                "fileName": "ChatGPT Image 2026年5月7日 18_21_19.png",
+                "fileType": "image/png",
+                "fileSize": 1183344,
+                "localTempSrc": "blob:https://www.yuque.com/d731971e-19b5-44b2-870e-af83ef472610",
+                "state": -2
+              }
+            },
+            "width": 412.3305232543354,
+            "height": 348.546256094024,
+            "x": 142.64348689558233,
+            "y": -878.2501477165881,
+            "constraints": {
+              "proportion": true
+            },
+            "id": "adfefaff-a481-4b1c-b7a9-81f30a87348b",
+            "zIndex": 80,
+            "rotate": 0
+          }
+        ],
+        "zIndex": 81
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 7,
+          "color": "#262626"
+        },
+        "target": {
+          "id": "adfefaff-a481-4b1c-b7a9-81f30a87348b",
+          "connection": [
+            0.29678978787713645,
+            0.721801794664719
+          ]
+        },
+        "source": {
+          "marker": "none",
+          "id": "7044f1b0-a061-4c00-8f61-0eb5e80fa7b6",
+          "connection": [
+            0.3984487318367394,
+            0.8866473722514528
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "08aa4326-299c-44ab-a285-c54836082a82",
+        "zIndex": 82,
+        "controlPoints": [
+          [
+            -511.3276814488345,
+            -395.1289636344505,
+            "H"
+          ],
+          [
+            -140.360848746579,
+            -313.0985005358839,
+            "V"
+          ],
+          [
+            230.6059839556765,
+            -465.33740264990746,
+            "H"
+          ],
+          [
+            247.81247969159085,
+            -617.576304763931,
+            "V"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "html": "<span style=\"font-size:22px;\">GPS1 mavlink2 serial (/dev/ttyS0 @115200)</span>",
+        "x": -59.66434938373163,
+        "y": -1092.50837683699,
+        "id": "aef802b9-14bb-42d2-808e-9adb9e4188df",
+        "css": {
+          "fontSize": 22
+        },
+        "zIndex": 83
+      },
+      {
+        "type": "text",
+        "html": "<span style=\"font-size:22px;\">TELEM2 mavlink0 serial (/dev/ttyS3 @921600)</span>",
+        "x": -503.6326610476367,
+        "y": -364.0712495340513,
+        "id": "82f91732-6858-4f57-9fa4-189b09be8c1d",
+        "css": {
+          "fontSize": 22
+        },
+        "zIndex": 84,
+        "width": 468.8526341034549,
+        "rotate": 0
+      },
+      {
+        "type": "text",
+        "html": "/dev/ttyTHS0<br>",
+        "x": 82.79771209594492,
+        "y": -501.7285335174688,
+        "id": "38fa63e6-39d0-4a6a-b4a1-fd6292805e3d",
+        "css": {
+          "fontSize": 22
+        },
+        "width": 155.0758770406469,
+        "rotate": 0,
+        "zIndex": 85,
+        "height": 47
+      },
+      {
+        "id": "5af4e3ab-612f-4a97-bc40-92e6ff8a168c",
+        "type": "group",
+        "children": [
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rounded-rect",
+            "category": "basic",
+            "round": 10,
+            "id": "58250534-84e7-48ea-83ef-56bee6f34020",
+            "x": 850.9072082029284,
+            "y": -920.8849384249984,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 427,
+            "height": 221.67031407729928,
+            "rotate": 0,
+            "zIndex": 86
+          },
+          {
+            "type": "image",
+            "image": {
+              "src": "https://cdn.nlark.com/yuque/0/2026/png/8427069/1778150267398-013406e5-6046-4075-9e08-9d7d51f4d910.png",
+              "naturalWidth": 1914,
+              "naturalHeight": 822,
+              "uploadInfo": {
+                "hash": "b853fda193fee819e881e0227dab3182bbdb948822d575d65a0798459f4d22a8",
+                "fileName": "ChatGPT Image 2026年5月7日 18_37_31.png",
+                "fileType": "image/png",
+                "fileSize": 913048,
+                "localTempSrc": "blob:https://www.yuque.com/d2523abd-453e-46c8-9333-f5a405520992",
+                "state": -2
+              }
+            },
+            "width": 355.7940170309148,
+            "height": 152.8018192264431,
+            "x": 886.510199687471,
+            "y": -873.8849384249984,
+            "constraints": {
+              "proportion": true
+            },
+            "id": "372c7329-4b6c-45e6-8cfd-93c17d3f5b9a",
+            "zIndex": 87,
+            "rotate": 0
+          },
+          {
+            "type": "text",
+            "html": "<span style=\"font-size:22px; font-weight:bold;\">realsense D435</span>",
+            "shape": "text",
+            "category": "basic",
+            "id": "45147036-0225-4bc7-b618-a11fdf46ee5d",
+            "x": 850.9072082029286,
+            "y": -918.9602432569242,
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 209.43820364931275,
+            "height": 40.71009554033602,
+            "rotate": 0,
+            "zIndex": 88
+          }
+        ],
+        "zIndex": 89
+      },
+      {
+        "shape": "elbow",
+        "stroke": {
+          "width": 7,
+          "color": "#262626"
+        },
+        "target": {
+          "id": "372c7329-4b6c-45e6-8cfd-93c17d3f5b9a"
+        },
+        "source": {
+          "marker": "none",
+          "id": "adfefaff-a481-4b1c-b7a9-81f30a87348b",
+          "connection": [
+            0.7295347765369719,
+            0.7217169260617238
+          ]
+        },
+        "type": "line",
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "9a2caa17-c1b6-481b-b2ba-3ba0cf2b036f",
+        "zIndex": 90,
+        "controlPoints": [
+          [
+            461.697163865618,
+            -617.576304763931,
+            "V"
+          ],
+          [
+            479.9413846939294,
+            -515.7127384725254,
+            "H"
+          ],
+          [
+            919.3230363090964,
+            -413.8491721811199,
+            "V"
+          ],
+          [
+            1358.7046879242635,
+            -605.6666004964484,
+            "H"
+          ]
+        ]
+      }
+    ]
+  },
+  "viewportOption": "adapt",
+  "viewportSetting": {
+    "zoom": 0.2514813813524941,
+    "tlCanvasPoint": [
+      -1688.0806849715937,
+      -1971.0483563780908,
+      1
+    ],
+    "width": 899.4000244140625,
+    "height": 478
+  },
+  "search": " MTF-01P光流测距一体传感器 机头方向GNDTXRX5V NxtPX4v2 TRS接收机 TRS遥数一体高频头 动力（电池+四合一电子调速器）数传TELEM1 mavlink1 serial (/dev/ttyS1 @57600)遥控电调与飞控通信 TF卡/fs/microsd/etc/extras.txt mavlink stream -d /dev/ttyS3 -s ATTITUDE -r 200mavlink stream -d /dev/ttyS3 -s HIGHRES_IMU -r 1000/dev/ttyS3 orinNX与载板GPS1 mavlink2 serial (/dev/ttyS0 @115200)TELEM2 mavlink0 serial (/dev/ttyS3 @921600)/dev/ttyTHS0 realsense D435",
+  "src": "https://cdn.nlark.com/yuque/0/2026/jpeg/8427069/1778150483410-0daa75c6-b4a5-4937-bb7e-8552ff712ccb.jpeg",
+  "graphicsBBox": {
+    "x": -1666.8201904296875,
+    "y": -3027.190185546875,
+    "width": 3366.08154296875,
+    "height": 2726.591796875
+  },
+  "id": "rHeC0"
+}

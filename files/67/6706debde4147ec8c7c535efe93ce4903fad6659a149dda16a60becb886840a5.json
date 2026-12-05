@@ -1,0 +1,411 @@
+{
+  "sheetId": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+  "tableId": 35859964,
+  "docId": 236392060,
+  "docType": "Doc",
+  "__widthMode": "contain",
+  "width": 756.4000244140625,
+  "widthMode": "contain",
+  "editorHeight": 469,
+  "content": {
+    "format": "laketable",
+    "type": "Table",
+    "version": 1.4,
+    "larkJson": true,
+    "sheet": [
+      {
+        "columns": [
+          {
+            "name": "任务名",
+            "type": "textarea",
+            "id": "fldbxybqlvqqyawdi1lts741f4fh33zm",
+            "enableAI": false,
+            "aiPrompt": null,
+            "enableAutoAIGC": false,
+            "config": null
+          },
+          {
+            "name": "任务状态",
+            "type": "select",
+            "id": "fldo6tz4s9rlz1wam2ngqinffo2pafnm",
+            "enableAI": false,
+            "aiWritingType": "summary",
+            "aiPrompt": "",
+            "enableAutoAIGC": false,
+            "config": null,
+            "options": [
+              {
+                "id": "waiting",
+                "value": "待开始",
+                "color": "$label-back-color:0-0"
+              },
+              {
+                "id": "doing",
+                "value": "进行中",
+                "color": "$label-back-color:0-1"
+              },
+              {
+                "id": "done",
+                "value": "已完成",
+                "color": "$label-back-color:0-2"
+              }
+            ],
+            "color": true
+          },
+          {
+            "name": "日期",
+            "type": "date",
+            "id": "DTLW4FmRu7dy9KnieR5ZA0HmgpFt9I3s",
+            "enableAI": null,
+            "aiPrompt": null,
+            "enableAutoAIGC": null,
+            "config": null
+          }
+        ],
+        "colCount": 3,
+        "defaultView": "ngr82fp7im5iobsygc7yuf18ldn48yih",
+        "activeView": "ngr82fp7im5iobsygc7yuf18ldn48yih",
+        "id": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+        "views": {
+          "ngr82fp7im5iobsygc7yuf18ldn48yih": {
+            "colCount": 3,
+            "data": {},
+            "groupData": [
+              {
+                "value": "待开始",
+                "titleValue": [
+                  "waiting"
+                ],
+                "rows": [
+                  "fX2VKBfOtANiGLFkygbZDzF2dV5H7WhH",
+                  "uapmfchy8q9ga509rgggvpdf2qofc5i5"
+                ],
+                "groupBy": "fldo6tz4s9rlz1wam2ngqinffo2pafnm",
+                "key": "fldo6tz4s9rlz1wam2ngqinffo2pafnm:waiting",
+                "collapse": false
+              },
+              {
+                "value": "进行中",
+                "titleValue": [
+                  "doing"
+                ],
+                "rows": [
+                  "Gq0tUUmy3GrVqZASCveMltVt7f5SXKbl",
+                  "wbqXgyqW7iv31URXogNC6KSTvmLm1oOq",
+                  "itugxwpw05h4nh6g8zkz0dysgte6aduu"
+                ],
+                "groupBy": "fldo6tz4s9rlz1wam2ngqinffo2pafnm",
+                "key": "fldo6tz4s9rlz1wam2ngqinffo2pafnm:doing",
+                "collapse": false
+              },
+              {
+                "value": "已完成",
+                "titleValue": [
+                  "done"
+                ],
+                "rows": [
+                  "Ue7KhzQeV0fv045PFti683GUb5bf2Vk0",
+                  "XDac63FM4uwuzZQocbg76DdFXaGuLdvb",
+                  "grxzc3n9t1nm13ekucgi7fhgqq12eluw",
+                  "aW1rIWwxerVr9PXG3SeYeEXINxSA9o8a"
+                ],
+                "groupBy": "fldo6tz4s9rlz1wam2ngqinffo2pafnm",
+                "key": "fldo6tz4s9rlz1wam2ngqinffo2pafnm:done",
+                "collapse": false
+              }
+            ],
+            "frozenCol": 0,
+            "index": 0,
+            "rowCount": 9,
+            "rowHeight": {
+              "type": "low",
+              "name": "低",
+              "value": 36
+            },
+            "scrollX": 0,
+            "scrollY": 0,
+            "selections": {},
+            "creatorId": 8427069,
+            "modifierId": 8427069,
+            "showField": false,
+            "iid": 19826895,
+            "id": "ngr82fp7im5iobsygc7yuf18ldn48yih",
+            "name": "看板视图",
+            "type": "KANBAN",
+            "tableId": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+            "rows": [
+              {
+                "id": "uapmfchy8q9ga509rgggvpdf2qofc5i5"
+              },
+              {
+                "id": "aW1rIWwxerVr9PXG3SeYeEXINxSA9o8a"
+              },
+              {
+                "id": "grxzc3n9t1nm13ekucgi7fhgqq12eluw"
+              },
+              {
+                "id": "XDac63FM4uwuzZQocbg76DdFXaGuLdvb"
+              },
+              {
+                "id": "Ue7KhzQeV0fv045PFti683GUb5bf2Vk0"
+              },
+              {
+                "id": "fX2VKBfOtANiGLFkygbZDzF2dV5H7WhH"
+              },
+              {
+                "id": "itugxwpw05h4nh6g8zkz0dysgte6aduu"
+              },
+              {
+                "id": "wbqXgyqW7iv31URXogNC6KSTvmLm1oOq"
+              },
+              {
+                "id": "Gq0tUUmy3GrVqZASCveMltVt7f5SXKbl"
+              }
+            ],
+            "columns": [
+              {
+                "id": "fldbxybqlvqqyawdi1lts741f4fh33zm",
+                "hidden": false
+              },
+              {
+                "id": "fldo6tz4s9rlz1wam2ngqinffo2pafnm",
+                "hidden": true
+              },
+              {
+                "id": "DTLW4FmRu7dy9KnieR5ZA0HmgpFt9I3s"
+              }
+            ],
+            "group": [
+              {
+                "id": "fldo6tz4s9rlz1wam2ngqinffo2pafnm",
+                "type": "asc"
+              }
+            ]
+          },
+          "1r6vCaF67RNNT4MImYIsmgzfL0KRWqR0": {
+            "colCount": 3,
+            "data": {},
+            "frozenCol": 0,
+            "index": 0,
+            "rowCount": 4,
+            "rowHeight": {
+              "type": "low",
+              "name": "低",
+              "value": 36
+            },
+            "scrollX": 0,
+            "scrollY": 0,
+            "selections": {},
+            "creatorId": 8427069,
+            "modifierId": 8427069,
+            "date": {
+              "startId": "DTLW4FmRu7dy9KnieR5ZA0HmgpFt9I3s",
+              "endId": "DTLW4FmRu7dy9KnieR5ZA0HmgpFt9I3s",
+              "activeDate": "2025-09-01",
+              "titleId": "fldbxybqlvqqyawdi1lts741f4fh33zm",
+              "showLunar": false,
+              "sundayAtFirst": false,
+              "colorType": "custom",
+              "colorId": ""
+            },
+            "iid": 19826898,
+            "id": "1r6vCaF67RNNT4MImYIsmgzfL0KRWqR0",
+            "name": "日历视图",
+            "type": "CALENDAR",
+            "tableId": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+            "rows": [
+              {
+                "id": "uapmfchy8q9ga509rgggvpdf2qofc5i5"
+              },
+              {
+                "id": "itugxwpw05h4nh6g8zkz0dysgte6aduu"
+              },
+              {
+                "id": "grxzc3n9t1nm13ekucgi7fhgqq12eluw"
+              },
+              {
+                "id": "aW1rIWwxerVr9PXG3SeYeEXINxSA9o8a"
+              }
+            ],
+            "columns": [
+              {
+                "id": "fldbxybqlvqqyawdi1lts741f4fh33zm",
+                "hidden": false
+              },
+              {
+                "id": "fldo6tz4s9rlz1wam2ngqinffo2pafnm",
+                "hidden": true
+              },
+              {
+                "id": "DTLW4FmRu7dy9KnieR5ZA0HmgpFt9I3s"
+              }
+            ],
+            "group": []
+          },
+          "KnzyuBI4gpT9oCAMfCvFoyn89sPKQ9CT": {
+            "colCount": 3,
+            "data": {},
+            "frozenCol": 0,
+            "index": 0,
+            "rowCount": 4,
+            "rowHeight": {
+              "type": "low",
+              "name": "低",
+              "value": 36
+            },
+            "scrollX": 0,
+            "scrollY": 0,
+            "selections": {},
+            "creatorId": 8427069,
+            "modifierId": 8427069,
+            "iid": 19826904,
+            "id": "KnzyuBI4gpT9oCAMfCvFoyn89sPKQ9CT",
+            "name": "表格视图",
+            "type": "GRID",
+            "tableId": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+            "rows": [
+              {
+                "id": "uapmfchy8q9ga509rgggvpdf2qofc5i5"
+              },
+              {
+                "id": "itugxwpw05h4nh6g8zkz0dysgte6aduu"
+              },
+              {
+                "id": "grxzc3n9t1nm13ekucgi7fhgqq12eluw"
+              },
+              {
+                "id": "aW1rIWwxerVr9PXG3SeYeEXINxSA9o8a"
+              }
+            ],
+            "columns": [
+              {
+                "id": "fldbxybqlvqqyawdi1lts741f4fh33zm",
+                "hidden": false
+              },
+              {
+                "id": "fldo6tz4s9rlz1wam2ngqinffo2pafnm",
+                "hidden": true
+              },
+              {
+                "id": "DTLW4FmRu7dy9KnieR5ZA0HmgpFt9I3s"
+              }
+            ],
+            "group": []
+          }
+        }
+      }
+    ],
+    "tableId": 35859964,
+    "sheetId": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+    "records": [
+      {
+        "uuid": "uapmfchy8q9ga509rgggvpdf2qofc5i5",
+        "doc_id": 236392060,
+        "doc_type": "Doc",
+        "sheet_id": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+        "user_id": 8427069,
+        "modifier_id": 8427069,
+        "created_at": "2024-03-10T01:33:28.337Z",
+        "updated_at": "2025-09-11T11:45:45.263Z",
+        "data": "{\"fldbxybqlvqqyawdi1lts741f4fh33zm\":{\"value\":\"深度学习入门\"},\"fldo6tz4s9rlz1wam2ngqinffo2pafnm\":{\"value\":\"waiting\"},\"createdAt\":\"2024-03-10T01:33:28.337Z\",\"updatedAt\":\"2025-09-11T11:45:45.263Z\",\"userId\":8427069,\"modifierId\":8427069}"
+      },
+      {
+        "uuid": "itugxwpw05h4nh6g8zkz0dysgte6aduu",
+        "doc_id": 236392060,
+        "doc_type": "Doc",
+        "sheet_id": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+        "user_id": 8427069,
+        "modifier_id": 8427069,
+        "created_at": "2024-03-10T01:33:28.367Z",
+        "updated_at": "2025-09-19T02:13:03.928Z",
+        "data": "{\"fldbxybqlvqqyawdi1lts741f4fh33zm\":{\"value\":\"看控制部分油门估计代码的问题\"},\"fldo6tz4s9rlz1wam2ngqinffo2pafnm\":{\"value\":\"doing\"},\"createdAt\":\"2024-03-10T01:33:28.367Z\",\"updatedAt\":\"2025-09-19T02:13:03.928Z\",\"userId\":8427069,\"modifierId\":8427069}"
+      },
+      {
+        "uuid": "grxzc3n9t1nm13ekucgi7fhgqq12eluw",
+        "doc_id": 236392060,
+        "doc_type": "Doc",
+        "sheet_id": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+        "user_id": 8427069,
+        "modifier_id": 8427069,
+        "created_at": "2024-03-10T01:33:28.392Z",
+        "updated_at": "2025-09-30T01:22:15.263Z",
+        "data": "{\"fldbxybqlvqqyawdi1lts741f4fh33zm\":{\"value\":\"看VINS-Fusion的后端代码实现\"},\"fldo6tz4s9rlz1wam2ngqinffo2pafnm\":{\"value\":\"done\"},\"createdAt\":\"2024-03-10T01:33:28.392Z\",\"updatedAt\":\"2025-09-30T01:22:15.263Z\",\"userId\":8427069,\"modifierId\":8427069}"
+      },
+      {
+        "uuid": "aW1rIWwxerVr9PXG3SeYeEXINxSA9o8a",
+        "doc_id": 236392060,
+        "doc_type": "Doc",
+        "sheet_id": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+        "user_id": 8427069,
+        "modifier_id": 8427069,
+        "created_at": "2025-09-11T11:45:47.222Z",
+        "updated_at": "2025-09-22T07:56:38.971Z",
+        "data": "{\"fldbxybqlvqqyawdi1lts741f4fh33zm\":{\"value\":\"了解主流无人机团队硬件方案\"},\"fldo6tz4s9rlz1wam2ngqinffo2pafnm\":{\"value\":\"done\"},\"createdAt\":\"2025-09-11T11:45:47.222Z\",\"updatedAt\":\"2025-09-22T07:56:38.971Z\",\"userId\":8427069,\"modifierId\":8427069}"
+      },
+      {
+        "uuid": "Gq0tUUmy3GrVqZASCveMltVt7f5SXKbl",
+        "doc_id": 236392060,
+        "doc_type": "Doc",
+        "sheet_id": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+        "user_id": 8427069,
+        "modifier_id": 8427069,
+        "created_at": "2025-09-12T00:35:30.641Z",
+        "updated_at": "2025-09-12T00:35:49.872Z",
+        "data": "{\"fldbxybqlvqqyawdi1lts741f4fh33zm\":{\"value\":\"英语六级真题+单词\"},\"fldo6tz4s9rlz1wam2ngqinffo2pafnm\":{\"value\":\"doing\"},\"createdAt\":\"2025-09-12T00:35:30.641Z\",\"updatedAt\":\"2025-09-12T00:35:49.872Z\",\"userId\":8427069,\"modifierId\":8427069}"
+      },
+      {
+        "uuid": "fX2VKBfOtANiGLFkygbZDzF2dV5H7WhH",
+        "doc_id": 236392060,
+        "doc_type": "Doc",
+        "sheet_id": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+        "user_id": 8427069,
+        "modifier_id": 8427069,
+        "created_at": "2025-09-18T07:54:34.309Z",
+        "updated_at": "2025-09-22T07:56:48.962Z",
+        "data": "{\"fldbxybqlvqqyawdi1lts741f4fh33zm\":{\"value\":\"购买耗材\\n\"},\"fldo6tz4s9rlz1wam2ngqinffo2pafnm\":{\"value\":\"waiting\"},\"createdAt\":\"2025-09-18T07:54:34.309Z\",\"updatedAt\":\"2025-09-22T07:56:48.962Z\",\"userId\":8427069,\"modifierId\":8427069}"
+      },
+      {
+        "uuid": "wbqXgyqW7iv31URXogNC6KSTvmLm1oOq",
+        "doc_id": 236392060,
+        "doc_type": "Doc",
+        "sheet_id": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+        "user_id": 8427069,
+        "modifier_id": 8427069,
+        "created_at": "2025-09-18T14:48:53.385Z",
+        "updated_at": "2025-09-30T01:22:11.906Z",
+        "data": "{\"fldbxybqlvqqyawdi1lts741f4fh33zm\":{\"value\":\"plot juggler数据日志\"},\"fldo6tz4s9rlz1wam2ngqinffo2pafnm\":{\"value\":\"doing\"},\"createdAt\":\"2025-09-18T14:48:53.385Z\",\"updatedAt\":\"2025-09-30T01:22:11.906Z\",\"userId\":8427069,\"modifierId\":8427069}"
+      },
+      {
+        "uuid": "XDac63FM4uwuzZQocbg76DdFXaGuLdvb",
+        "doc_id": 236392060,
+        "doc_type": "Doc",
+        "sheet_id": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+        "user_id": 8427069,
+        "modifier_id": 8427069,
+        "created_at": "2025-09-19T02:13:30.320Z",
+        "updated_at": "2025-09-22T07:57:07.125Z",
+        "data": "{\"fldbxybqlvqqyawdi1lts741f4fh33zm\":{\"value\":\"windows工作站查看问题\"},\"fldo6tz4s9rlz1wam2ngqinffo2pafnm\":{\"value\":\"done\"},\"createdAt\":\"2025-09-19T02:13:30.320Z\",\"updatedAt\":\"2025-09-22T07:57:07.125Z\",\"userId\":8427069,\"modifierId\":8427069}"
+      },
+      {
+        "uuid": "Ue7KhzQeV0fv045PFti683GUb5bf2Vk0",
+        "doc_id": 236392060,
+        "doc_type": "Doc",
+        "sheet_id": "tkwwa1dm3hyby9uv5b87iyu3diww229w",
+        "user_id": 8427069,
+        "modifier_id": 8427069,
+        "created_at": "2025-09-19T02:22:03.805Z",
+        "updated_at": "2025-09-22T07:57:04.776Z",
+        "data": "{\"fldbxybqlvqqyawdi1lts741f4fh33zm\":{\"value\":\"terminator运行脚本\"},\"fldo6tz4s9rlz1wam2ngqinffo2pafnm\":{\"value\":\"done\"},\"createdAt\":\"2025-09-19T02:22:03.805Z\",\"updatedAt\":\"2025-09-22T07:57:04.776Z\",\"userId\":8427069,\"modifierId\":8427069}"
+      }
+    ],
+    "users": [
+      {
+        "id": 8427069,
+        "login": "musk.zhang",
+        "name": "张润",
+        "avatar_url": "https://cdn.nlark.com/yuque/0/2024/jpeg/8427069/1704681128390-avatar/844d3296-70e8-4fff-8ac8-ce32747b79e0.jpeg"
+      }
+    ]
+  },
+  "id": "L600F"
+}

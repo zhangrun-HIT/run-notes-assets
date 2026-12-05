@@ -1,0 +1,157 @@
+{
+  "nodes": [
+    {
+      "id": "dc593a7fffe512e8",
+      "type": "text",
+      "x": 0,
+      "y": 100,
+      "width": 130,
+      "height": 43,
+      "text": "路径规划",
+      "styleAttributes": {
+        "textAlign": "center"
+      },
+      "zIndex": 0
+    },
+    {
+      "id": "d7b8d4417fba7eed",
+      "type": "text",
+      "x": 202,
+      "y": 34,
+      "width": 168,
+      "height": 43,
+      "text": "基于搜索的路径规划",
+      "color": "#A287E1",
+      "zIndex": 1
+    },
+    {
+      "id": "6a6559ce72ca2afd",
+      "type": "text",
+      "x": 202,
+      "y": 134,
+      "width": 168,
+      "height": 43,
+      "text": "基于采样的路径规划",
+      "color": "#6F81DB",
+      "zIndex": 2
+    },
+    {
+      "id": "99b4be0aba28162d",
+      "type": "text",
+      "x": 202,
+      "y": 201,
+      "width": 196,
+      "height": 43,
+      "text": "基于智能算法的路径规划",
+      "color": "#6EC4C4",
+      "zIndex": 3
+    },
+    {
+      "id": "724917c8d983de22",
+      "type": "text",
+      "x": 470,
+      "y": 0,
+      "width": 130,
+      "height": 43,
+      "text": "Dijkstra",
+      "zIndex": 4
+    },
+    {
+      "id": "163ce3813d7c4975",
+      "type": "text",
+      "x": 470,
+      "y": 67,
+      "width": 130,
+      "height": 43,
+      "text": "A^\\*",
+      "zIndex": 5
+    },
+    {
+      "id": "7a984193c6c01da9",
+      "type": "text",
+      "x": 470,
+      "y": 134,
+      "width": 130,
+      "height": 43,
+      "text": "",
+      "zIndex": 6
+    }
+  ],
+  "edges": [
+    {
+      "id": "0ae86c7e2bf8704b",
+      "fromNode": "dc593a7fffe512e8",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "d7b8d4417fba7eed",
+      "toSide": "left",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "bezier"
+      },
+      "color": "#A287E1"
+    },
+    {
+      "id": "cd4bebcaad93bf6b",
+      "fromNode": "d7b8d4417fba7eed",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "724917c8d983de22",
+      "toSide": "left",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "bezier"
+      }
+    },
+    {
+      "id": "19c9dd0793d58b08",
+      "fromNode": "d7b8d4417fba7eed",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "163ce3813d7c4975",
+      "toSide": "left",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "bezier"
+      }
+    },
+    {
+      "id": "67abf5c2c634cefc",
+      "fromNode": "dc593a7fffe512e8",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "6a6559ce72ca2afd",
+      "toSide": "left",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "bezier"
+      },
+      "color": "#6F81DB"
+    },
+    {
+      "id": "3994b0b7d5ab7d1a",
+      "fromNode": "6a6559ce72ca2afd",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "7a984193c6c01da9",
+      "toSide": "left",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "bezier"
+      }
+    },
+    {
+      "id": "c7bad9eceb3b9d46",
+      "fromNode": "dc593a7fffe512e8",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "99b4be0aba28162d",
+      "toSide": "left",
+      "toEnd": "none",
+      "styleAttributes": {
+        "pathfindingMethod": "bezier"
+      },
+      "color": "#6EC4C4"
+    }
+  ]
+}

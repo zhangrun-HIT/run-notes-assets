@@ -1,0 +1,1129 @@
+{
+  "diagramData": {
+    "head": {
+      "version": "2.0.0",
+      "theme": {
+        "name": "default"
+      },
+      "rough": {
+        "name": "default"
+      }
+    },
+    "body": [
+      {
+        "type": "text",
+        "html": "x_lenth=60",
+        "shape": "text",
+        "id": "361618eb-ddd6-4f73-ae9a-61c17cf17bad",
+        "x": -341.79998779296875,
+        "y": 64.1999397277832,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 0
+      },
+      {
+        "type": "text",
+        "html": "y_lenth=60",
+        "x": -341.79998779296875,
+        "y": 97.1999397277832,
+        "id": "6c20488b-c7dd-4b3c-a592-5fd37f6801f6",
+        "zIndex": 1
+      },
+      {
+        "type": "text",
+        "html": "sizeX",
+        "shape": "text",
+        "id": "a172448f-cdc1-41db-ab7c-7849126bee7b",
+        "x": -224.79998779296875,
+        "y": 64.1999397277832,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 2
+      },
+      {
+        "type": "text",
+        "html": "sizeY",
+        "x": -223.79998779296875,
+        "y": 97.1999397277832,
+        "id": "73264166-33cc-4f52-9e18-9df97b9c12b0",
+        "zIndex": 3
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "a172448f-cdc1-41db-ab7c-7849126bee7b"
+        },
+        "type": "line",
+        "source": {
+          "id": "361618eb-ddd6-4f73-ae9a-61c17cf17bad",
+          "connection": "E"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "768d2cc6-db86-4e8c-8ec0-5bbbc3918a36",
+        "zIndex": 4
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0,
+            0.5
+          ],
+          "id": "73264166-33cc-4f52-9e18-9df97b9c12b0"
+        },
+        "type": "line",
+        "source": {
+          "id": "6c20488b-c7dd-4b3c-a592-5fd37f6801f6",
+          "connection": "E"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "b7a4b9a1-3b7a-4a24-ac8c-024ae1cf91c5",
+        "zIndex": 5
+      },
+      {
+        "type": "text",
+        "html": "resolution=0.1",
+        "x": -352.29998779296875,
+        "y": 130.1999397277832,
+        "id": "a2b9e9f6-358f-4aa3-bb3e-af9f72e25a55",
+        "zIndex": 6
+      },
+      {
+        "type": "text",
+        "html": "scale=1/resolution=10",
+        "x": -377.29998779296875,
+        "y": 163.1999397277832,
+        "id": "0d685bf9-d5d4-4697-99cb-5ab978e60d3d",
+        "zIndex": 7
+      },
+      {
+        "type": "text",
+        "html": "map_width=sizeX/scale=6",
+        "x": -141.89996337890625,
+        "y": 64.1999397277832,
+        "id": "e0e4c038-332b-4ee2-985f-770138f29073",
+        "zIndex": 8
+      },
+      {
+        "type": "text",
+        "html": "map_height=sizeY/scale=6",
+        "x": -141.89996337890625,
+        "y": 97.1999397277832,
+        "id": "10bced67-87ac-4d05-bc70-0b90e04799ed",
+        "zIndex": 9
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0.5,
+            1
+          ],
+          "id": "c902500d-d893-4fff-ba9b-4a8cded063da"
+        },
+        "type": "line",
+        "source": {
+          "id": "a172448f-cdc1-41db-ab7c-7849126bee7b",
+          "connection": "N"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "9fa763fa-34f5-46aa-ae23-61b944335dc7",
+        "controlPoints": [],
+        "zIndex": 10,
+        "opacity": 1
+      },
+      {
+        "type": "text",
+        "html": "分辨率点数、不是实际的长度m",
+        "shape": "text",
+        "id": "c902500d-d893-4fff-ba9b-4a8cded063da",
+        "x": -306.29998779296875,
+        "y": -6.800106048583984,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 11
+      },
+      {
+        "type": "text",
+        "html": "一个分辨率格子代表多少m",
+        "shape": "text",
+        "id": "cd9100a4-7689-4f0d-8cec-ead992bca2d5",
+        "x": -574.8999633789062,
+        "y": 51.199893951416016,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 12
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0,
+            0.5
+          ],
+          "id": "a2b9e9f6-358f-4aa3-bb3e-af9f72e25a55"
+        },
+        "type": "line",
+        "source": {
+          "id": "cd9100a4-7689-4f0d-8cec-ead992bca2d5",
+          "connection": "S"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "36113176-b557-42d8-9b9e-4600cd67529e",
+        "zIndex": 13
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+        "shape": "rect",
+        "category": "basic",
+        "id": "8f103938-7460-4563-bd88-a1a5838f5bce",
+        "x": 106.48417209070806,
+        "y": 22.199893951416016,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 232.75050099451755,
+        "height": 452.3364407171931,
+        "zIndex": 14,
+        "rotate": 0
+      },
+      {
+        "type": "text",
+        "html": "x_offset=map_width/2=3",
+        "shape": "text",
+        "category": "basic",
+        "id": "bbd96a7f-0e17-42e5-9500-81eacded6e83",
+        "x": 127.10003662109375,
+        "y": 22.199893951416016,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 15
+      },
+      {
+        "type": "text",
+        "html": "y_offset=map_height/2=3",
+        "shape": "text",
+        "category": "basic",
+        "id": "6199793f-0110-4716-a8dc-945092771ea8",
+        "x": 127.10003662109375,
+        "y": 51.199893951416016,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 16
+      },
+      {
+        "type": "text",
+        "html": "rows=map_width/dist + 1=4",
+        "x": 127.10003662109375,
+        "y": 97.1999397277832,
+        "id": "2029a175-c42c-40aa-ad71-3047709f5170",
+        "zIndex": 17
+      },
+      {
+        "type": "text",
+        "html": "dist=2",
+        "shape": "text",
+        "category": "basic",
+        "id": "4f702376-0459-43dc-b4ed-111a9d42d721",
+        "x": -341.79998779296875,
+        "y": 196.1999397277832,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 18
+      },
+      {
+        "type": "text",
+        "html": "cols=map_height/dist + 1=4",
+        "x": 127.10003662109375,
+        "y": 130.1999397277832,
+        "id": "04bf8cfd-10dd-4e72-98b8-ecc94f1f4f3e",
+        "zIndex": 19
+      },
+      {
+        "id": "9a506e16-e4c5-4fde-9656-42174a32ff3d",
+        "type": "group",
+        "children": [
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "b04e038c-60ca-4167-bb3a-bd103a188585",
+            "x": 137.52222935029482,
+            "y": 246.23563436230376,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "zIndex": 20,
+            "rotate": 0
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "94ee508b-133c-486f-8279-a28d89780f6a",
+            "x": 137.52222935029482,
+            "y": 276.7230378098171,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 21
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "ee90006e-0e81-496b-ba78-ff53533a0adf",
+            "x": 137.52222935029482,
+            "y": 307.7020347507227,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 22
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "595f200d-423f-4e46-9f25-dcfa589e0d20",
+            "x": 137.52222935029482,
+            "y": 338.189438198236,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 23
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "cd54ef94-6c7a-46b2-848f-a47d9a0f843f",
+            "x": 173.81254386977938,
+            "y": 246.23563436230376,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 24
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "7732cff5-a4f6-49a0-bfe6-3927dc61ab31",
+            "x": 173.81254386977938,
+            "y": 276.7230378098171,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 25
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "93a3cb83-0eba-4c7b-af1d-e6dc8da48459",
+            "x": 173.81254386977938,
+            "y": 307.7020347507227,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 26
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "05b27aa8-8592-4cbd-99e9-f8e7fd0eaec1",
+            "x": 173.81254386977938,
+            "y": 338.189438198236,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 27
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "86ce643b-e625-46da-b0f7-004e8200ae19",
+            "x": 210.42466506315648,
+            "y": 246.23563436230376,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 28
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "5536d9f9-0c6b-4686-8572-34b996e926e4",
+            "x": 210.42466506315648,
+            "y": 276.7230378098171,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 29
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "ab84fc1c-978f-46b6-8650-c3812ae35eb7",
+            "x": 210.42466506315648,
+            "y": 307.7020347507227,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 30
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "916a87f4-6b65-4199-b1ad-54650094aadb",
+            "x": 210.42466506315648,
+            "y": 338.189438198236,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 31
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "36e8f867-63ff-4211-a0b3-a70ebf7e5967",
+            "x": 246.67784389189268,
+            "y": 246.23563436230376,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 32
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "e0ceb768-4feb-491a-baae-8f4266163245",
+            "x": 246.67784389189268,
+            "y": 276.7230378098171,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 33
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "bd639324-2557-4703-86e3-53250d3d11f0",
+            "x": 246.67784389189268,
+            "y": 307.7020347507227,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 34
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "rect",
+            "category": "basic",
+            "id": "151da6bf-9e70-4603-ab5c-61d603992792",
+            "x": 246.67784389189268,
+            "y": 338.189438198236,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 39,
+            "height": 33,
+            "rotate": 0,
+            "zIndex": 35
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "4697b28a-edac-4dae-bf15-7638b884c7a0",
+            "x": 145.62897306307568,
+            "y": 259.57761294794807,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "zIndex": 36,
+            "rotate": 0
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "7eb2be5b-3b62-4678-ad4a-09bab08e22c9",
+            "x": 159.8137916487822,
+            "y": 284.538087838354,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 37
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "ade0cc34-5f67-49ba-8089-d75b4082e911",
+            "x": 162.68533056590977,
+            "y": 325.4575174074226,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 38
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "243364d4-f5f9-4d98-965c-805913d4f10f",
+            "x": 146.17398179242596,
+            "y": 352.01925239085307,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 39
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "0fc93967-4fec-42a9-9858-a528db1dcb90",
+            "x": 184.5808148090079,
+            "y": 258.33529521956444,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 40
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "2b59fa40-799c-4baf-afb0-efa43a99dbf8",
+            "x": 191.04177737254503,
+            "y": 297.10107060078735,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 41
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "cac855a2-c732-4f0e-8b1e-21c79e4de723",
+            "x": 197.8616823007232,
+            "y": 329.0469410538321,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 42
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "39ae6823-a09d-437a-9fa3-10bc42c78d32",
+            "x": 185.29869953828978,
+            "y": 352.378194755494,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 43
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "5f655a9e-ebe3-46e8-a524-0daec5a3d9ed",
+            "x": 227.65389856592225,
+            "y": 356.3265607665445,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 44
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "3fc4e433-56e1-46a0-a0b5-560a97b9b32d",
+            "x": 232.6790916708955,
+            "y": 321.15020903173115,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 45
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "e6c39cf4-3244-4ec5-86bb-4c67459ccf87",
+            "x": 230.52543748304987,
+            "y": 291.71693513117305,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 46
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "d5c56344-6f7e-4fbd-9bc4-f369210c5bc7",
+            "x": 224.4234172841537,
+            "y": 261.92471886597394,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 47
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "bb91363f-8f1d-45b6-b8ea-4c5367a5c022",
+            "x": 276.1111177924508,
+            "y": 261.565776501333,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 48
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "43a5e1df-d16d-48ba-9f6c-a7e623cb5842",
+            "x": 258.88188428968505,
+            "y": 293.87058931901873,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 49
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "03036e38-ef21-4dc2-81f3-6bab5ecc341c",
+            "x": 269.2912128642727,
+            "y": 324.3806903134997,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 50
+          },
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "circle",
+            "category": "basic",
+            "id": "26b0c60f-2208-41d6-9e14-3f33816d4d72",
+            "x": 262.8302503007356,
+            "y": 356.3265607665445,
+            "fill": {
+              "color": "#262626"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 6.460962563537137,
+            "height": 6.316042828711375,
+            "rotate": 0,
+            "zIndex": 51
+          }
+        ],
+        "zIndex": 52
+      },
+      {
+        "type": "text",
+        "html": "x_base=rows/2 * dist=4",
+        "x": 127.10003662109375,
+        "y": 171.71778704504348,
+        "id": "47c49f3c-21f7-4bd5-ad80-35ab35fcad38",
+        "zIndex": 53
+      },
+      {
+        "type": "text",
+        "html": "y_base=cols/2 * dist=4",
+        "x": 123.2733926915435,
+        "y": 200.86095746937133,
+        "id": "5bf4a53c-2c73-4919-8d1d-2c2248c70cf1",
+        "zIndex": 54
+      },
+      {
+        "id": "4b72be6c-a517-4f45-baf4-4d4a1c6dc070",
+        "type": "group",
+        "children": [
+          {
+            "type": "geometry",
+            "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+            "shape": "arrow-3",
+            "category": "basic",
+            "id": "ec9bdb65-a10b-4cfb-80cb-03b2bacddbc2",
+            "x": 137.52222935029482,
+            "y": 382.7953779826825,
+            "fill": {
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#585A5A"
+            },
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "width": 148.15561454159786,
+            "height": 12.792263942342174,
+            "zIndex": 55,
+            "rotate": 0
+          },
+          {
+            "type": "text",
+            "html": "8m",
+            "shape": "text",
+            "category": "basic",
+            "id": "ffbe920d-65b8-453b-bd46-efb616b4f602",
+            "x": 167.33563515961094,
+            "y": 389.19150995385354,
+            "defaultContentStyle": {
+              "color": "#262626"
+            },
+            "zIndex": 56
+          }
+        ],
+        "zIndex": 57
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+        "shape": "rect",
+        "category": "basic",
+        "id": "44d539d5-7c04-4339-a1d9-a65d4271430c",
+        "x": 157.38609653778923,
+        "y": 258.7125362802699,
+        "fill": {
+          "color": "rgba(0, 0, 0, 0)"
+        },
+        "stroke": {
+          "color": "#77c386"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 106.60219951951831,
+        "height": 98.49831381772822,
+        "zIndex": 58,
+        "rotate": 0,
+        "opacity": 1
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\">&nbsp;</div>",
+        "shape": "arrow-3",
+        "category": "basic",
+        "id": "bbd7570b-758f-4195-a9ec-bac017e3780c",
+        "x": 157.38609653778923,
+        "y": 422.19150995385354,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 106.60219951951831,
+        "height": 12.792263942342174,
+        "rotate": 0,
+        "zIndex": 59
+      },
+      {
+        "type": "text",
+        "html": "6m",
+        "shape": "text",
+        "category": "basic",
+        "id": "15c3acb8-438d-4d49-910b-bfc2997d371c",
+        "x": 187.19950234710535,
+        "y": 428.58764192502457,
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "zIndex": 60
+      }
+    ]
+  },
+  "viewportOption": "adapt",
+  "viewportSetting": {
+    "zoom": 0.847796334450633,
+    "tlCanvasPoint": [
+      -585.6336805863679,
+      -36.479838336045205,
+      1
+    ],
+    "width": 795.4000244140625,
+    "height": 478
+  },
+  "search": "x_lenth=60y_lenth=60sizeXsizeYresolution=0.1scale=1/resolution=10map_width=sizeX/scale=6map_height=sizeY/scale=6分辨率点数、不是实际的长度m一个分辨率格子代表多少m x_offset=map_width/2=3y_offset=map_height/2=3rows=map_width/dist + 1=4dist=2cols=map_height/dist + 1=4                                x_base=rows/2 * dist=4y_base=cols/2 * dist=4 8m  6m",
+  "src": "https://cdn.nlark.com/yuque/0/2026/jpeg/8427069/1777305316634-200b793c-94b1-48a8-948f-c2e9a27c3ed0.jpeg",
+  "graphicsBBox": {
+    "x": -574.8999633789062,
+    "y": -6.800106048583984,
+    "width": 914.1346435546875,
+    "height": 481.33642578125
+  },
+  "id": "QoYll"
+}

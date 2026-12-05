@@ -1,0 +1,286 @@
+{
+  "diagramData": {
+    "head": {
+      "version": "2.0.0",
+      "theme": {
+        "name": "default"
+      },
+      "rough": {
+        "name": "default"
+      }
+    },
+    "body": [
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\"><span style=\"font-size:18px;\">manual ctrl</span></div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "91e6880b-f078-4736-a00b-99afc34abc46",
+        "x": -361.79998779296875,
+        "y": -166.40000534057617,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 145,
+        "height": 56,
+        "zIndex": 0,
+        "rotate": 0
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\"><span style=\"font-size:18px;\">Hover</span></div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "22e7ecc2-f9d8-4ec3-aaa6-f130d9b5b76a",
+        "x": -361.79998779296875,
+        "y": -55.40000534057617,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 145,
+        "height": 56,
+        "zIndex": 1,
+        "rotate": 0
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\"><span style=\"font-size:18px;\">CMD</span></div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "f812f611-4c75-41a0-a327-9ef420462298",
+        "x": -361.79998779296875,
+        "y": 63.59999465942383,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 145,
+        "height": 56,
+        "zIndex": 2,
+        "rotate": 0
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\"><span style=\"font-size:18px;\">Auto Takeoff</span></div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "3f7a2900-ff02-4263-ab44-030709612391",
+        "x": -155.79998779296875,
+        "y": -55.40000534057617,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 145,
+        "height": 56,
+        "zIndex": 3,
+        "rotate": 0
+      },
+      {
+        "type": "geometry",
+        "html": "<div style=\"text-align:center;\"><span style=\"font-size:18px;\">Auto Land</span></div>",
+        "shape": "rounded-rect",
+        "category": "basic",
+        "round": 10,
+        "id": "5c98e381-953e-4b99-a040-c759653400a2",
+        "x": -586.7999877929688,
+        "y": -50.40000534057617,
+        "fill": {
+          "color": "#FFFFFF"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "width": 145,
+        "height": 56,
+        "zIndex": 4,
+        "rotate": 0
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "22e7ecc2-f9d8-4ec3-aaa6-f130d9b5b76a"
+        },
+        "type": "line",
+        "source": {
+          "id": "91e6880b-f078-4736-a00b-99afc34abc46",
+          "connection": "S"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "63051a83-7fa3-42c7-9038-18e15bdd2d98",
+        "zIndex": 5
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0.5,
+            0
+          ],
+          "id": "3f7a2900-ff02-4263-ab44-030709612391"
+        },
+        "type": "line",
+        "source": {
+          "id": "91e6880b-f078-4736-a00b-99afc34abc46",
+          "connection": "S"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "07640223-1328-488e-8f41-e3ddf13c61a9",
+        "zIndex": 6
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0,
+            0.5
+          ],
+          "id": "3f7a2900-ff02-4263-ab44-030709612391"
+        },
+        "type": "line",
+        "source": {
+          "id": "22e7ecc2-f9d8-4ec3-aaa6-f130d9b5b76a",
+          "connection": "E"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "ede19eb3-8a02-45c7-92c6-725e788e843a",
+        "zIndex": 7
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            0.5,
+            1
+          ],
+          "id": "22e7ecc2-f9d8-4ec3-aaa6-f130d9b5b76a"
+        },
+        "type": "line",
+        "source": {
+          "id": "3f7a2900-ff02-4263-ab44-030709612391",
+          "connection": "S"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "9a9f3580-4440-4268-a2a9-5d998d50b46f",
+        "zIndex": 8
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "id": "f812f611-4c75-41a0-a327-9ef420462298"
+        },
+        "type": "line",
+        "source": {
+          "id": "22e7ecc2-f9d8-4ec3-aaa6-f130d9b5b76a",
+          "connection": "S"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "d421368a-9606-4148-a736-240eab0116cb",
+        "zIndex": 9
+      },
+      {
+        "shape": "elbow",
+        "target": {
+          "marker": "arrow",
+          "connection": [
+            1,
+            0.41588946751185824
+          ],
+          "id": "5c98e381-953e-4b99-a040-c759653400a2"
+        },
+        "type": "line",
+        "source": {
+          "id": "22e7ecc2-f9d8-4ec3-aaa6-f130d9b5b76a",
+          "connection": "W"
+        },
+        "stroke": {
+          "color": "#585A5A"
+        },
+        "defaultContentStyle": {
+          "color": "#262626"
+        },
+        "id": "faccac82-4fb3-444b-81e3-f7da4e56b02d",
+        "zIndex": 10
+      }
+    ]
+  },
+  "viewportOption": "adapt",
+  "viewportSetting": {
+    "zoom": 1,
+    "tlCanvasPoint": [
+      -687.2999877929688,
+      -252.40000915527344,
+      1
+    ],
+    "width": 797,
+    "height": 478
+  },
+  "search": "manual ctrlHoverCMDAuto TakeoffAuto Land",
+  "src": "https://cdn.nlark.com/yuque/0/2026/jpeg/8427069/1779536014327-21aa2484-4f4a-450d-846e-41b022c49c6f.jpeg",
+  "graphicsBBox": {
+    "x": -586.7999877929688,
+    "y": -166.40000915527344,
+    "width": 576,
+    "height": 286
+  },
+  "id": "C4MVp"
+}
