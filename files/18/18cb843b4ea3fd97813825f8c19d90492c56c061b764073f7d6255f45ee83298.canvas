@@ -1,0 +1,97 @@
+{
+  "edges": [],
+  "nodes": [
+    {
+      "color": "4",
+      "height": 280,
+      "id": "36ba55a53899d87e",
+      "styleAttributes": {
+        "textAlign": null
+      },
+      "text": "# 所有未完成任务\n```tasks\nnot done\n```",
+      "type": "text",
+      "width": 800,
+      "x": -560,
+      "y": 0
+    },
+    {
+      "color": "3",
+      "height": 400,
+      "id": "044aeb9117a0e3e2",
+      "styleAttributes": {},
+      "text": "# 本周任务\n```tasks\nhappens this week\nsort by due\nsort by priority\nhide id \nhide depends on \n```",
+      "type": "text",
+      "width": 740,
+      "x": -1340,
+      "y": 440
+    },
+    {
+      "color": "5",
+      "height": 200,
+      "id": "ea56fc86b90d2deb",
+      "styleAttributes": {},
+      "text": "# 未设置截止日期\n```tasks\nno due date\nnot done\n```\n",
+      "type": "text",
+      "width": 740,
+      "x": -2120,
+      "y": 0
+    },
+    {
+      "color": "4",
+      "height": 520,
+      "id": "5df593d0b64c6ccb",
+      "styleAttributes": {},
+      "text": "# 所有已完成任务\n```tasks\ndone\n```",
+      "type": "text",
+      "width": 800,
+      "x": -560,
+      "y": 320
+    },
+    {
+      "height": 580,
+      "id": "fba1f2f3b19f9bd4",
+      "styleAttributes": {},
+      "text": "# ToDo\n```tasks\nstatus.type is TODO\nsort by due\nsort by priority\n```\n",
+      "type": "text",
+      "width": 740,
+      "x": -2120,
+      "y": -620
+    },
+    {
+      "color": "5",
+      "height": 600,
+      "id": "d2dd86cd759e9ac1",
+      "styleAttributes": {},
+      "text": "# 下个月及之后\n```tasks\ndue after end of this month\nnot done\nsort by due\nsort by priority\nhide id \nhide depends on \n```",
+      "type": "text",
+      "width": 740,
+      "x": -2120,
+      "y": 240
+    },
+    {
+      "color": "1",
+      "height": 580,
+      "id": "407e4f7c04e23a8d",
+      "styleAttributes": {
+        "border": null,
+        "shape": null
+      },
+      "text": "# 正在进行\n\n```tasks\nstatus.type is IN_PROGRESS\n```\n\n",
+      "type": "text",
+      "width": 740,
+      "x": -1340,
+      "y": -620
+    },
+    {
+      "color": "1",
+      "height": 400,
+      "id": "68984e7dfbdae688",
+      "styleAttributes": {},
+      "text": "# 今日前截止\n```tasks\ndue on or before today\nnot done\nsort by due\nsort by priority\nhide id \nhide depends on \n```\n",
+      "type": "text",
+      "width": 740,
+      "x": -1340,
+      "y": 0
+    }
+  ]
+}

@@ -1,0 +1,2244 @@
+{
+  "edges": [
+    {
+      "fromNode": "bff02c6cd7557ad9",
+      "fromSide": "right",
+      "id": "1efd53f1f726f188",
+      "styleAttributes": {},
+      "toNode": "8e854441acc9425f",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "d6c8860ea36dddb6",
+      "fromSide": "right",
+      "id": "2eff4abeaf2a42b6",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "afb556a3c3391145",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "259423411f7c2e3d",
+      "fromSide": "bottom",
+      "id": "f1297a72ce2c17db",
+      "styleAttributes": {},
+      "toNode": "d6c8860ea36dddb6",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "e87acff56599ba1f",
+      "fromSide": "right",
+      "id": "e659b871f27c62da",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "4075880c7f3de979",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "d6c8860ea36dddb6",
+      "fromSide": "bottom",
+      "id": "881a430fb6d00188",
+      "styleAttributes": {},
+      "toNode": "e87acff56599ba1f",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "e87acff56599ba1f",
+      "fromSide": "bottom",
+      "id": "7c74603de2d586b1",
+      "styleAttributes": {},
+      "toNode": "fc4395f138b4f57c",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "fc4395f138b4f57c",
+      "fromSide": "bottom",
+      "id": "fbe52f6d66a017dc",
+      "styleAttributes": {},
+      "toNode": "24c9e51a1d27ba68",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "24c9e51a1d27ba68",
+      "fromSide": "right",
+      "id": "f95bd0aeeae45e08",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "869db65350b7956b",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "869db65350b7956b",
+      "fromSide": "bottom",
+      "id": "3c3a7b5fff4f2e05",
+      "styleAttributes": {},
+      "toNode": "755b19437a6ba42d",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "755b19437a6ba42d",
+      "fromSide": "right",
+      "id": "6e1bcabd8a1e10c1",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "91fbe6d020cbb29c",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "24c9e51a1d27ba68",
+      "fromSide": "right",
+      "id": "63811d83e683aac7",
+      "label": "否",
+      "styleAttributes": {},
+      "toNode": "a10576f6780cc16e",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "24c9e51a1d27ba68",
+      "fromSide": "bottom",
+      "id": "06a173d6d4b719f4",
+      "styleAttributes": {},
+      "toNode": "daf7d0697ed0bc2d",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "daf7d0697ed0bc2d",
+      "fromSide": "bottom",
+      "id": "18e2fe2256c90de4",
+      "styleAttributes": {},
+      "toNode": "e8f77c73a47706ef",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "e8f77c73a47706ef",
+      "fromSide": "right",
+      "id": "7f13ed51403e5072",
+      "styleAttributes": {},
+      "toNode": "f04a393c0b324fa8",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "f04a393c0b324fa8",
+      "fromSide": "bottom",
+      "id": "f1759721b98716c6",
+      "label": "否",
+      "styleAttributes": {},
+      "toNode": "d0037981f79d3044",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "d0037981f79d3044",
+      "fromSide": "bottom",
+      "id": "9ebc83becfa2d56f",
+      "styleAttributes": {},
+      "toNode": "3f0dd79447ab6cbd",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "3f0dd79447ab6cbd",
+      "fromSide": "right",
+      "id": "c8ddcd5e158ab686",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "29a419a8a8f06b22",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "3f0dd79447ab6cbd",
+      "fromSide": "right",
+      "id": "5ced18d62b528905",
+      "label": "否",
+      "styleAttributes": {},
+      "toNode": "86158b18e32c58ce",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "f04a393c0b324fa8",
+      "fromSide": "right",
+      "id": "70bdfb20fda6df7e",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "ed744a5c0e9bfe06",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "7fec913585a33eef",
+      "fromSide": "bottom",
+      "id": "3df4ce4321a779e8",
+      "styleAttributes": {},
+      "toNode": "180260956eae4a50",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "180260956eae4a50",
+      "fromSide": "right",
+      "id": "2ca8574afb801cfe",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "f50158130fb07f98",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "180260956eae4a50",
+      "fromSide": "right",
+      "id": "f3575d5526275c93",
+      "label": "否",
+      "styleAttributes": {},
+      "toNode": "d4c6daaec9943b94",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "180260956eae4a50",
+      "fromSide": "bottom",
+      "id": "481b13177c27908d",
+      "styleAttributes": {},
+      "toNode": "87cc1ff516b5dfbb",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "87cc1ff516b5dfbb",
+      "fromSide": "right",
+      "id": "dc8e5a2c283c5470",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "5f8e56c0475dea06",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "87cc1ff516b5dfbb",
+      "fromSide": "right",
+      "id": "6546bb4c7078be64",
+      "label": "否",
+      "styleAttributes": {},
+      "toNode": "f4cdc3922afff885",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "87cc1ff516b5dfbb",
+      "fromSide": "bottom",
+      "id": "918d4cd220639b2f",
+      "styleAttributes": {},
+      "toNode": "ff75d36fdfaca62c",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "ff75d36fdfaca62c",
+      "fromSide": "bottom",
+      "id": "520dace1d8c379f1",
+      "styleAttributes": {},
+      "toNode": "b22a7ae6e0436582",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "b22a7ae6e0436582",
+      "fromSide": "right",
+      "id": "dc222f511a86b406",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "6b4c328d6bf31cff",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "6b4c328d6bf31cff",
+      "fromSide": "bottom",
+      "id": "fa32a3bf5a5c016b",
+      "styleAttributes": {},
+      "toNode": "290d36e9b4e0f957",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "290d36e9b4e0f957",
+      "fromSide": "bottom",
+      "id": "cac01ec47fa51e4f",
+      "styleAttributes": {},
+      "toNode": "7cda3001bc1e9de8",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "6b4c328d6bf31cff",
+      "fromSide": "right",
+      "id": "d1a3a4dd6b151cb4",
+      "styleAttributes": {},
+      "toEnd": "none",
+      "toNode": "dcc28fbd5cc532d4",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "b22a7ae6e0436582",
+      "fromSide": "bottom",
+      "id": "fd622cc7ad5b1a04",
+      "styleAttributes": {},
+      "toNode": "8ba4b5863ad4e084",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "8ba4b5863ad4e084",
+      "fromSide": "bottom",
+      "id": "dc19c0814f73a7db",
+      "styleAttributes": {},
+      "toNode": "b5fc6deabbce5363",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "b5fc6deabbce5363",
+      "fromSide": "right",
+      "id": "b81ae2bc62f648f2",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "84e260a618db1471",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "84e260a618db1471",
+      "fromSide": "bottom",
+      "id": "abffae26907b2620",
+      "styleAttributes": {},
+      "toNode": "7abf8ea17b2a3b47",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "7abf8ea17b2a3b47",
+      "fromSide": "right",
+      "id": "88410a1fd4a7aa83",
+      "styleAttributes": {},
+      "toNode": "2675fc71f4bd3942",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "2675fc71f4bd3942",
+      "fromSide": "right",
+      "id": "9fb76fe16b9fad86",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "b5c2f9366435e009",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "2675fc71f4bd3942",
+      "fromSide": "right",
+      "id": "d25426c1298d90c2",
+      "label": "否",
+      "styleAttributes": {},
+      "toNode": "b48565057b12f8a5",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "2675fc71f4bd3942",
+      "fromSide": "bottom",
+      "id": "21e374d296473677",
+      "styleAttributes": {},
+      "toNode": "1da7789326758225",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "1da7789326758225",
+      "fromSide": "bottom",
+      "id": "fffe7d180593772f",
+      "styleAttributes": {},
+      "toNode": "79e3a2f4be7f44e2",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "79e3a2f4be7f44e2",
+      "fromSide": "bottom",
+      "id": "26513703537a6f1a",
+      "styleAttributes": {},
+      "toNode": "46992dbbc5938da9",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "46992dbbc5938da9",
+      "fromSide": "bottom",
+      "id": "cb1aa339903b9c38",
+      "styleAttributes": {},
+      "toNode": "fba42de32cd37b34",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "fba42de32cd37b34",
+      "fromSide": "bottom",
+      "id": "2db3a5c91306bb6d",
+      "styleAttributes": {},
+      "toNode": "baa5aec354079662",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "7abf8ea17b2a3b47",
+      "fromSide": "bottom",
+      "id": "984e0f28f7854f38",
+      "styleAttributes": {},
+      "toNode": "75787783fdd6cc41",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "75787783fdd6cc41",
+      "fromSide": "bottom",
+      "id": "b8fa84b91d598d1e",
+      "styleAttributes": {},
+      "toNode": "5a96f11fbb1b1414",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "5a96f11fbb1b1414",
+      "fromSide": "right",
+      "id": "d56460615c28e782",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "571acfe9997c2578",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "5a96f11fbb1b1414",
+      "fromSide": "right",
+      "id": "5640b061d58a397c",
+      "label": "否",
+      "styleAttributes": {},
+      "toNode": "ea8fe1d011d529ce",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "5a96f11fbb1b1414",
+      "fromSide": "bottom",
+      "id": "f5540942ce969a9f",
+      "styleAttributes": {},
+      "toNode": "b63b2b6b5307b1ec",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "b63b2b6b5307b1ec",
+      "fromSide": "right",
+      "id": "21d1c7128642cbeb",
+      "styleAttributes": {},
+      "toNode": "8d464863dec29477",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "b63b2b6b5307b1ec",
+      "fromSide": "bottom",
+      "id": "7a93fae7cde13998",
+      "styleAttributes": {},
+      "toNode": "9c2f2fca3ea0c4b7",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "9c2f2fca3ea0c4b7",
+      "fromSide": "bottom",
+      "id": "4e14f6c9236775de",
+      "styleAttributes": {},
+      "toNode": "a481cbe7ce74a836",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "3cd7ce0f3f22957c",
+      "fromSide": "bottom",
+      "id": "d61c36be306a18c3",
+      "styleAttributes": {},
+      "toNode": "9e9bfb05e973e2a8",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "9e9bfb05e973e2a8",
+      "fromSide": "bottom",
+      "id": "06645f891c093ffd",
+      "styleAttributes": {},
+      "toNode": "36a0686a865242a5",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "36a0686a865242a5",
+      "fromSide": "right",
+      "id": "5f11ffaa9747fefc",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "535ba52330d435c3",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "36a0686a865242a5",
+      "fromSide": "bottom",
+      "id": "37932415193d4c76",
+      "styleAttributes": {},
+      "toNode": "0203986c75f16740",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "3f0dd79447ab6cbd",
+      "fromSide": "bottom",
+      "id": "fd5d549380b17856",
+      "styleAttributes": {},
+      "toNode": "03ae36b9a53574d4",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "03ae36b9a53574d4",
+      "fromSide": "right",
+      "id": "a9b26c64307166ec",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "94f5bc1a530930fe",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "e8f77c73a47706ef",
+      "fromSide": "bottom",
+      "id": "d47aadd3d5dfbda5",
+      "styleAttributes": {},
+      "toNode": "b239f1b7675e42b9",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "b239f1b7675e42b9",
+      "fromSide": "bottom",
+      "id": "63add51f917fc398",
+      "styleAttributes": {},
+      "toNode": "bf046c64c19c1a09",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "bf046c64c19c1a09",
+      "fromSide": "right",
+      "id": "c09170efb309aedc",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "98d394fa407e19dc",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "98d394fa407e19dc",
+      "fromSide": "bottom",
+      "id": "72ac584b65cb9e79",
+      "styleAttributes": {},
+      "toNode": "bc8733ba1f4fafbe",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "bc8733ba1f4fafbe",
+      "fromSide": "bottom",
+      "id": "7b919ef8cb49ebec",
+      "styleAttributes": {},
+      "toNode": "03f6da6291e29bc4",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "57649720639dfeee",
+      "fromSide": "right",
+      "id": "67376bf0560cf657",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "970c6b0740b68c5d",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "970c6b0740b68c5d",
+      "fromSide": "bottom",
+      "id": "1f2f14af3e9b9957",
+      "styleAttributes": {},
+      "toNode": "73a10b393dacc3ed",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "57649720639dfeee",
+      "fromSide": "bottom",
+      "id": "62af70f4d822a0fc",
+      "styleAttributes": {},
+      "toNode": "06a919b541903e4d",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "06a919b541903e4d",
+      "fromSide": "bottom",
+      "id": "e6da9f04de5bc5ef",
+      "styleAttributes": {},
+      "toNode": "b749b1c0bcd29340",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "b749b1c0bcd29340",
+      "fromSide": "bottom",
+      "id": "94aea9ce5401c542",
+      "styleAttributes": {},
+      "toNode": "73a10b393dacc3ed",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "19dd058b723d54cb",
+      "fromSide": "right",
+      "id": "a6f40b2c2dcf71de",
+      "styleAttributes": {},
+      "toNode": "dfd4c457c1310bb6",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "dfd4c457c1310bb6",
+      "fromSide": "bottom",
+      "id": "abdbe8b38b3838b1",
+      "styleAttributes": {},
+      "toNode": "cd3b4e48935b3c23",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "4e011879df22f516",
+      "fromSide": "right",
+      "id": "97609b2ea91fcec0",
+      "styleAttributes": {},
+      "toNode": "8355a111180019f4",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "d337a5612e99abe7",
+      "fromSide": "left",
+      "id": "3fcd2aea632e6e48",
+      "styleAttributes": {},
+      "toNode": "22f27d09af6c933b",
+      "toSide": "right"
+    },
+    {
+      "fromNode": "d337a5612e99abe7",
+      "fromSide": "bottom",
+      "id": "79c4c892be0dab78",
+      "styleAttributes": {},
+      "toNode": "03ed9d0bbdd52c1c",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "8355a111180019f4",
+      "fromSide": "bottom",
+      "id": "99bd98b54a6e67cd",
+      "styleAttributes": {},
+      "toNode": "9e96f312482750e5",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "8355a111180019f4",
+      "fromSide": "bottom",
+      "id": "af05adb3674a2850",
+      "styleAttributes": {},
+      "toNode": "d337a5612e99abe7",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "2d821afe67e208f3",
+      "fromSide": "right",
+      "id": "ffcc3f4ef129063b",
+      "styleAttributes": {},
+      "toNode": "edcc7eecc41620f2",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "edcc7eecc41620f2",
+      "fromSide": "right",
+      "id": "812227dbb1403bf9",
+      "label": "是",
+      "styleAttributes": {},
+      "toNode": "e8a96efb80c7e936",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "edcc7eecc41620f2",
+      "fromSide": "bottom",
+      "id": "429053fdd4379538",
+      "styleAttributes": {},
+      "toNode": "18592668adb60517",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "18592668adb60517",
+      "fromSide": "bottom",
+      "id": "a76e067d905c7414",
+      "styleAttributes": {},
+      "toNode": "485dff179701c94c",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "485dff179701c94c",
+      "fromSide": "bottom",
+      "id": "96a04619c3cb428c",
+      "styleAttributes": {},
+      "toNode": "d14d6a3e0bc48bf6",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "b749b1c0bcd29340",
+      "fromSide": "bottom",
+      "id": "2e4ce3d47320a1f7",
+      "styleAttributes": {},
+      "toNode": "dfd4c457c1310bb6",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "d14d6a3e0bc48bf6",
+      "fromSide": "bottom",
+      "id": "ce455d71b4379426",
+      "styleAttributes": {},
+      "toNode": "dfd4c457c1310bb6",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "d14d6a3e0bc48bf6",
+      "fromSide": "right",
+      "id": "1d15b292c27ba5b0",
+      "styleAttributes": {},
+      "toNode": "dca3ed3815e52490",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "dca3ed3815e52490",
+      "fromSide": "right",
+      "id": "054f666cd6df662b",
+      "styleAttributes": {},
+      "toNode": "89d0ee7741029f09",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "89d0ee7741029f09",
+      "fromSide": "right",
+      "id": "d6273cdc5970b727",
+      "styleAttributes": {},
+      "toNode": "fd5efe5d0f7f7fe8",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "fd5efe5d0f7f7fe8",
+      "fromSide": "top",
+      "id": "7c1f2ba7a1fe0f65",
+      "styleAttributes": {},
+      "toNode": "ff91fc6effb10d2b",
+      "toSide": "bottom"
+    },
+    {
+      "fromNode": "ff91fc6effb10d2b",
+      "fromSide": "right",
+      "id": "1cd0cf6ea6865cf4",
+      "styleAttributes": {},
+      "toNode": "9fd8ab7be770c7e3",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "4075880c7f3de979",
+      "fromSide": "right",
+      "id": "b386ded4a61966f4",
+      "styleAttributes": {},
+      "toNode": "dd62e8e4d43cdd25",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "59e819cdf8dc6cb1",
+      "fromSide": "bottom",
+      "id": "0a90c0c7e5d20ba8",
+      "styleAttributes": {},
+      "toNode": "696704d852e3fb1f",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "03ed9d0bbdd52c1c",
+      "fromSide": "left",
+      "id": "47af4475027e2080",
+      "styleAttributes": {},
+      "toNode": "5607ee48702dc6ab",
+      "toSide": "right"
+    },
+    {
+      "fromNode": "5607ee48702dc6ab",
+      "fromSide": "left",
+      "id": "d3db913b8d77c815",
+      "styleAttributes": {},
+      "toNode": "4e011879df22f516",
+      "toSide": "bottom"
+    },
+    {
+      "fromNode": "03ed9d0bbdd52c1c",
+      "fromSide": "bottom",
+      "id": "ecfeda8577c7aaaa",
+      "styleAttributes": {},
+      "toNode": "cecd9383b0c3a531",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "cecd9383b0c3a531",
+      "fromSide": "bottom",
+      "id": "0d0117cd7600e76f",
+      "styleAttributes": {},
+      "toNode": "0ece4e1c1173a5f9",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "0ece4e1c1173a5f9",
+      "fromSide": "bottom",
+      "id": "096aaec4b9ab26ff",
+      "styleAttributes": {},
+      "toNode": "e7688c90858f3cfd",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "e7688c90858f3cfd",
+      "fromSide": "bottom",
+      "id": "bd4210b4a539ed62",
+      "styleAttributes": {},
+      "toNode": "d68d13c9cadf4031",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "d68d13c9cadf4031",
+      "fromSide": "bottom",
+      "id": "8cd69bd472882fd0",
+      "styleAttributes": {},
+      "toNode": "6516333b51dd60cb",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "6516333b51dd60cb",
+      "fromSide": "left",
+      "id": "05a78cef900ebd9e",
+      "styleAttributes": {},
+      "toNode": "4e011879df22f516",
+      "toSide": "bottom"
+    },
+    {
+      "fromNode": "22f27d09af6c933b",
+      "fromSide": "left",
+      "id": "40bdafdae1e7f087",
+      "styleAttributes": {},
+      "toNode": "9e96f312482750e5",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "9e96f312482750e5",
+      "fromSide": "left",
+      "id": "7cbb4b4af883ad79",
+      "styleAttributes": {},
+      "toNode": "dfd4c457c1310bb6",
+      "toSide": "right"
+    },
+    {
+      "fromNode": "dfd4c457c1310bb6",
+      "fromSide": "right",
+      "id": "e16c19f79f991cfa",
+      "styleAttributes": {},
+      "toNode": "4e011879df22f516",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "cd3b4e48935b3c23",
+      "fromSide": "bottom",
+      "id": "2a34c29c2c82ce0b",
+      "styleAttributes": {},
+      "toNode": "5399c8b9db69c446",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "5399c8b9db69c446",
+      "fromSide": "right",
+      "id": "314e5e765dbc235b",
+      "styleAttributes": {},
+      "toNode": "bb9d83e08d9af25a",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "bb9d83e08d9af25a",
+      "fromSide": "right",
+      "id": "a2f35a5685e22446",
+      "styleAttributes": {},
+      "toNode": "e8d163ed2e3b6331",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "e8d163ed2e3b6331",
+      "fromSide": "bottom",
+      "id": "b495cc84a0624562",
+      "styleAttributes": {},
+      "toNode": "a8209f14e651f695",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "a8209f14e651f695",
+      "fromSide": "bottom",
+      "id": "38ad199bcd2c4d2a",
+      "styleAttributes": {},
+      "toNode": "2ccd6dbb40e16cbf",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "a8209f14e651f695",
+      "fromSide": "bottom",
+      "id": "1e23ae8e1662512c",
+      "styleAttributes": {},
+      "toNode": "352cbcbad14b2816",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "2ccd6dbb40e16cbf",
+      "fromSide": "bottom",
+      "id": "97b8b55ef3e88e21",
+      "styleAttributes": {},
+      "toNode": "eca8ea35fe86209b",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "352cbcbad14b2816",
+      "fromSide": "bottom",
+      "id": "b8b61d915ae6d56a",
+      "styleAttributes": {},
+      "toNode": "ac90339cfbc59dab",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "2aee0e086cca79f1",
+      "fromSide": "left",
+      "id": "e221037132e0f078",
+      "styleAttributes": {},
+      "toNode": "bb9d83e08d9af25a",
+      "toSide": "bottom"
+    },
+    {
+      "fromNode": "bb9d83e08d9af25a",
+      "fromSide": "bottom",
+      "id": "43c5de69e9898f7e",
+      "styleAttributes": {},
+      "toNode": "5399c8b9db69c446",
+      "toSide": "bottom"
+    },
+    {
+      "fromNode": "eca8ea35fe86209b",
+      "fromSide": "bottom",
+      "id": "d7cf5438a5cf22dc",
+      "styleAttributes": {},
+      "toNode": "9ae811aefa5f0d3a",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "9ae811aefa5f0d3a",
+      "fromSide": "bottom",
+      "id": "98f4685a15e1d216",
+      "styleAttributes": {},
+      "toNode": "bd607e5ac03d96ca",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "ac90339cfbc59dab",
+      "fromSide": "bottom",
+      "id": "affcb6253e7aa481",
+      "styleAttributes": {},
+      "toNode": "9ae811aefa5f0d3a",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "8cc15a5b259d31cb",
+      "fromSide": "bottom",
+      "id": "01e89ade336522ad",
+      "styleAttributes": {},
+      "toNode": "0cadb2b6011396b5",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "0cadb2b6011396b5",
+      "fromSide": "bottom",
+      "id": "2f1be043b3dca74d",
+      "styleAttributes": {},
+      "toNode": "d233d678f1085614",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "d233d678f1085614",
+      "fromSide": "bottom",
+      "id": "ae3c1340c24b658f",
+      "label": "否",
+      "styleAttributes": {},
+      "toNode": "23e5a31ab22dc423",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "23e5a31ab22dc423",
+      "fromSide": "bottom",
+      "id": "9be7542c996ea1de",
+      "styleAttributes": {},
+      "toNode": "75b72ba12413371c",
+      "toSide": "top"
+    },
+    {
+      "fromNode": "75b72ba12413371c",
+      "fromSide": "bottom",
+      "id": "22d0dac36ab81c7e",
+      "styleAttributes": {},
+      "toNode": "9296cc9d044734b0",
+      "toSide": "top"
+    }
+  ],
+  "nodes": [
+    {
+      "height": 8880,
+      "id": "b331efdb1e3158c0",
+      "label": "vins_estimator",
+      "styleAttributes": {},
+      "type": "group",
+      "width": 4160,
+      "x": -800,
+      "y": 4880
+    },
+    {
+      "height": 4960,
+      "id": "088aa2be42d9e04b",
+      "label": "feature tracker",
+      "styleAttributes": {},
+      "type": "group",
+      "width": 4160,
+      "x": -800,
+      "y": -160
+    },
+    {
+      "height": 4760,
+      "id": "8b5fe5e8f8162992",
+      "label": "process",
+      "styleAttributes": {},
+      "type": "group",
+      "width": 4040,
+      "x": -760,
+      "y": 5600
+    },
+    {
+      "height": 4760,
+      "id": "8e854441acc9425f",
+      "label": "image callback",
+      "styleAttributes": {},
+      "type": "group",
+      "width": 3740,
+      "x": -500,
+      "y": -80
+    },
+    {
+      "height": 3720,
+      "id": "ed744a5c0e9bfe06",
+      "label": "trackerData[i].readImage",
+      "styleAttributes": {},
+      "type": "group",
+      "width": 2280,
+      "x": 840,
+      "y": 840
+    },
+    {
+      "height": 1660,
+      "id": "d054586f0bcfb5fb",
+      "label": "getMeasurements",
+      "styleAttributes": {},
+      "type": "group",
+      "width": 1380,
+      "x": 40,
+      "y": 5720
+    },
+    {
+      "height": 580,
+      "id": "e6dc33815c1ba4a3",
+      "label": "imu_callback",
+      "styleAttributes": {},
+      "type": "group",
+      "width": 2420,
+      "x": 40,
+      "y": 4940
+    },
+    {
+      "height": 1160,
+      "id": "bd607e5ac03d96ca",
+      "label": "processIMU",
+      "styleAttributes": {},
+      "type": "group",
+      "width": 660,
+      "x": 840,
+      "y": 8700
+    },
+    {
+      "height": 580,
+      "id": "a481cbe7ce74a836",
+      "label": "undistortedPoints",
+      "styleAttributes": {},
+      "type": "group",
+      "width": 1040,
+      "x": 1560,
+      "y": 3840
+    },
+    {
+      "height": 580,
+      "id": "dd62e8e4d43cdd25",
+      "label": "restart_callback",
+      "styleAttributes": {},
+      "type": "group",
+      "width": 780,
+      "x": 2520,
+      "y": 4940
+    },
+    {
+      "height": 580,
+      "id": "03f6da6291e29bc4",
+      "label": "feature_callback",
+      "styleAttributes": {},
+      "type": "group",
+      "width": 720,
+      "x": -760,
+      "y": 4940
+    },
+    {
+      "height": 160,
+      "id": "3f0dd79447ab6cbd",
+      "styleAttributes": {},
+      "text": "参数是否开启自适应直方图均衡（适用于提高图像的**局部对比度**，解决常规直方图均衡处理过度增强、产生噪声的问题。）",
+      "type": "text",
+      "width": 270,
+      "x": 55,
+      "y": 1080
+    },
+    {
+      "height": 60,
+      "id": "86158b18e32c58ce",
+      "styleAttributes": {},
+      "text": "trackerData[i].cur_img=ptr中的图像",
+      "type": "text",
+      "width": 260,
+      "x": 480,
+      "y": 1160
+    },
+    {
+      "height": 60,
+      "id": "d0037981f79d3044",
+      "styleAttributes": {},
+      "text": "当前图像不进入tracker跟踪特征点，只用于stereo匹配",
+      "type": "text",
+      "width": 290,
+      "x": 45,
+      "y": 980
+    },
+    {
+      "height": 60,
+      "id": "29a419a8a8f06b22",
+      "styleAttributes": {},
+      "text": "做均衡化",
+      "type": "text",
+      "width": 260,
+      "x": 480,
+      "y": 1010
+    },
+    {
+      "height": 60,
+      "id": "f04a393c0b324fa8",
+      "styleAttributes": {},
+      "text": "如果当前遍历的i不等于1\n或参数双目立体视觉未启用",
+      "type": "text",
+      "width": 260,
+      "x": 60,
+      "y": 840
+    },
+    {
+      "height": 160,
+      "id": "03ae36b9a53574d4",
+      "styleAttributes": {},
+      "text": "判断SHOW_UNDISTORTION\n> **可视化当前图像经过去畸变（undistortion）和投影变换后的效果**，通过像素点的映射方式“手工”生成一张去畸变图像。\n",
+      "type": "text",
+      "width": 340,
+      "x": 0,
+      "y": 1360
+    },
+    {
+      "height": 160,
+      "id": "180260956eae4a50",
+      "styleAttributes": {},
+      "text": "参数是否开启自适应直方图均衡（适用于提高图像的**局部对比度**，解决常规直方图均衡处理过度增强、产生噪声的问题。）",
+      "type": "text",
+      "width": 270,
+      "x": 950,
+      "y": 960
+    },
+    {
+      "height": 60,
+      "id": "7fec913585a33eef",
+      "styleAttributes": {
+        "shape": "parallelogram"
+      },
+      "text": "start",
+      "type": "text",
+      "width": 110,
+      "x": 1030,
+      "y": 870
+    },
+    {
+      "height": 60,
+      "id": "f50158130fb07f98",
+      "styleAttributes": {},
+      "text": "做均衡化，图像赋值img",
+      "type": "text",
+      "width": 240,
+      "x": 1340,
+      "y": 960
+    },
+    {
+      "height": 60,
+      "id": "e8f77c73a47706ef",
+      "styleAttributes": {},
+      "text": "遍历所有摄像头（1个）i=0\n处理图像",
+      "type": "text",
+      "width": 300,
+      "x": -350,
+      "y": 840
+    },
+    {
+      "height": 60,
+      "id": "755b19437a6ba42d",
+      "styleAttributes": {},
+      "text": "平均帧率-期望帧率<0.01 * 期望帧率\n\n\n",
+      "type": "text",
+      "width": 330,
+      "x": 125,
+      "y": 620
+    },
+    {
+      "height": 60,
+      "id": "a10576f6780cc16e",
+      "styleAttributes": {},
+      "text": "PUB_THIS_FRAME=0（不发布此帧）",
+      "type": "text",
+      "width": 260,
+      "x": 140,
+      "y": 720
+    },
+    {
+      "height": 330,
+      "id": "bc8733ba1f4fafbe",
+      "styleAttributes": {},
+      "text": "打包发出数据\n只选择跟踪了2次及以上的点\n\n| **feature_points** |          |              | **channel** |                |                |       |       |\n| ------------------ | -------- | ------------ | ----------- | -------------- | -------------- | ----- | ----- |\n| header             | frame_id | point        | id          | u              | v              | v_x   | v_y   |\n| img_msg->header    | “world”  | (x,y,1)归一化坐标 | 0           | 特征点的图像坐标（像素坐标） | 特征点的图像坐标（像素坐标） | 特征点速度 | 特征点速度 |\n|                    |          |              | 1           |                |                |       |       |\n|                    |          |              | 2           |                |                |       |       |\n|                    |          |              | ...         |                |                |       |       |\n",
+      "type": "text",
+      "width": 960,
+      "x": -360,
+      "y": 1940
+    },
+    {
+      "height": 120,
+      "id": "daf7d0697ed0bc2d",
+      "styleAttributes": {},
+      "text": "将ROS图像转换成OPENCV图像（mono8编码单通道灰度图）\nimg_msg转ptr\nptr->image赋给show_image之后显示的原始图像",
+      "type": "text",
+      "width": 460,
+      "x": -430,
+      "y": 660
+    },
+    {
+      "height": 140,
+      "id": "24c9e51a1d27ba68",
+      "styleAttributes": {},
+      "text": "帧率控制\npub_count/(ROS消息时间-first_image_time)<帧率（10Hz）\n也就是当前时间到参考初始时间的平均帧率<期望帧率",
+      "type": "text",
+      "width": 480,
+      "x": -440,
+      "y": 460
+    },
+    {
+      "height": 60,
+      "id": "fc4395f138b4f57c",
+      "styleAttributes": {},
+      "text": "更新时间\nlast_image_time=ROS消息时间",
+      "type": "text",
+      "width": 300,
+      "x": -452,
+      "y": 340
+    },
+    {
+      "height": 60,
+      "id": "b239f1b7675e42b9",
+      "styleAttributes": {},
+      "text": "给每一个值为\"-1\"的特征点分配一个全局唯一ID",
+      "type": "text",
+      "width": 260,
+      "x": -320,
+      "y": 1600
+    },
+    {
+      "height": 60,
+      "id": "bf046c64c19c1a09",
+      "styleAttributes": {},
+      "text": "判断PUB_THIS_FRAME\n是否发布",
+      "type": "text",
+      "width": 260,
+      "x": -320,
+      "y": 1720
+    },
+    {
+      "height": 60,
+      "id": "98d394fa407e19dc",
+      "styleAttributes": {},
+      "text": "pub_count++发布次数++",
+      "type": "text",
+      "width": 260,
+      "x": 80,
+      "y": 1720
+    },
+    {
+      "height": 120,
+      "id": "e87acff56599ba1f",
+      "styleAttributes": {},
+      "text": "检测图像连续性\n1.当前ROS消息时间-last_image_time>1s\n或\n2.当前ROS消息时间<last_image_time",
+      "type": "text",
+      "width": 365,
+      "x": -485,
+      "y": 180
+    },
+    {
+      "height": 120,
+      "id": "4075880c7f3de979",
+      "styleAttributes": {},
+      "text": "first_flag=1\nlast_image_time=0\npub_count=1\n发送restart信号",
+      "type": "text",
+      "width": 300,
+      "x": -20,
+      "y": 180
+    },
+    {
+      "height": 60,
+      "id": "bff02c6cd7557ad9",
+      "styleAttributes": {},
+      "text": "ROS图像消息",
+      "type": "text",
+      "width": 160,
+      "x": -780,
+      "y": -90
+    },
+    {
+      "height": 60,
+      "id": "afb556a3c3391145",
+      "styleAttributes": {},
+      "text": "ROS消息时间赋值给\nfirst_image_time、last_image_time",
+      "type": "text",
+      "width": 320,
+      "x": -120,
+      "y": 40
+    },
+    {
+      "height": 60,
+      "id": "259423411f7c2e3d",
+      "styleAttributes": {
+        "shape": "parallelogram"
+      },
+      "text": "start",
+      "type": "text",
+      "width": 110,
+      "x": -415,
+      "y": -60
+    },
+    {
+      "height": 60,
+      "id": "d6c8860ea36dddb6",
+      "styleAttributes": {
+        "shape": null
+      },
+      "text": "判断是否是第一帧first_image_flag",
+      "type": "text",
+      "width": 200,
+      "x": -460,
+      "y": 40
+    },
+    {
+      "height": 60,
+      "id": "b5c2f9366435e009",
+      "styleAttributes": {},
+      "text": "是鱼眼镜头，mask被赋值为fisheye_mask",
+      "type": "text",
+      "width": 260,
+      "x": 2560,
+      "y": 2220
+    },
+    {
+      "height": 140,
+      "id": "84e260a618db1471",
+      "styleAttributes": {},
+      "text": "rejectWithF\n将像素坐标 cur_pts[i] 转换为单位平面上的归一化坐标\n将单位平面归一化坐标 tmp_p 转换为图像像素坐标\n使用图像像素坐标，RANSAC算法算出基础矩阵\n通过基础矩阵剔除误匹配点",
+      "type": "text",
+      "width": 450,
+      "x": 1480,
+      "y": 2200
+    },
+    {
+      "height": 100,
+      "id": "75787783fdd6cc41",
+      "styleAttributes": {},
+      "text": "n_max_cnt = MAX_CNT（500） - forw_pts.size\n计算出目前距离期望的单张图片特征点还需要多少点",
+      "type": "text",
+      "width": 460,
+      "x": 1480,
+      "y": 2980
+    },
+    {
+      "height": 120,
+      "id": "1da7789326758225",
+      "styleAttributes": {},
+      "text": "vector<pair<int, pair<cv::Point2f, int>>> **cnt_pts_id**;\n\n| vector | 跟踪次数 | 特征点坐标Point2f | 特征点ID |\n| ------ | ---- | ------------ | ----- |\n",
+      "type": "text",
+      "width": 440,
+      "x": 2050,
+      "y": 2340
+    },
+    {
+      "height": 180,
+      "id": "baa5aec354079662",
+      "styleAttributes": {},
+      "text": "根据cnt_pts_id在mask上进行圈画，如果当前点在mask是空白的，就以这个点为圆心画一个黑色的圆，同时保留这个点，输出给forw_pts、ids、track_cnt",
+      "type": "text",
+      "width": 280,
+      "x": 2130,
+      "y": 2780
+    },
+    {
+      "height": 60,
+      "id": "3cd7ce0f3f22957c",
+      "styleAttributes": {},
+      "text": "清空cur_un_pts、cur_un_pts_map",
+      "type": "text",
+      "width": 350,
+      "x": 1610,
+      "y": 3880
+    },
+    {
+      "height": 100,
+      "id": "9e9bfb05e973e2a8",
+      "styleAttributes": {},
+      "text": "把cur_pts的点去畸变+归一化投影\n构建处理后的点cur_un_pts\n构建处理后的点和ID  cur_un_pts_map",
+      "type": "text",
+      "width": 340,
+      "x": 1615,
+      "y": 4000
+    },
+    {
+      "height": 60,
+      "id": "36a0686a865242a5",
+      "styleAttributes": {},
+      "text": "如果prev_un_pts_map不是空的",
+      "type": "text",
+      "width": 295,
+      "x": 1638,
+      "y": 4160
+    },
+    {
+      "height": 60,
+      "id": "535ba52330d435c3",
+      "styleAttributes": {},
+      "text": "计算每个匹配点的xy方向的速度\n输出给pts_velocity",
+      "type": "text",
+      "width": 400,
+      "x": 2060,
+      "y": 4160
+    },
+    {
+      "height": 100,
+      "id": "b48565057b12f8a5",
+      "styleAttributes": {},
+      "text": "创建一个大小为 ROW × COL 的单通道（8位无符号）的图像，并将所有像素值初始化为 255（即白色，代表全部有效区域）。",
+      "type": "text",
+      "width": 400,
+      "x": 2560,
+      "y": 2300
+    },
+    {
+      "height": 100,
+      "id": "8d464863dec29477",
+      "styleAttributes": {},
+      "text": "填充forw_pts、ids、track_cnt\n新检测到的点,没有与之前帧的任何点关联,ids分配一个临时 ID：-1\ntrack_cnt都分配1",
+      "type": "text",
+      "width": 540,
+      "x": 2060,
+      "y": 3340
+    },
+    {
+      "height": 220,
+      "id": "9c2f2fca3ea0c4b7",
+      "styleAttributes": {},
+      "text": "向前移位\nprev_img = cur_img;\nprev_pts = cur_pts;\nprev_un_pts = cur_un_pts;\ncur_img = forw_img;\ncur_pts = forw_pts;\nprev_time = cur_time;",
+      "type": "text",
+      "width": 320,
+      "x": 1550,
+      "y": 3520
+    },
+    {
+      "height": 80,
+      "id": "79e3a2f4be7f44e2",
+      "styleAttributes": {},
+      "text": "把forw_pts的所有特征点编入新创建的**cnt_pts_id**\n其中跟踪次数使用的是track_cnt，特征点ID使用ids",
+      "type": "text",
+      "width": 420,
+      "x": 2060,
+      "y": 2500
+    },
+    {
+      "height": 60,
+      "id": "fba42de32cd37b34",
+      "styleAttributes": {},
+      "text": "清空forw_pts、ids、track_cnt",
+      "type": "text",
+      "width": 280,
+      "x": 2130,
+      "y": 2700
+    },
+    {
+      "height": 100,
+      "id": "571acfe9997c2578",
+      "styleAttributes": {},
+      "text": "调用goodFeaturesToTrack，以设定的密度、数量输出新的特征点，使用被填充后的mask\n输出n_pts",
+      "type": "text",
+      "width": 440,
+      "x": 2040,
+      "y": 3060
+    },
+    {
+      "height": 60,
+      "id": "ea8fe1d011d529ce",
+      "styleAttributes": {},
+      "text": "清空n_pts",
+      "type": "text",
+      "width": 140,
+      "x": 2040,
+      "y": 3190
+    },
+    {
+      "height": 60,
+      "id": "46992dbbc5938da9",
+      "styleAttributes": {},
+      "text": "排序**cnt_pts_id**,将最大跟踪次数的特征点排到最前面",
+      "type": "text",
+      "width": 260,
+      "x": 2140,
+      "y": 2610
+    },
+    {
+      "height": 60,
+      "id": "5a96f11fbb1b1414",
+      "styleAttributes": {},
+      "text": "如果n_max_cnt>0",
+      "type": "text",
+      "width": 260,
+      "x": 1580,
+      "y": 3160
+    },
+    {
+      "height": 60,
+      "id": "2675fc71f4bd3942",
+      "styleAttributes": {},
+      "text": "判断FISHEYE",
+      "type": "text",
+      "width": 260,
+      "x": 2140,
+      "y": 2220
+    },
+    {
+      "height": 60,
+      "id": "7abf8ea17b2a3b47",
+      "styleAttributes": {},
+      "text": "setMask\n抑制特征点的密度",
+      "type": "text",
+      "width": 225,
+      "x": 1593,
+      "y": 2400
+    },
+    {
+      "height": 100,
+      "id": "b63b2b6b5307b1ec",
+      "styleAttributes": {},
+      "text": "addPoints\n新增的n_pts添加到forw_pts",
+      "type": "text",
+      "width": 260,
+      "x": 1580,
+      "y": 3340
+    },
+    {
+      "height": 60,
+      "id": "0203986c75f16740",
+      "styleAttributes": {},
+      "text": "prev_un_pts_map = cur_un_pts_map",
+      "type": "text",
+      "width": 360,
+      "x": 1606,
+      "y": 4300
+    },
+    {
+      "height": 240,
+      "id": "1bd034539d8275a6",
+      "styleAttributes": {},
+      "text": "|               | prev_img | cur_img | forw_img |\n| ------------- | -------- | ------- | -------- |\n| 第一次进入函数       | img0     | img0    | img0     |\n| 对cur和forw进行光流 | img0     | img0    | img0     |\n| 第二次进入函数       | img0     | img0    | img1     |\n| 函数末尾          | img0     | img1    | img1     |\n| 第三次进入函数       | img0     | img1    | img2     |\n",
+      "type": "text",
+      "width": 520,
+      "x": 1720,
+      "y": 1140
+    },
+    {
+      "height": 60,
+      "id": "f4cdc3922afff885",
+      "styleAttributes": {},
+      "text": "只把forw_img赋值成img",
+      "type": "text",
+      "width": 260,
+      "x": 1320,
+      "y": 1320
+    },
+    {
+      "height": 70,
+      "id": "d4c6daaec9943b94",
+      "styleAttributes": {},
+      "text": "直接赋值img",
+      "type": "text",
+      "width": 240,
+      "x": 1340,
+      "y": 1050
+    },
+    {
+      "height": 60,
+      "id": "5f8e56c0475dea06",
+      "styleAttributes": {},
+      "text": "为空说明是最开始的初始化状态，\n把prev、cur、forw_img全都赋值成img",
+      "type": "text",
+      "width": 360,
+      "x": 1300,
+      "y": 1180
+    },
+    {
+      "height": 200,
+      "id": "e230d94a824d11f8",
+      "styleAttributes": {},
+      "text": "forw_pts结构vector\n\n| 标号  | x   | y   |\n| --- | --- | --- |\n| 1   | x1  | y1  |\n| ... | ... | ... |\n\n\n",
+      "type": "text",
+      "width": 230,
+      "x": 1225,
+      "y": 1400
+    },
+    {
+      "height": 60,
+      "id": "87cc1ff516b5dfbb",
+      "styleAttributes": {},
+      "text": "判断forw_img是否为空",
+      "type": "text",
+      "width": 280,
+      "x": 945,
+      "y": 1180
+    },
+    {
+      "height": 60,
+      "id": "8ba4b5863ad4e084",
+      "styleAttributes": {},
+      "text": "track_cnt列表里的对应值（跟踪次数）进行加1",
+      "type": "text",
+      "width": 420,
+      "x": 880,
+      "y": 2070
+    },
+    {
+      "height": 80,
+      "id": "290d36e9b4e0f957",
+      "styleAttributes": {},
+      "text": "遍历整个forw_pts，将不在图像内的匹配点状态置为0\n",
+      "type": "text",
+      "width": 360,
+      "x": 1570,
+      "y": 1840
+    },
+    {
+      "height": 120,
+      "id": "7cda3001bc1e9de8",
+      "styleAttributes": {},
+      "text": "reduceVector\n以status为标准，保留status为1的点\n修剪prev_pts、cur_pts、forw_pts、ids、cur_un_pts、track_cnt",
+      "type": "text",
+      "width": 360,
+      "x": 1570,
+      "y": 1980
+    },
+    {
+      "height": 140,
+      "id": "6b4c328d6bf31cff",
+      "styleAttributes": {},
+      "text": "cv::calcOpticalFlowPyrLK(cur_img, forw_img, cur_pts, forw_pts, status, err, cv::Size(21, 21), 3);\n调用CV的LK光流算法，对cur_img的cur_pts特征点与forw_img进行匹配，输出产生同样大小的forw_pts，status对应特征点是否在下一帧检测成功\n也就是**光流是寻找当前的特征点在下一帧跑到哪里去了**\n\n",
+      "type": "text",
+      "width": 600,
+      "x": 1450,
+      "y": 1630
+    },
+    {
+      "height": 60,
+      "id": "b5fc6deabbce5363",
+      "styleAttributes": {},
+      "text": "是否发布此帧，PUB_THIS_FRAME",
+      "type": "text",
+      "width": 260,
+      "x": 960,
+      "y": 2200
+    },
+    {
+      "height": 60,
+      "id": "25234dc654c4b4d6",
+      "styleAttributes": {},
+      "text": "cv::Mat 前一帧prev_img, 当前帧cur_img, 后一帧forw_img;",
+      "type": "text",
+      "width": 480,
+      "x": 1200,
+      "y": 860
+    },
+    {
+      "height": 60,
+      "id": "869db65350b7956b",
+      "styleAttributes": {},
+      "text": "PUB_THIS_FRAME=1（发布此帧）",
+      "type": "text",
+      "width": 260,
+      "x": 160,
+      "y": 500
+    },
+    {
+      "height": 140,
+      "id": "91fbe6d020cbb29c",
+      "styleAttributes": {},
+      "text": "当前到初始时间节点的平均帧率与预期帧率差别很小\n重设开始时间点first_image_time\npub_count=0（后面发布的时候还要+1）",
+      "type": "text",
+      "width": 340,
+      "x": 560,
+      "y": 580
+    },
+    {
+      "height": 60,
+      "id": "19dd058b723d54cb",
+      "styleAttributes": {},
+      "text": "死循环",
+      "type": "text",
+      "width": 120,
+      "x": -740,
+      "y": 5620
+    },
+    {
+      "height": 380,
+      "id": "dcc28fbd5cc532d4",
+      "styleAttributes": {},
+      "text": "| 光流前         |       |       |     |                    |       |       |            |\n| ----------- | ----- | ----- | --- | ------------------ | ----- | ----- | ---------- |\n| **cur_pts** | **x** | **y** |     |                    |       |       |            |\n| 1           | x1    | y1    |     |                    |       |       |            |\n| ...         | ...   | ...   |     |                    |       |       |            |\n| **光流后**     |       |       |     |                    |       |       |            |\n| **cur_pts** | **x** | **y** |     | **forw_pts**(光流输出) | **x** | **y** | **status** |\n| 1           | x1    | y1    |     | 1                  | x1    | y1    | 1（成功）      |\n| 2           | x2    | y2    |     | 2                  | x2    | y2    | 0          |\n| 3           | x3    | y3    |     | 3                  | x3    | y3    | 0          |\n| 4           | x4    | y4    |     | 4                  | x4    | y4    | 1          |\n| ...         |       |       |     | ...                |       |       | ...        |\n\n",
+      "type": "text",
+      "width": 660,
+      "x": 2180,
+      "y": 1510
+    },
+    {
+      "height": 60,
+      "id": "94f5bc1a530930fe",
+      "styleAttributes": {},
+      "text": "trackerData[i].showUndistortion",
+      "type": "text",
+      "width": 260,
+      "x": 500,
+      "y": 1410
+    },
+    {
+      "height": 60,
+      "id": "b22a7ae6e0436582",
+      "styleAttributes": {},
+      "text": "cur_pts中的点如果不是空，说明已经初始化完毕了",
+      "type": "text",
+      "width": 300,
+      "x": 940,
+      "y": 1640
+    },
+    {
+      "height": 60,
+      "id": "ff75d36fdfaca62c",
+      "styleAttributes": {},
+      "text": "清空forw_pts中的特征点",
+      "type": "text",
+      "width": 260,
+      "x": 960,
+      "y": 1440
+    },
+    {
+      "height": 60,
+      "id": "970c6b0740b68c5d",
+      "styleAttributes": {},
+      "text": "init_feature=1\n直接返回",
+      "type": "text",
+      "width": 260,
+      "x": -360,
+      "y": 4980
+    },
+    {
+      "height": 60,
+      "id": "cd3b4e48935b3c23",
+      "styleAttributes": {},
+      "text": "m_estimator上锁",
+      "type": "text",
+      "width": 260,
+      "x": -480,
+      "y": 7480
+    },
+    {
+      "height": 340,
+      "id": "5399c8b9db69c446",
+      "styleAttributes": {},
+      "text": "对measurements的每一组进行循环\n\n| measurements结构 | IMUvector一组IMU数据 |      |     | PointCloudPtr点云，一帧的特征点数据 |\n| -------------- | ---------------- | ---- | --- | ------------------------ |\n| 1              | IMU1             | IMU2 | ... | PointCloud1              |\n| 2              | IMU1             | IMU2 |     | PointCloud2              |\n| 3              | IMU1             | IMU2 |     | PointCloud3              |\n| ...            | ...              |      |     | ...                      |\n",
+      "type": "text",
+      "width": 540,
+      "x": -620,
+      "y": 7640
+    },
+    {
+      "height": 60,
+      "id": "edcc7eecc41620f2",
+      "styleAttributes": {},
+      "text": "判断IMU消息的时间是否是乱的，与last_imu_t比较",
+      "type": "text",
+      "width": 260,
+      "x": 540,
+      "y": 4980
+    },
+    {
+      "height": 60,
+      "id": "18592668adb60517",
+      "styleAttributes": {},
+      "text": "更新last_imu_t，时间",
+      "type": "text",
+      "width": 260,
+      "x": 540,
+      "y": 5080
+    },
+    {
+      "height": 60,
+      "id": "dfd4c457c1310bb6",
+      "styleAttributes": {},
+      "text": "阻塞直到有人调用con.notify_one()唤醒\n并且getMeasurements  return返回true",
+      "type": "text",
+      "width": 380,
+      "x": -540,
+      "y": 5620
+    },
+    {
+      "height": 60,
+      "id": "dca3ed3815e52490",
+      "styleAttributes": {},
+      "text": "m_state上锁",
+      "type": "text",
+      "width": 160,
+      "x": 940,
+      "y": 5360
+    },
+    {
+      "height": 60,
+      "id": "9e96f312482750e5",
+      "styleAttributes": {},
+      "text": "end退出死循环\n返回measurements",
+      "type": "text",
+      "width": 260,
+      "x": 140,
+      "y": 7230
+    },
+    {
+      "height": 120,
+      "id": "e7688c90858f3cfd",
+      "styleAttributes": {},
+      "text": "把所有在feature_msg前的imu信息追加到IMUs\nimu_buf.pop()丢弃队列里的相应的imu信息",
+      "type": "text",
+      "width": 260,
+      "x": 960,
+      "y": 6940
+    },
+    {
+      "height": 60,
+      "id": "73a10b393dacc3ed",
+      "styleAttributes": {},
+      "text": "end",
+      "type": "text",
+      "width": 100,
+      "x": -280,
+      "y": 5400
+    },
+    {
+      "height": 60,
+      "id": "2d821afe67e208f3",
+      "styleAttributes": {},
+      "text": "IMU消息",
+      "type": "text",
+      "width": 160,
+      "x": 80,
+      "y": 4980
+    },
+    {
+      "height": 100,
+      "id": "485dff179701c94c",
+      "styleAttributes": {},
+      "text": "上锁\n把数据推入imu_buf\n解锁",
+      "type": "text",
+      "width": 260,
+      "x": 540,
+      "y": 5200
+    },
+    {
+      "height": 60,
+      "id": "d14d6a3e0bc48bf6",
+      "styleAttributes": {},
+      "text": "con.notify_one()提醒阻塞的线程",
+      "type": "text",
+      "width": 260,
+      "x": 540,
+      "y": 5360
+    },
+    {
+      "height": 60,
+      "id": "9fd8ab7be770c7e3",
+      "styleAttributes": {},
+      "text": "ROS消息发布\npublish(odometry)",
+      "type": "text",
+      "width": 260,
+      "x": 2160,
+      "y": 5080
+    },
+    {
+      "height": 60,
+      "id": "59e819cdf8dc6cb1",
+      "styleAttributes": {},
+      "text": "清空feature_buf、imu_buf",
+      "type": "text",
+      "width": 260,
+      "x": 2560,
+      "y": 4980
+    },
+    {
+      "height": 80,
+      "id": "696704d852e3fb1f",
+      "styleAttributes": {},
+      "text": "estimator.clearState();\nestimator.setParameter();",
+      "type": "text",
+      "width": 260,
+      "x": 2560,
+      "y": 5180
+    },
+    {
+      "height": 60,
+      "id": "e8a96efb80c7e936",
+      "styleAttributes": {},
+      "text": "end",
+      "type": "text",
+      "width": 100,
+      "x": 1100,
+      "y": 4980
+    },
+    {
+      "height": 150,
+      "id": "06a919b541903e4d",
+      "styleAttributes": {},
+      "text": "上锁\n把传来的消息推入feature_buf\n解锁",
+      "type": "text",
+      "width": 260,
+      "x": -740,
+      "y": 5080
+    },
+    {
+      "height": 60,
+      "id": "b749b1c0bcd29340",
+      "styleAttributes": {},
+      "text": "通知等待的线程",
+      "type": "text",
+      "width": 260,
+      "x": -740,
+      "y": 5280
+    },
+    {
+      "height": 60,
+      "id": "57649720639dfeee",
+      "styleAttributes": {},
+      "text": "init_feature，判断是否是第一帧",
+      "type": "text",
+      "width": 260,
+      "x": -740,
+      "y": 4980
+    },
+    {
+      "height": 100,
+      "id": "89d0ee7741029f09",
+      "styleAttributes": {},
+      "text": "predict预测\n计算tmp_P、tmp_V、tmp_Q\n位置、速度、时间",
+      "type": "text",
+      "width": 280,
+      "x": 1220,
+      "y": 5340
+    },
+    {
+      "height": 80,
+      "id": "fd5efe5d0f7f7fe8",
+      "styleAttributes": {},
+      "text": "当系统状态机 `solver_flag` 为 `NON_LINEAR` 时（说明系统已经初始化并在进行非线性优化）：",
+      "type": "text",
+      "width": 460,
+      "x": 1660,
+      "y": 5350
+    },
+    {
+      "height": 100,
+      "id": "ff91fc6effb10d2b",
+      "styleAttributes": {},
+      "text": "发布tmp_P、tmp_V、tmp_Q临时位置、姿态、速度作为最新的**估计里程计**。",
+      "type": "text",
+      "width": 260,
+      "x": 1760,
+      "y": 5060
+    },
+    {
+      "height": 60,
+      "id": "2aee0e086cca79f1",
+      "styleAttributes": {},
+      "text": "",
+      "type": "text",
+      "width": 260,
+      "x": 1070,
+      "y": 10200
+    },
+    {
+      "height": 58,
+      "id": "a8209f14e651f695",
+      "styleAttributes": {},
+      "text": "判断当前imu_msg的时间t和img_t",
+      "type": "text",
+      "width": 260,
+      "x": 1020,
+      "y": 8020
+    },
+    {
+      "height": 120,
+      "id": "9296cc9d044734b0",
+      "styleAttributes": {},
+      "text": "对当前帧的位置、速度、姿态进行积分更新，IMU前向传播",
+      "type": "text",
+      "width": 260,
+      "x": 1050,
+      "y": 9640
+    },
+    {
+      "height": 60,
+      "id": "0cadb2b6011396b5",
+      "styleAttributes": {},
+      "text": "当前窗口的pre_integrations帧为空，新建一个对象",
+      "type": "text",
+      "width": 270,
+      "x": 985,
+      "y": 8900
+    },
+    {
+      "height": 60,
+      "id": "d233d678f1085614",
+      "styleAttributes": {},
+      "text": "frame_count是否为0",
+      "type": "text",
+      "width": 260,
+      "x": 990,
+      "y": 9040
+    },
+    {
+      "height": 80,
+      "id": "23e5a31ab22dc423",
+      "styleAttributes": {},
+      "text": "调用pre_integrations的push_back，填充到预积分类中dt, linear_acceleration, angular_velocity，进行IMU中值法传播",
+      "type": "text",
+      "width": 480,
+      "x": 940,
+      "y": 9180
+    },
+    {
+      "height": 220,
+      "id": "75b72ba12413371c",
+      "styleAttributes": {},
+      "text": "自己也保存一个dt、linear_acceleration, angular_velocity的副本\ndt_buf[frame_count].push_back(dt);\nlinear_acceleration_buf[frame_count].push_back(linear_acceleration);\nangular_velocity_buf[frame_count].push_back(angular_velocity);",
+      "type": "text",
+      "width": 440,
+      "x": 960,
+      "y": 9340
+    },
+    {
+      "height": 90,
+      "id": "8cc15a5b259d31cb",
+      "styleAttributes": {},
+      "text": "如果是第一帧\n赋值acc_0，gyr_0作为起始的加速度和角速度",
+      "type": "text",
+      "width": 400,
+      "x": 920,
+      "y": 8730
+    },
+    {
+      "height": 60,
+      "id": "9ae811aefa5f0d3a",
+      "styleAttributes": {},
+      "text": "processIMU",
+      "type": "text",
+      "width": 150,
+      "x": 1100,
+      "y": 8520
+    },
+    {
+      "height": 160,
+      "id": "ac90339cfbc59dab",
+      "styleAttributes": {},
+      "text": "![[99-模板与附件/Obsidian附件/Pasted image 20250624195357.png]]\n使用线性插值公式计算出image当前时刻的imu信息",
+      "type": "text",
+      "width": 320,
+      "x": 1200,
+      "y": 8280
+    },
+    {
+      "height": 60,
+      "id": "352cbcbad14b2816",
+      "styleAttributes": {},
+      "text": "t>img_t",
+      "type": "text",
+      "width": 260,
+      "x": 1200,
+      "y": 8180
+    },
+    {
+      "height": 60,
+      "id": "2ccd6dbb40e16cbf",
+      "styleAttributes": {},
+      "text": "t≤img_t",
+      "type": "text",
+      "width": 260,
+      "x": 860,
+      "y": 8180
+    },
+    {
+      "height": 60,
+      "id": "bb9d83e08d9af25a",
+      "styleAttributes": {},
+      "text": "对第一组measurements的IMU进行循环",
+      "type": "text",
+      "width": 260,
+      "x": 340,
+      "y": 7780
+    },
+    {
+      "height": 120,
+      "id": "e8d163ed2e3b6331",
+      "styleAttributes": {},
+      "text": "t = 当前一个imu_msg的时间\nimg_t是图像时间\ndt是t-上一个IMU时间current_time",
+      "type": "text",
+      "width": 540,
+      "x": 880,
+      "y": 7780
+    },
+    {
+      "height": 100,
+      "id": "eca8ea35fe86209b",
+      "styleAttributes": {},
+      "text": "dt = t - current_time\n赋值线性加速度dx、dy、dz\n赋值角速度rx、ry、rz",
+      "type": "text",
+      "width": 260,
+      "x": 860,
+      "y": 8280
+    },
+    {
+      "height": 200,
+      "id": "5277fe0ab055f723",
+      "styleAttributes": {},
+      "text": "\n| measurements结构 | IMUvector一组IMU数据 |      |     | PointCloudPtr点云，一帧的特征点数据 |\n| -------------- | ---------------- | ---- | --- | ------------------------ |\n| 1              | IMU1             | IMU2 | ... | PointCloud1              |\n| 2              | IMU1             | IMU2 |     | PointCloud2              |\n| 3              | IMU1             | IMU2 |     | PointCloud3              |\n| ...            | ...              |      |     | ...                      |\n",
+      "type": "text",
+      "width": 840,
+      "x": 80,
+      "y": 5740
+    },
+    {
+      "height": 60,
+      "id": "8355a111180019f4",
+      "styleAttributes": {},
+      "text": "如果imu_buf或feature_buf为空",
+      "type": "text",
+      "width": 260,
+      "x": 965,
+      "y": 5960
+    },
+    {
+      "height": 140,
+      "id": "d68d13c9cadf4031",
+      "styleAttributes": {},
+      "text": "再追加一个imu信息到IMUs\n\n| ==IMU== | ==IMU== | ==IMU==         | ==IMU== | IMU | IMU | IMU         |\n| ------- | ------- | --------------- | ------- | --- | --- | ----------- |\n|         |         | ==PointsCloud== |         |     |     | PointsCloud |\n",
+      "type": "text",
+      "width": 540,
+      "x": 820,
+      "y": 7120
+    },
+    {
+      "height": 60,
+      "id": "d337a5612e99abe7",
+      "styleAttributes": {},
+      "text": "比较IMU末尾的时间和图像头时间",
+      "type": "text",
+      "width": 350,
+      "x": 920,
+      "y": 6180
+    },
+    {
+      "height": 60,
+      "id": "6516333b51dd60cb",
+      "styleAttributes": {},
+      "text": "把IMUs和img_msg打包追加到measurements",
+      "type": "text",
+      "width": 260,
+      "x": 960,
+      "y": 7300
+    },
+    {
+      "height": 140,
+      "id": "0ece4e1c1173a5f9",
+      "styleAttributes": {},
+      "text": "feature_buf.pop()\n丢弃队列里的最前面的图像（但是数据还在，因为有指针指向了他）",
+      "type": "text",
+      "width": 260,
+      "x": 960,
+      "y": 6680
+    },
+    {
+      "height": 60,
+      "id": "03ed9d0bbdd52c1c",
+      "styleAttributes": {},
+      "text": "比较IMU头和点云头的时间",
+      "type": "text",
+      "width": 260,
+      "x": 965,
+      "y": 6380
+    },
+    {
+      "height": 80,
+      "id": "cecd9383b0c3a531",
+      "styleAttributes": {},
+      "text": "img_msg = feature_buf.front()\n把第一个图像数据赋值给img_msg",
+      "type": "text",
+      "width": 360,
+      "x": 915,
+      "y": 6540
+    },
+    {
+      "height": 60,
+      "id": "4e011879df22f516",
+      "styleAttributes": {},
+      "text": "死循环",
+      "type": "text",
+      "width": 120,
+      "x": 80,
+      "y": 5960
+    },
+    {
+      "height": 160,
+      "id": "22f27d09af6c933b",
+      "styleAttributes": {},
+      "text": "如果IMU的时间先于图像时间,返回继续等待\n\n| IMU | IMU | IMU |     |            |     |\n| --- | --- | --- | --- | ---------- | --- |\n|     |     |     |     | PointCloud |     |\n",
+      "type": "text",
+      "width": 440,
+      "x": 380,
+      "y": 6130
+    },
+    {
+      "height": 170,
+      "id": "5607ee48702dc6ab",
+      "styleAttributes": {},
+      "text": "如果图像数据头先于IMU数据头,丢弃图像\n\n|            |     | IMU | IMU | IMU |     |\n| ---------- | --- | --- | --- | --- | --- |\n| PointCloud |     |     |     |     |     |\n",
+      "type": "text",
+      "width": 440,
+      "x": 380,
+      "y": 6325
+    },
+    {
+      "height": 800,
+      "id": "d4751df10ea8f056",
+      "styleAttributes": {},
+      "text": "![[99-模板与附件/Obsidian附件/Pasted image 20250702145249.png]]",
+      "type": "text",
+      "width": 1560,
+      "x": 3480,
+      "y": -160
+    }
+  ]
+}
